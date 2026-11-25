@@ -3958,6 +3958,136 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "b-sc-2e5-3c3",
+              situation: "3.c3 (Il Bianco rinforza d4 prima di spingerlo — La tua partita)",
+              myMove: "3...Cc6!",
+              summary: "Sviluppi il Cavallo mettendo subito pressione su d4 ed e5.",
+              sequence: "1.e4 d5! 2.e5 c5! 3.c3 Cc6!",
+              tag: "SPINTA 3.c3",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-sc-2e5-3c3-4d4",
+                  situation: "4.d4 (Spinta centrale — Trasposizione Francese di Spinta)",
+                  myMove: "4...Ag4! (#1 Motore — oppure 4...f6)",
+                  summary: "Con 4...Ag4! inchiodi subito f3 (difensore di d4) mantenendo l'Alfiere fuori dalla catena; con 4...f6 (giocata in partita) attacchi subito e5 ma fai attenzione nel mediogioco a non lasciare pezzi indifesi!",
+                  sequence: "3.c3 Cc6! 4.d4 Ag4!",
+                  tag: "MOSSA #1 MOTORE",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-sc-2e5-3c3-5cf3",
+                      situation: "Ramo 4...Ag4! (#1 Motore) -> 5.Cf3 (Difende d4)",
+                      myMove: "5...e6!",
+                      summary: "Blindi il centro e liberi l'Alfiere f8.",
+                      sequence: "4...Ag4! 5.Cf3 e6!",
+                      tag: "CENTRO SOLIDO",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-sc-2e5-3c3-6ae2",
+                          situation: "6.Ae2 (Schioda f3)",
+                          myMove: "6...Cge7!",
+                          summary: "Prepari il salto ...Cf5! per triplicare l'attacco sul pedone d4!",
+                          sequence: "6.Ae2 Cge7!",
+                          tag: "MANOVRA Cf5!",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-sc-2e5-3c3-7oo",
+                              situation: "7.O-O (Arrocca)",
+                              myMove: "7...Cf5!",
+                              summary: "Triplo attacco su d4 (Cc6, Cf5, Db6)!",
+                              sequence: "7.O-O Cf5!",
+                              tag: "PRESSIONE SU d4",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "b-sc-2e5-3c3-8dxc5",
+                                  situation: "8.dxc5 (Cede il centro)",
+                                  myMove: "8...Axc5!",
+                                  summary: "Recuperi il pedone sviluppando l'Alfiere con tempo!",
+                                  sequence: "8.dxc5 Axc5!",
+                                  tag: "SVILUPPO",
+                                  tagType: "emerald",
+                                  children: [
+                                    {
+                                      id: "b-sc-2e5-3c3-9cbd2",
+                                      situation: "9.Cbd2 (Sviluppo)",
+                                      myMove: "9...O-O!",
+                                      summary: "Arrocco sicuro, pezzi attivi e pieno controllo del centro.",
+                                      sequence: "9.Cbd2 O-O!",
+                                      tag: "VANTAGGIO NERO",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      id: "b-sc-2e5-3c3-4f6",
+                      situation: "Ramo 4...f6 (La tua partita) -> 5.Dh5+ (Scacco prematuro)",
+                      myMove: "5...g6!",
+                      summary: "Cacci subito la Donna bianca guadagnando tempi preziosi!",
+                      sequence: "4...f6 5.Dh5+ g6!",
+                      tag: "TEMPO SU DONNA",
+                      tagType: "rose",
+                      children: [
+                        {
+                          id: "b-sc-2e5-3c3-6dd1",
+                          situation: "6.Dd1 (Torna a casa)",
+                          myMove: "6...fxe5!",
+                          summary: "Spacchi il centro guadagnando un pedone centrale!",
+                          sequence: "6.Dd1 fxe5!",
+                          tag: "PEDONE IN PIÙ",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-sc-2e5-3c3-7dxe5",
+                              situation: "7.dxe5 (Riprende)",
+                              myMove: "7...Cxe5!",
+                              summary: "Catturi il pedone centrale!",
+                              sequence: "7.dxe5 Cxe5!",
+                              tag: "CENTRO DOMINATO",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "b-sc-2e5-3c3-8cf3",
+                                  situation: "8.Cf3 (Attacca e5)",
+                                  myMove: "8...Cxf3+!",
+                                  summary: "Cambi il Cavallo attivo bianco.",
+                                  sequence: "8.Cf3 Cxf3+!",
+                                  tag: "CAMBIO",
+                                  tagType: "blue",
+                                  children: [
+                                    {
+                                      id: "b-sc-2e5-3c3-9dxf3",
+                                      situation: "9.Dxf3 (Riprende)",
+                                      myMove: "9...e5!",
+                                      summary: "Centro enorme (d5 + e5) e vantaggio netto (-1.8)! (OCCHIO dopo 10.Ab5+ Ad7 11.Axd7+ Dxd7 12.O-O: gioca 12...O-O-O! o 12...Ae7! — MAI 12...Cf6?? che lascia il Cavallo indifeso in f6!).",
+                                      sequence: "9.Dxf3 e5!",
+                                      tag: "ATTENZIONE 12...O-O-O!",
+                                      tagType: "rose",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -6485,9 +6615,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v24_anti_london_5cf3') {
+      if (localStorage.getItem('chess_tree_version') !== 'v27_scandi_2e5_3c3') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v24_anti_london_5cf3');
+        localStorage.setItem('chess_tree_version', 'v27_scandi_2e5_3c3');
       }
       loadCustomMoves();
       resetToHome();
