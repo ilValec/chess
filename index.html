@@ -6112,13 +6112,197 @@
     },
     {
       id: "b-1f4",
-      situation: "1.f4 (Apertura Bird)",
-      myMove: "1...e5! 2.fxe5 d6! 3.exd6 Axd6!",
-      summary: "GAMBETTO FROM: sacrifichi un pedone per aprire la diagonale h4-e1 e puntare al matto rapido.",
-      sequence: "1.f4 e5",
+      situation: "1.f4 (Apertura Bird — Gambetto From)",
+      myMove: "1...e5!",
+      summary: "GAMBETTO FROM: offri subito il pedone e5 per aprire la diagonale d8-h4 contro il Re bianco indebolito da f4.",
+      sequence: "1.f4 e5!",
       tag: "GAMBETTO FROM",
       tagType: "rose",
-      children: []
+      children: [
+        {
+          id: "b-bird-2fxe5",
+          situation: "2.fxe5 (ACCETTATO — Il Bianco mangia e5)",
+          myMove: "2...d6! (#1 Motore — oppure 2...Cc6! Schlechter)",
+          summary: "Con 2...d6! apri subito l'Alfiere f8 minacciando ...Dh4+!; con 2...Cc6! (Schlechter) punti su ...Ac5 e ...f6!.",
+          sequence: "1.f4 e5! 2.fxe5 d6!",
+          tag: "SCELTA LINEA",
+          tagType: "emerald",
+          children: [
+            {
+              id: "b-bird-d6-3exd6",
+              situation: "Ramo 2...d6! (#1 Motore) -> 3.exd6 (Mangia anche d6)",
+              myMove: "3...Axd6!",
+              summary: "Minacci subito 4...Dh4+ 5.g3 Axg3+! 6.hxg3 Dxg3#!",
+              sequence: "2...d6! 3.exd6 Axd6!",
+              tag: "MINACCIA MATTO h4",
+              tagType: "rose",
+              children: [
+                {
+                  id: "b-bird-d6-4cf3",
+                  situation: "4.Cf3 (Unica mossa per fermare Dh4+)",
+                  myMove: "4...g5!",
+                  summary: "Minacci 5...g4 per cacciare il Cavallo difensore di h4!",
+                  sequence: "4.Cf3 g5!",
+                  tag: "ASSALTO g5-g4!",
+                  tagType: "rose",
+                  children: [
+                    {
+                      id: "b-bird-d6-5g3",
+                      situation: "5.g3 (Copre la diagonale h4-e1)",
+                      myMove: "5...g4!",
+                      summary: "Cacci subito il Cavallo f3!",
+                      sequence: "5.g3 g4!",
+                      tag: "CACCIA CAVALLO",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-bird-d6-6ch4",
+                          situation: "6.Ch4 (Ritira sul bordo)",
+                          myMove: "6...Ce7!",
+                          summary: "Prepari ...Cg6! per cambiare il Cavallo e aprire la colonna h!",
+                          sequence: "6.Ch4 Ce7!",
+                          tag: "MANOVRA Ce7-Cg6",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-bird-d6-7d4",
+                              situation: "7.d4 (Prende il centro)",
+                              myMove: "7...Cg6!",
+                              summary: "Attacchi Ch4 minacciando 8...Cxh4 9.gxh4 Dxh4+!",
+                              sequence: "7.d4 Cg6!",
+                              tag: "ATTACCO COLONNA h",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "b-bird-d6-8cxg6",
+                                  situation: "8.Cxg6 (Cambia in g6)",
+                                  myMove: "8...hxg6!",
+                                  summary: "Colonna h spalancata sulla Torre h1 e minaccia 9...Axg3+!",
+                                  sequence: "8.Cxg6 hxg6!",
+                                  tag: "COLONNA h APERTA",
+                                  tagType: "rose",
+                                  children: [
+                                    {
+                                      id: "b-bird-d6-9dd3",
+                                      situation: "9.Dd3 (Difende g3)",
+                                      myMove: "9...Af5!",
+                                      summary: "Sviluppi l'Alfiere con tempo sulla Donna d3 e prepari 10...De7! e 11...O-O-O! con attacco vincente.",
+                                      sequence: "9.Dd3 Af5!",
+                                      tag: "ATTACCO VINCENTE",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              id: "b-bird-cc6-3cf3",
+              situation: "Ramo 2...Cc6! (Variante Schlechter — La tua partita) -> 3.Cf3",
+              myMove: "3...Ac5!",
+              summary: "Punti l'Alfiere sulla diagonale a7-g1 impedendo l'arrocco corto immediato.",
+              sequence: "2...Cc6! 3.Cf3 Ac5!",
+              tag: "SCHLECHTER",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-bird-cc6-4d4",
+                  situation: "4.d4 (Il Bianco prova a prendere il centro)",
+                  myMove: "4...Cxd4! 5.Cxd4 Dh4+! 6.g3 Dxd4",
+                  summary: "COLPO TATTICO: dopo 4...Cxd4! 5.Cxd4 Dh4+! recuperi il pedone con la Donna dominante al centro!",
+                  sequence: "4.d4 Cxd4! 5.Cxd4 Dh4+!",
+                  tag: "TRAPPOLA 5...Dh4+!",
+                  tagType: "rose",
+                  children: []
+                },
+                {
+                  id: "b-bird-cc6-4g3",
+                  situation: "4.g3 (Fianchetto — Come nella tua partita)",
+                  myMove: "4...f6!",
+                  summary: "Attacchi subito il pedone e5 per aprire la colonna f!",
+                  sequence: "4.g3 f6!",
+                  tag: "ROTTURA 4...f6!",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-bird-cc6-5exf6",
+                      situation: "5.exf6 (Cambia)",
+                      myMove: "5...Cxf6!",
+                      summary: "Sviluppi il Cavallo controllando e4 e g4.",
+                      sequence: "5.exf6 Cxf6!",
+                      tag: "SVILUPPO",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-bird-cc6-6ag2",
+                          situation: "6.Ag2 (Completa fianchetto)",
+                          myMove: "6...O-O!",
+                          summary: "Metti il Re al sicuro con la Torre già sulla colonna aperta f!",
+                          sequence: "6.Ag2 O-O!",
+                          tag: "ARROCCO + COLONNA f",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-bird-cc6-7d3",
+                              situation: "7.d3 (Apre c1)",
+                              myMove: "7...d5!",
+                              summary: "Conquisti il centro!",
+                              sequence: "7.d3 d5!",
+                              tag: "DOMINIO CENTRO",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "b-bird-cc6-8e3",
+                                  situation: "8.e3 (Blinda d4)",
+                                  myMove: "8...Ag4!",
+                                  summary: "Inchiodi il Cavallo f3 alla Donna d1!",
+                                  sequence: "8.e3 Ag4!",
+                                  tag: "INCHIODATURA f3",
+                                  tagType: "rose",
+                                  children: [
+                                    {
+                                      id: "b-bird-cc6-9oo",
+                                      situation: "9.O-O (Arrocca)",
+                                      myMove: "9...De7!",
+                                      summary: "Colleghi le Torri, punti su e3 e mantieni un netto vantaggio posizionale (occhio nel mediogioco a non spingere ...a5 lasciando indifeso b6!).",
+                                      sequence: "9.O-O De7!",
+                                      tag: "VANTAGGIO NERO",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: "b-bird-2e3",
+          situation: "2.e3 (RIFIUTATO — Il Bianco non mangia e5)",
+          myMove: "2...exf4! 3.exf4 d5! 4.Cf3 Ad6! 5.d4 Cf6! 6.Ad3 O-O! 7.O-O c5! 8.c3 Cc6! 9.Ce5 Db6!",
+          summary: "Apri il centro, piazzi l'Alfiere in d6 contro f4 e colpisci d4 con ...c5 e ...Db6!",
+          sequence: "2.e3 exf4! 3.exf4 d5! 4.Cf3 Ad6!",
+          tag: "RIFIUTATO",
+          tagType: "blue",
+          children: []
+        }
+      ]
     },
     {
       id: "b-1g3",
@@ -6615,9 +6799,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v27_scandi_2e5_3c3') {
+      if (localStorage.getItem('chess_tree_version') !== 'v28_bird_from_legal_fix') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v27_scandi_2e5_3c3');
+        localStorage.setItem('chess_tree_version', 'v28_bird_from_legal_fix');
       }
       loadCustomMoves();
       resetToHome();
