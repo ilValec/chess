@@ -3318,6 +3318,49 @@
                       children: []
                     }
                   ]
+                },
+                {
+                  id: "b-sc-3cc3-5d4-6ag5",
+                  situation: "5.d4 c6 6.Ag5 (Il Bianco sviluppa l'Alfiere in g5 — La tua partita)",
+                  myMove: "6...Af5! (Prima di chiudere con ...e6!)",
+                  summary: "Tira fuori l'Alfiere chiaro in f5 PRIMA di giocare ...e6, così non resta murato dietro la catena di pedoni!",
+                  sequence: "3.Cc3 Da5 4.Cf3 Cf6 5.d4 c6 6.Ag5 Af5!",
+                  tag: "ALFIERE FUORI PRIMA DI e6",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-sc-3cc3-6ag5-7a3",
+                      situation: "7.a3 (Prepara b4 sull'ala di Donna — Come nella tua partita)",
+                      myMove: "7...e6!",
+                      summary: "Ora che l'Alfiere è già in f5, chiudi con 7...e6! e prepari ...Cbd7 e ...Ad6.",
+                      sequence: "7.a3 e6!",
+                      tag: "CENTRO SOLIDO",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-sc-3cc3-7a3-8ad3",
+                          situation: "8.Ad3 (Contende l'Alfiere f5)",
+                          myMove: "8...Axd3! (oppure 8...Cbd7)",
+                          summary: "Se cambi 8...Axd3! 9.Dxd3, togli al Bianco l'Alfiere attivo e riduci la pressione.",
+                          sequence: "8.Ad3 Axd3!",
+                          tag: "CAMBIO ALFIERI",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-sc-3cc3-8ad3-9dxd3",
+                              situation: "9.Dxd3 (Riprende con la Donna)",
+                              myMove: "9...Cbd7! (Attenzione ad arroccare lungo se il Bianco spinge b4-b5!)",
+                              summary: "Sviluppi il Cavallo: valuta bene dove mettere il Re e NON arroccare lungo alla cieca se il Bianco ha già b4-b5 pronto sull'ala di Donna!",
+                              sequence: "9.Dxd3 Cbd7!",
+                              tag: "OCCHIO AL RE (NO O-O-O ALLA CIECA)",
+                              tagType: "rose",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -6799,9 +6842,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v28_bird_from_legal_fix') {
+      if (localStorage.getItem('chess_tree_version') !== 'v31_scandi_5d4_6ag5_7a3') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v28_bird_from_legal_fix');
+        localStorage.setItem('chess_tree_version', 'v31_scandi_5d4_6ag5_7a3');
       }
       loadCustomMoves();
       resetToHome();
