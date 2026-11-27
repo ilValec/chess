@@ -6507,6 +6507,60 @@
           ]
         }
       ]
+    },
+    {
+      id: "b-1e3-d5-2cf3-cc6",
+      situation: "1.e3 d5 2.Cf3 Cc6 3.d4 Cf6 (Struttura tipo Zukertort / Chigorin — La tua partita)",
+      myMove: "4...Dd6!",
+      summary: "Centralizzi la Donna in d6 per controllare e5 e preparare la spinta ...e5 o ...Ag4.",
+      sequence: "1.e3 d5 2.Cf3 Cc6 3.d4 Cf6 4...Dd6!",
+      tag: "CONTROLLO e5",
+      tagType: "blue",
+      children: [
+        {
+          id: "b-1e3-d5-4ab5-dd6",
+          situation: "4.Ab5 a6 (Il Bianco punta al Cavallo c6)",
+          myMove: "5...a6!",
+          summary: "Chiedi subito all'Alfiere b5 cosa vuole fare: o cambia in c6 o torna indietro perdendo un tempo.",
+          sequence: "4.Ab5 a6!",
+          tag: "DOMANDA ALL'ALFIERE",
+          tagType: "emerald",
+          children: [
+            {
+              id: "b-1e3-d5-5dd3-a6",
+              situation: "5.Dd3 (Difende il centro / collega i pezzi)",
+              myMove: "5...Ad7!",
+              summary: "Sviluppi l'Alfiere chiaro e prepari l'arrocco o la rottura ...e5 tenendo la Donna al sicuro.",
+              sequence: "5.Dd3 Ad7!",
+              tag: "SVILUPPO SOLIDO",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-1e3-d5-6axc6-dxc6",
+                  situation: "6.Axc6+ Dxc6 (Cambio sull'ala di Donna — La tua partita)",
+                  myMove: "6...Dxc6!",
+                  summary: "Riprendi con la Donna mantenendo la coppia degli Alfieri e il controllo centrale.",
+                  sequence: "6.Axc6+ Dxc6!",
+                  tag: "COPPIA ALFIERI",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-1e3-d5-7cc3-dxc6",
+                      situation: "7.Cc3 (Sviluppo del Cavallo bianco)",
+                      myMove: "7...e6!",
+                      summary: "Apri la diagonale per l'Alfiere f8 e prepari ...Ad6 / ...Cf6 / ...O-O con struttura compatta.",
+                      sequence: "7.Cc3 e6!",
+                      tag: "STRUTTURA COMPATTA",
+                      tagType: "blue",
+                      children: []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
         ]
       }
@@ -6950,9 +7004,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v33_vs_nimzowitsch_1e4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v34_zukertort_chigorin_1e3_d5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v33_vs_nimzowitsch_1e4');
+        localStorage.setItem('chess_tree_version', 'v34_zukertort_chigorin_1e3_d5');
       }
       loadCustomMoves();
       resetToHome();
