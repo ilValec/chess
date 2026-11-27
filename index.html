@@ -2450,6 +2450,60 @@
               ]
             }
           ]
+        },
+        {
+          id: "w-1e4-e6-2d4-cc6",
+          situation: "1.e4 e6 2.d4 Cc6 (Il Nero gioca tipo Nimzowitsch / cavallo su c6 — La tua partita)",
+          myMove: "3.Cf3!",
+          summary: "Sviluppi il Cavallo in modo naturale e mantieni il centro solido con e4 + d4.",
+          sequence: "1.e4 e6 2.d4 Cc6 3.Cf3!",
+          tag: "CENTRO + SVILUPPO",
+          tagType: "emerald",
+          children: [
+            {
+              id: "w-1e4-e6-3cf3-3cf6",
+              situation: "3...Cf6 (Pressione su e4)",
+              myMove: "4.Cc3!",
+              summary: "Difendi e4 con un pezzo attivo e prepari l'uscita dell'Alfiere chiaro.",
+              sequence: "3...Cf6 4.Cc3!",
+              tag: "DIFESA ATTIVA",
+              tagType: "blue",
+              children: [
+                {
+                  id: "w-1e4-e6-4cc3-4ab4",
+                  situation: "4...Ab4+ (Scacco tipico Nimzowitsch — La tua partita)",
+                  myMove: "5.Ad2!",
+                  summary: "Pari lo scacco sviluppando l'Alfiere senza rovinare la struttura dei pedoni (eviti il raddoppio dei pedoni su c).",
+                  sequence: "4...Ab4+ 5.Ad2!",
+                  tag: "STRUTTURA SANA",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "w-1e4-e6-5ad2-5d5",
+                      situation: "5...d5 (Il Nero sfida il centro)",
+                      myMove: "6.e5!",
+                      summary: "Spingi e5 guadagnando spazio centrale e costringendo il Cavallo f6 a muoversi.",
+                      sequence: "5...d5 6.e5!",
+                      tag: "SPAZIO CENTRALE",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "w-1e4-e6-6e5-6ce4",
+                          situation: "6...Ce4 (Il Cavallo cerca una casa attiva)",
+                          myMove: "7.Ad3!",
+                          summary: "Sviluppi l'Alfiere sull'ala di Re e prepari l'arrocco corto tenendo la posizione elastica.",
+                          sequence: "6...Ce4 7.Ad3!",
+                          tag: "VERSO L'ARROCCO",
+                          tagType: "emerald",
+                          children: []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -6896,9 +6950,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v32_scotch_4d6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v33_vs_nimzowitsch_1e4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v32_scotch_4d6');
+        localStorage.setItem('chess_tree_version', 'v33_vs_nimzowitsch_1e4');
       }
       loadCustomMoves();
       resetToHome();
