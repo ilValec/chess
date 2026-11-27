@@ -1096,6 +1096,60 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "w-sc-4d6",
+                  situation: "4...d6 (Difesa solida e lenta del Nero — La tua partita)",
+                  myMove: "5.Cxd4!",
+                  summary: "Riprendi subito il pedone centrale con un Cavallo attivo al centro e sviluppo rapido.",
+                  sequence: "1.e4 e5 2.Cf3 Cc6 3.d4 exd4 4.Ac4! d6 5.Cxd4!",
+                  tag: "RECUPERO CENTRALE",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "w-sc-4d6-5cf6",
+                      situation: "5...Cf6 (Sviluppa il Cavallo e attacca e4)",
+                      myMove: "6.Cc3!",
+                      summary: "Difendi e4 con un pezzo attivo e mantieni il vantaggio di spazio e sviluppo.",
+                      sequence: "5...Cf6 6.Cc3!",
+                      tag: "SVILUPPO + DIFESA e4",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "w-sc-4d6-6ae7",
+                          situation: "6...Ae7 (Prepara l'arrocco corto)",
+                          myMove: "7.O-O!",
+                          summary: "Metti il Re al sicuro prima che il Nero arrocchi e tieni pronta la spinta f4 o Te1.",
+                          sequence: "6...Ae7 7.O-O!",
+                          tag: "ARROCCO RAPIDO",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-sc-4d6-7oo",
+                              situation: "7...O-O (Arrocca corto anche il Nero)",
+                              myMove: "8.Ag5!",
+                              summary: "Sviluppi l'ultimo pezzo leggero e metti pressione sul Cavallo f6/d4.",
+                              sequence: "7...O-O 8.Ag5!",
+                              tag: "SVILUPPO COMPLETO",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "w-sc-4d6-8te8",
+                                  situation: "8...Te8 (Sviluppo/pressione su e4)",
+                                  myMove: "9.Te1!",
+                                  summary: "Difendi solidamente e4 con la Torre e resti con posizione più fluida e attiva.",
+                                  sequence: "8...Te8 9.Te1!",
+                                  tag: "VANTAGGIO BIANCO",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -6842,9 +6896,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v31_scandi_5d4_6ag5_7a3') {
+      if (localStorage.getItem('chess_tree_version') !== 'v32_scotch_4d6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v31_scandi_5d4_6ag5_7a3');
+        localStorage.setItem('chess_tree_version', 'v32_scotch_4d6');
       }
       loadCustomMoves();
       resetToHome();
