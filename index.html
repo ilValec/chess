@@ -840,6 +840,49 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      id: "w-sg-5c3-ab6-6cg5",
+                      situation: "5...Ab6 6.Cg5 (Attacco immediato su f7 — La tua partita)",
+                      myMove: "6.Cg5!",
+                      summary: "Metti pressione su f7, ma attenzione a non bruciare pezzi se il Nero difende e arrocca corto.",
+                      sequence: "1.e4 e5 2.Cf3 Cc6 3.d4 exd4 4.Ac4 Ac5 5.c3 Ab6 6.Cg5!",
+                      tag: "PRESSIONE SU f7",
+                      tagType: "amber",
+                      children: [
+                        {
+                          id: "w-sg-6cg5-6ch6",
+                          situation: "6...Ch6 (Il Nero difende f7 col Cavallo)",
+                          myMove: "7.Cxf7!",
+                          summary: "Catturi su f7 per aprire la colonna/posizione attorno al Re nero, ma valuta bene se hai abbastanza pezzi in attacco prima di spingerti troppo.",
+                          sequence: "6...Ch6 7.Cxf7!",
+                          tag: "TAGLIO SU f7",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "w-sg-7cxf7-7cxf7",
+                              situation: "7...Cxf7 (Il Nero riprende col Cavallo)",
+                              myMove: "8.Dh5!",
+                              summary: "Porti la Donna in h5 puntando su f7 e mantenendo tensione sull'ala di Re.",
+                              sequence: "7...Cxf7 8.Dh5!",
+                              tag: "DONNA IN h5",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "w-sg-8dh5-8oo",
+                                  situation: "8...O-O (Il Nero arroccha corto — La tua partita)",
+                                  myMove: "9.Ag5!",
+                                  summary: "Sviluppi l'Alfiere tenendo viva la pressione: non buttare via pezzi senza una via forzata e occhio alla sicurezza del tuo Re al centro.",
+                                  sequence: "8...O-O 9.Ag5!",
+                                  tag: "ATTENZIONE AL RE",
+                                  tagType: "rose",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -7004,9 +7047,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v34_zukertort_chigorin_1e3_d5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v35_scotch_gambit_6cg5_ch6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v34_zukertort_chigorin_1e3_d5');
+        localStorage.setItem('chess_tree_version', 'v35_scotch_gambit_6cg5_ch6');
       }
       loadCustomMoves();
       resetToHome();
