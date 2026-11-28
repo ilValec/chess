@@ -1902,6 +1902,27 @@
                                       tag: "VANTAGGIO BIANCO",
                                       tagType: "emerald",
                                       children: []
+                                    },
+                                    {
+                                      id: "w-ck-panov-9ab5-9ad7",
+                                      situation: "9...Ad7 (Il Nero risponde con Ad7 invece di arroccare subito — La tua partita)",
+                                      myMove: "9.O-O!",
+                                      summary: "Metti subito il Re al sicuro con l'arrocco corto prima che si aprano scacchi o linee centrali: evita di restare col Re esposto al centro!",
+                                      sequence: "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Cf6 5.Cc3 e6 6.Cf3 Ab4 7.cxd5 Cxd5 8.Ad2 Cc6 9.Ab5 Ad7 9.O-O!",
+                                      tag: "RE AL SICURO (O-O)",
+                                      tagType: "emerald",
+                                      children: [
+                                        {
+                                          id: "w-ck-panov-9ad7-10cxd5",
+                                          situation: "10.Cxd5 (Cambi i Cavalli al centro)",
+                                          myMove: "10.Cxd5!",
+                                          summary: "Risolvi la tensione centrale con un pezzo attivo; se il Nero riprende di Alfiere o Donna, tieni il Re già arroccato e pronto.",
+                                          sequence: "10.Cxd5!",
+                                          tag: "CAMBIO CENTRALE",
+                                          tagType: "blue",
+                                          children: []
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -7101,9 +7122,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v36_carokann_panov_4c4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v37_carokann_panov_9ad7') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v36_carokann_panov_4c4');
+        localStorage.setItem('chess_tree_version', 'v37_carokann_panov_9ad7');
       }
       loadCustomMoves();
       resetToHome();
