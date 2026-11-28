@@ -2135,6 +2135,60 @@
               tag: "PEDONE VANTAGGIO",
               tagType: "rose",
               children: []
+            },
+            {
+              id: "w-ck-1e4-c6-2d4-d5-3exd5-4c4",
+              situation: "3...cxd5 4.c4 (Attacco Panov contro la Caro-Kann — La tua partita)",
+              myMove: "4.c4!",
+              summary: "Metti subito pressione sul centro nero e crei tensione prima che il Nero completi lo sviluppo.",
+              sequence: "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4!",
+              tag: "ATTACCO PANOV",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-ck-panov-4cf6",
+                  situation: "4...Cf6 (Sviluppo del Cavallo e pressione su d5)",
+                  myMove: "5.Cc3!",
+                  summary: "Sviluppi il Cavallo naturale e sostieni il centro senza fretta.",
+                  sequence: "4...Cf6 5.Cc3!",
+                  tag: "SVILUPPO NATURALE",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-ck-panov-5e6",
+                      situation: "5...e6 (Il Nero chiude la catena per sostenere d5)",
+                      myMove: "6.Cf3!",
+                      summary: "Sviluppi l'altro Cavallo e prepari l'arrocco corto tenendo vivo il centro.",
+                      sequence: "5...e6 6.Cf3!",
+                      tag: "PRONTO ALL'ARROCCO",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-ck-panov-6ab4",
+                          situation: "6...Ab4 (Chiodatura del Cavallo c3 — La tua partita)",
+                          myMove: "7.cxd5!",
+                          summary: "Risolvi la tensione centrale al momento giusto e apri linee per i tuoi pezzi.",
+                          sequence: "6...Ab4 7.cxd5!",
+                          tag: "ROTTURA CENTRALE",
+                          tagType: "amber",
+                          children: [
+                            {
+                              id: "w-ck-panov-7cxd5-7cxd5",
+                              situation: "7...Cxd5 (Il Nero riprende al centro col Cavallo)",
+                              myMove: "8.Ad2!",
+                              summary: "Sviluppi l'Alfiere chiaro e prepari l'arrocco corto (O-O) con posizione attiva.",
+                              sequence: "7...Cxd5 8.Ad2!",
+                              tag: "SVILUPPO + ARROCCO",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -7047,9 +7101,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v35_scotch_gambit_6cg5_ch6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v36_carokann_panov_4c4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v35_scotch_gambit_6cg5_ch6');
+        localStorage.setItem('chess_tree_version', 'v36_carokann_panov_4c4');
       }
       loadCustomMoves();
       resetToHome();
