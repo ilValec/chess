@@ -3792,6 +3792,38 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "b-sc-3dd8-6ag5-ab4-7dd2",
+                  situation: "6...Ab4 7.Dd2 (Il Bianco propone il cambio delle Donne — La tua partita)",
+                  myMove: "7...Ce4!",
+                  summary: "Centralizzi il Cavallo in e4 attaccando la Donna e forzando la semplificazione o il ritiro del Bianco.",
+                  sequence: "3.Cc3 Dd8 4.d4 Cf6 5.Cf3 e6 6.Ag5 Ab4 7.Dd2 Ce4!",
+                  tag: "CAVALLO IN e4",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-sc-7dd2-ce4-8axd8",
+                      situation: "8.Axd8 (Il Bianco cattura la Donna in d8)",
+                      myMove: "8...Cxd2!",
+                      summary: "Riprendi in d2 col Cavallo guadagnando tempo e aprendo la strada per attivare il Re e le Torri.",
+                      sequence: "8.Axd8 Cxd2!",
+                      tag: "RIPRESA ATTIVA",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-sc-8axd8-cxd2-9cxd2",
+                          situation: "9.Cxd2 (Il Bianco riprende il Cavallo in d2)",
+                          myMove: "9...Rxd8!",
+                          summary: "Porti il Re al centro in d8 senza perdere l'Alfiere: ora sviluppa con calma (...Cc6, ...Ad7, ...Rc7) e tieni d'occhio l'ala di Re.",
+                          sequence: "9.Cxd2 Rxd8!",
+                          tag: "RE AL CENTRO",
+                          tagType: "emerald",
+                          children: []
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -7327,9 +7359,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v41_scandi_3dd8_4d4_e5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v42_scandi_6ag5_ab4_7dd2_ce4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v41_scandi_3dd8_4d4_e5');
+        localStorage.setItem('chess_tree_version', 'v42_scandi_6ag5_ab4_7dd2_ce4');
       }
       loadCustomMoves();
       resetToHome();
