@@ -6397,6 +6397,60 @@
               tag: "RIFIUTATO #4",
               tagType: "blue",
               children: []
+            },
+            {
+              id: "b-1d4-c5-2cc3-3dxc5",
+              situation: "1.d4 d5 2.Cc3 c5 3.dxc5 (Il Bianco cattura il pedone c5 — La tua partita)",
+              myMove: "3...Cf6!",
+              summary: "Sviluppi il Cavallo in modo naturale e prepari la ripresa o il controgioco centrale senza andare in affanno.",
+              sequence: "1.d4 d5 2.Cc3 c5 3.dxc5 Cf6!",
+              tag: "SVILUPPO CAVALLO",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-1d4-c5-3dxc5-cf6-4e3",
+                  situation: "4.e3 (Il Bianco chiude la diagonale e sostiene il centro)",
+                  myMove: "4...h6!",
+                  summary: "Controlli g5 e prepari il gioco sull'ala di Re / controspinta centrale con ...e5.",
+                  sequence: "4.e3 h6!",
+                  tag: "CONTROLLO g5",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-1d4-c5-4e3-h6-5df3",
+                      situation: "5.Df3 (La Donna bianca si muove presto — La tua partita)",
+                      myMove: "5...e5!",
+                      summary: "Prendi il centro con forza e apri spazio per i tuoi Alfieri e Cavalli.",
+                      sequence: "5.Df3 e5!",
+                      tag: "SPINTA CENTRALE",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-1d4-c5-5df3-e5-6e4",
+                          situation: "6.e4 (Il Bianco spinge al centro per bloccare)",
+                          myMove: "6...d4!",
+                          summary: "Chiudi il centro guadagnando spazio e costringendo i Cavalli bianchi a cercare case laterali.",
+                          sequence: "6.e4 d4!",
+                          tag: "SPAZIO CENTRALE",
+                          tagType: "amber",
+                          children: [
+                            {
+                              id: "b-1d4-c5-6e4-d4-7cd5",
+                              situation: "7.Cd5 (Il Cavallo bianco salta in d5)",
+                              myMove: "7...Cxd5!",
+                              summary: "Cambi il Cavallo attivo del Bianco e mantieni solida la struttura centrale prima di completare sviluppo e arrocco.",
+                              sequence: "7.Cd5 Cxd5!",
+                              tag: "CAMBIO ATTIVO",
+                              tagType: "blue",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -7683,9 +7737,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v48_qpo_chigorin_irish_1d4_d5_2cc3_c5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v49_qpo_chigorin_3dxc5_cf6_4e3_h6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v48_qpo_chigorin_irish_1d4_d5_2cc3_c5');
+        localStorage.setItem('chess_tree_version', 'v49_qpo_chigorin_3dxc5_cf6_4e3_h6');
       }
       loadCustomMoves();
       resetToHome();
