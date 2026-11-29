@@ -1367,6 +1367,60 @@
               tag: "BLUNDER DA PUNIRE",
               tagType: "rose",
               children: []
+            },
+            {
+              id: "w-2ko-3ad6-4ac4-cf6",
+              situation: "1.e4 e5 2.Cf3 Cc6 3.d4 Ad6 4.Ac4 Cf6 (Two Knights Open — La tua partita)",
+              myMove: "5.Ag5!",
+              summary: "Sviluppi l'Alfiere inchiodando/disturbando la difesa nera e tieni viva la pressione centrale.",
+              sequence: "1.e4 e5 2.Cf3 Cc6 3.d4 Ad6 4.Ac4 Cf6 5.Ag5!",
+              tag: "SVILUPPO + PRESSIONE",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-2ko-5ag5-5cxd4",
+                  situation: "5...Cxd4 (Il Nero cattura in d4)",
+                  myMove: "6.Cxd4!",
+                  summary: "Riprendi in d4 con il Cavallo mantenendo i pezzi centrali attivi.",
+                  sequence: "5...Cxd4 6.Cxd4!",
+                  tag: "RIPRESA ATTIVA",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-2ko-6cxd4-6exd4",
+                      situation: "6...exd4 (Il Nero riprende di pedone in d4)",
+                      myMove: "7.Dxd4!",
+                      summary: "Recuperi il pedone con la Donna al centro e prepari sviluppo rapido.",
+                      sequence: "6...exd4 7.Dxd4!",
+                      tag: "RECUPERO CENTRALE",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-2ko-7dxd4-7oo",
+                          situation: "7...O-O (Il Nero arroccha corto)",
+                          myMove: "8.Cc3!",
+                          summary: "Sviluppi il Cavallo in c3 e prepari l'arrocco.",
+                          sequence: "7...O-O 8.Cc3!",
+                          tag: "SVILUPPO CAVALLO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "w-2ko-8cc3-8ae7",
+                              situation: "8...Ae7 (Il Nero sviluppa l'Alfiere)",
+                              myMove: "9.O-O-O!",
+                              summary: "Arrocchi lungo ma occhio a 9...Cg4: tieni difeso il centro e non regalare e5 o f2 senza compenso.",
+                              sequence: "8...Ae7 9.O-O-O!",
+                              tag: "OCCHIO A 9...Cg4",
+                              tagType: "rose",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -7122,9 +7176,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v37_carokann_panov_9ad7') {
+      if (localStorage.getItem('chess_tree_version') !== 'v38_two_knights_open_9cg4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v37_carokann_panov_9ad7');
+        localStorage.setItem('chess_tree_version', 'v38_two_knights_open_9cg4');
       }
       loadCustomMoves();
       resetToHome();
