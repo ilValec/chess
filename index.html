@@ -2784,6 +2784,60 @@
               ]
             }
           ]
+        },
+        {
+          id: "w-fr-1e4-e6-2d4-2dh4",
+          situation: "2...Dh4 (Il Nero tira fuori subito la Donna in h4 contro 2.d4 — La tua partita)",
+          myMove: "3.Cc3!",
+          summary: "Sviluppi il Cavallo difendendo e4 e guadagnando tempo sulla Donna esposta del Nero.",
+          sequence: "1.e4 e6 2.d4 Dh4 3.Cc3!",
+          tag: "SVILUPPO + DIFESA e4",
+          tagType: "emerald",
+          children: [
+            {
+              id: "w-fr-2dh4-3cc3-3ab4",
+              situation: "3...Ab4 (Il Nero inchioda il Cavallo e mette pressione su e4)",
+              myMove: "4.Ce2!",
+              summary: "Sviluppi l'altro Cavallo tenendo saldo il centro e preparando l'arrocco corto senza sfilacciare i pedoni.",
+              sequence: "3...Ab4 4.Ce2!",
+              tag: "CENTRO SOLIDO",
+              tagType: "blue",
+              children: [
+                {
+                  id: "w-fr-4ce2-4d5",
+                  situation: "4...d5 (Il Nero sfida il centro)",
+                  myMove: "5.a3!",
+                  summary: "Chiedi subito all'Alfiere b4 cosa vuole fare: se cambia in c3, guadagni sviluppo o coppia degli Alfieri.",
+                  sequence: "4...d5 5.a3!",
+                  tag: "DOMANDA ALL'ALFIERE",
+                  tagType: "amber",
+                  children: [
+                    {
+                      id: "w-fr-5a3-5axc3",
+                      situation: "5...Axc3+ (Il Nero cattura in c3 con scacco)",
+                      myMove: "6.Cxc3!",
+                      summary: "Riprendi con il Cavallo mantenendo coordinazione e preparazione dell'arrocco.",
+                      sequence: "5...Axc3+ 6.Cxc3!",
+                      tag: "RIPRESA ATTIVA",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-fr-6cxc3-6dxe4",
+                          situation: "6...dxe4 (Il Nero cattura il pedone in e4 — La tua partita)",
+                          myMove: "7.g3!",
+                          summary: "Attacchi la Donna in h4 guadagnando tempo e prepari il fianchetto in g2 + arrocco corto con forte iniziativa.",
+                          sequence: "6...dxe4 7.g3!",
+                          tag: "ATTACCO ALLA DONNA",
+                          tagType: "emerald",
+                          children: []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -7575,9 +7629,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v46_ck_panov_4dxc4_5axc4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v47_french_2dh4_3cc3_ab4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v46_ck_panov_4dxc4_5axc4');
+        localStorage.setItem('chess_tree_version', 'v47_french_2dh4_3cc3_ab4');
       }
       loadCustomMoves();
       resetToHome();
