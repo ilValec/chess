@@ -1421,6 +1421,60 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "w-sc-3cf6",
+              situation: "3...Cf6 (Il Nero non riprende in d4 e attacca e4 col Cavallo — La tua partita)",
+              myMove: "4.dxe5!",
+              summary: "Catturi il pedone centrale e metti subito alla prova la struttura nera.",
+              sequence: "1.e4 e5 2.Cf3 Cc6 3.d4 Cf6 4.dxe5!",
+              tag: "CATTURA CENTRALE",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-sc-3cf6-4cxe5",
+                  situation: "4...Cxe5 (Il Nero riprende in e5 col Cavallo)",
+                  myMove: "5.Ac4!",
+                  summary: "Sviluppi l'Alfiere puntando su f7 e preparando pressione immediata sul lato di Re.",
+                  sequence: "4...Cxe5 5.Ac4!",
+                  tag: "MIRA SU f7",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-sc-5ac4-5c6",
+                      situation: "5...c6 (Il Nero rafforza d5 / chiude il centro)",
+                      myMove: "6.Cf3!",
+                      summary: "Sviluppi il Cavallo naturale tenendo vivo il centro e pronto per l'arrocco corto.",
+                      sequence: "5...c6 6.Cf3!",
+                      tag: "SVILUPPO + ARROCCO",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-sc-5ac4-5ae7",
+                          situation: "5...Ae7 (Sviluppo passivo/difensivo del Nero — La tua partita)",
+                          myMove: "6.Dd5!",
+                          summary: "Metti pressione su e5 e f7 costringendo il Nero a difendersi con precisione.",
+                          sequence: "5...Ae7 6.Dd5!",
+                          tag: "PRESSIONE TATTICA",
+                          tagType: "amber",
+                          children: [
+                            {
+                              id: "w-sc-6dd5-6d6",
+                              situation: "6...d6 (Il Nero difende e5 ma lascia varchi sulle case chiare)",
+                              myMove: "7.Df7+!",
+                              summary: "Colpisci su f7 per trascinare il Re nero fuori casa e cercare attacco diretto.",
+                              sequence: "6...d6 7.Df7+!",
+                              tag: "ATTACCO AL RE",
+                              tagType: "rose",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -7219,9 +7273,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v39_scandi_6ad2_dc7_7ac4_e6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v40_scotch_3cf6_4dxe5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v39_scandi_6ad2_dc7_7ac4_e6');
+        localStorage.setItem('chess_tree_version', 'v40_scotch_3cf6_4dxe5');
       }
       loadCustomMoves();
       resetToHome();
