@@ -5615,6 +5615,49 @@
           tag: "TOGLIE ARROCCO",
           tagType: "blue",
           children: []
+        },
+        {
+          id: "b-sc-2df3",
+          situation: "2.Df3 (Il Bianco tira fuori subito la Donna invece di 2.exd5 — La tua partita)",
+          myMove: "2...dxe4!",
+          summary: "Catturi il pedone e guadagni spazio/tempi mentre la Donna bianca è esposta al centro/ala di Re.",
+          sequence: "1.e4 d5 2.Df3 dxe4!",
+          tag: "CATTURA + TEMPO",
+          tagType: "emerald",
+          children: [
+            {
+              id: "b-sc-2df3-3dxe4",
+              situation: "3.Dxe4 (La Donna bianca riprende in e4)",
+              myMove: "3...Cf6!",
+              summary: "Sviluppi il Cavallo attaccando subito la Donna bianca e guadagnando un tempo gratis.",
+              sequence: "3.Dxe4 Cf6!",
+              tag: "SVILUPPO CON TEMPO",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-sc-3dxe4-4da4",
+                  situation: "4.Da4+ (Il Bianco dà scacco con la Donna — La tua partita)",
+                  myMove: "4...Cc6!",
+                  summary: "Pari lo scacco sviluppando il Cavallo naturale e tenendo il centro solido senza panico.",
+                  sequence: "4.Da4+ Cc6!",
+                  tag: "PARATA NATURALE",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-sc-4da4-5ab5",
+                      situation: "5.Ab5 (L'Alfiere bianco punta a c6)",
+                      myMove: "5...Ad7!",
+                      summary: "Difendi il Cavallo c6 con l'Alfiere tenendo i pezzi coordinati e preparando ...a6 / ...e6.",
+                      sequence: "5.Ab5 Ad7!",
+                      tag: "DIFESA SOLIDA",
+                      tagType: "blue",
+                      children: []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -8243,9 +8286,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v51_scandi_mega_expansion_5ad3_5ac4_5ae2_5d4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v52_kp_1e4_d5_2df3_dxe4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v51_scandi_mega_expansion_5ad3_5ac4_5ae2_5d4');
+        localStorage.setItem('chess_tree_version', 'v52_kp_1e4_d5_2df3_dxe4');
       }
       loadCustomMoves();
       resetToHome();
