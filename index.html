@@ -3824,6 +3824,60 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "b-sc-3cc3-da5-4cf3-cf6",
+                  situation: "4.Cf3 Cf6 (Sviluppo dei Cavalli dopo 3.Cc3 Da5 — La tua partita)",
+                  myMove: "4...Cf6!",
+                  summary: "Sviluppi il Cavallo in modo naturale e mantieni pressione sul centro prima che il Bianco scelga dove mettere l'Alfiere.",
+                  sequence: "3.Cc3 Da5 4.Cf3 Cf6!",
+                  tag: "SVILUPPO CAVALLO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "b-sc-4cf3-cf6-5ac4",
+                      situation: "5.Ac4 (Il Bianco punta su f7 con l'Alfiere)",
+                      myMove: "5...Af5!",
+                      summary: "Tiri fuori l'Alfiere campo chiaro prima di chiudere con ...e6, controllando le case centrali e l'ala di Re.",
+                      sequence: "5.Ac4 Af5!",
+                      tag: "ALFIERE FUORI",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-sc-5ac4-af5-6oo",
+                          situation: "6.O-O (Il Bianco arroccha corto)",
+                          myMove: "6...e6!",
+                          summary: "Sostieni la struttura e apri la diagonale per l'Alfiere scuro tenendo solido il centro.",
+                          sequence: "6.O-O e6!",
+                          tag: "STRUTTURA SOLIDA",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-sc-6oo-e6-7a3",
+                              situation: "7.a3 (Il Bianco prepara la spinta b4 sull'ala di Donna — La tua partita)",
+                              myMove: "7...c6!",
+                              summary: "Prepari ...Dc7 e la rottura ...c5 / arrocco lungo, tenendo d'occhio le spinte del Bianco sull'ala di Donna.",
+                              sequence: "7.a3 c6!",
+                              tag: "PREPARA ...c5 / O-O-O",
+                              tagType: "amber",
+                              children: [
+                                {
+                                  id: "b-sc-7a3-c6-8b4",
+                                  situation: "8.b4 (Il Bianco spinge sull'ala di Donna)",
+                                  myMove: "8...Dc7!",
+                                  summary: "Metti la Donna in c7 al sicuro e pronta a sostenere il centro o l'ala di Re; occhio a non regalare pezzi in b6 senza compenso.",
+                                  sequence: "8.b4 Dc7!",
+                                  tag: "DONNA IN c7",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -7359,9 +7413,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v42_scandi_6ag5_ab4_7dd2_ce4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v43_scandi_4cf3_5ac4_af5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v42_scandi_6ag5_ab4_7dd2_ce4');
+        localStorage.setItem('chess_tree_version', 'v43_scandi_4cf3_5ac4_af5');
       }
       loadCustomMoves();
       resetToHome();
