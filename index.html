@@ -1673,6 +1673,60 @@
                   tag: "PEDONE IN PIÙ",
                   tagType: "rose",
                   children: []
+                },
+                {
+                  id: "w-phil-3exd4-4c5",
+                  situation: "4...c5 (Il Nero contrattacca subito sul lato di Donna invece di sviluppare — La tua partita)",
+                  myMove: "5.Cg5!",
+                  summary: "Attacchi subito f7 approfittando della spinta ...c5 che lascia varchi sull'ala di Re; non bruciare 45 secondi se la mossa è chiara.",
+                  sequence: "1.e4 e5 2.Cf3 d6 3.d4 exd4 4.Ac4 c5 5.Cg5!",
+                  tag: "MIRA SU f7",
+                  tagType: "rose",
+                  children: [
+                    {
+                      id: "w-phil-4c5-5cg5-5ch6",
+                      situation: "5...Ch6 (Il Nero difende f7 col Cavallo in h6 — La tua partita)",
+                      myMove: "6.Df3!",
+                      summary: "Aumenti la pressione su f7 e tieni d'occhio le case chiare senza impantanarti a lungo sull'orologio.",
+                      sequence: "5...Ch6 6.Df3!",
+                      tag: "PRESSIONE SU f7",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-phil-5ch6-6df3-6dc7",
+                          situation: "6...Dc7 (La Donna nera difende f7 — La tua partita)",
+                          myMove: "7.c3!",
+                          summary: "Prepari la rottura centrale e lo sviluppo rapido dei pezzi/arrocco invece di farti trascinare in schermaglie lente.",
+                          sequence: "6...Dc7 7.c3!",
+                          tag: "SVILUPPO + CENTRO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "w-phil-6dc7-7c3-7cc6",
+                              situation: "7...Cc6 (Sviluppo del Cavallo nero)",
+                              myMove: "8.O-O!",
+                              summary: "Metti subito il Re al sicuro con l'arrocco corto prima che si aprano linee o scacchi.",
+                              sequence: "7...Cc6 8.O-O!",
+                              tag: "RE AL SICURO",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "w-phil-7cc6-8oo-8ce5",
+                                  situation: "8...Ce5 (Il Cavallo nero salta in e5 — La tua partita)",
+                                  myMove: "9.De2!",
+                                  summary: "Tieni la Donna attiva e difendi con ordine senza regalare pezzi o colonne aperte.",
+                                  sequence: "8...Ce5 9.De2!",
+                                  tag: "ORDINE E DIFESA",
+                                  tagType: "amber",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -8405,9 +8459,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v54_scandi_4d3_c6_5ad2_dc7') {
+      if (localStorage.getItem('chess_tree_version') !== 'v55_philidor_4c5_5cg5_ch6_6df3') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v54_scandi_4d3_c6_5ad2_dc7');
+        localStorage.setItem('chess_tree_version', 'v55_philidor_4c5_5cg5_ch6_6df3');
       }
       loadCustomMoves();
       resetToHome();
