@@ -3876,6 +3876,60 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      id: "b-sc-3cc3-da5-4cf3-cf6-5g3",
+                      situation: "5.g3 (Il Bianco prepara il fianchetto sull'ala di Re — La tua partita)",
+                      myMove: "5...Af5!",
+                      summary: "Sviluppi l'Alfiere campo chiaro fuori dalla catena di pedoni e controlli le case centrali chiave.",
+                      sequence: "3.Cc3 Da5 4.Cf3 Cf6 5.g3 Af5!",
+                      tag: "ALFIERE ATTIVO",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-sc-5g3-af5-6ag2",
+                          situation: "6.Ag2 (L'Alfiere bianco completa il fianchetto)",
+                          myMove: "6...e5!",
+                          summary: "Prendi spazio al centro e metti pressione sulle case centrali prima che il Bianco consolidi d3/O-O.",
+                          sequence: "6.Ag2 e5!",
+                          tag: "SPINTA CENTRALE",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-sc-6ag2-e5-7oo",
+                              situation: "7.O-O (Il Bianco arroccha corto)",
+                              myMove: "7...Cbd7!",
+                              summary: "Sviluppi il secondo Cavallo in d7 collegando i pezzi e tenendo aperta l'opzione dell'arrocco lungo.",
+                              sequence: "7.O-O Cbd7!",
+                              tag: "SVILUPPO + FLESSIBILITÀ",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "b-sc-7oo-cbd7-8d3",
+                                  situation: "8.d3 (Il Bianco sostiene e4 e chiude il centro)",
+                                  myMove: "8...O-O-O!",
+                                  summary: "Metti il Re al sicuro sull'ala di Donna e prepari il controgioco con i pezzi attivi e le Torri.",
+                                  sequence: "8.d3 O-O-O!",
+                                  tag: "ARROCCO LUNGO",
+                                  tagType: "amber",
+                                  children: [
+                                    {
+                                      id: "b-sc-8d3-ooo-9ad2",
+                                      situation: "9.Ad2 (Il Bianco sviluppa l'Alfiere o prepara Ce4)",
+                                      myMove: "9...c6!",
+                                      summary: "Rafforzi la struttura centrale e liberi la Donna/le case sull'ala di Donna senza scoprirti.",
+                                      sequence: "9.Ad2 c6!",
+                                      tag: "STRUTTURA SOLIDA",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -7413,9 +7467,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v43_scandi_4cf3_5ac4_af5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v44_scandi_5g3_af5_6ag2_e5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v43_scandi_4cf3_5ac4_af5');
+        localStorage.setItem('chess_tree_version', 'v44_scandi_5g3_af5_6ag2_e5');
       }
       loadCustomMoves();
       resetToHome();
