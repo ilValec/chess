@@ -1479,6 +1479,60 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "w-sc-3cf6-4cxe5-5cxe5",
+                  situation: "4...Cxe5 (Il Nero riprende in e5 col Cavallo — Alternativa a 5.Ac4)",
+                  myMove: "5.Cxe5!",
+                  summary: "Elimini il Cavallo centrale nero e apri la colonna f.",
+                  sequence: "3.Cf6 4.dxe5 Cxe5 5.Cxe5!",
+                  tag: "CAMBIO CENTRALE",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-sc-5cxe5-5fxe5",
+                      situation: "5...fxe5 (Il Nero riprende di pedone f — La tua partita)",
+                      myMove: "6.Ac4!",
+                      summary: "Sviluppi l'Alfiere puntando su f7 mantenendo la pressione sull'ala di Re.",
+                      sequence: "5...fxe5 6.Ac4!",
+                      tag: "MIRA SU f7",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-sc-6ac4-6ac5",
+                          situation: "6...Ac5 (Il Nero sviluppa l'Alfiere — La tua partita)",
+                          myMove: "7.Axf7+!",
+                          summary: "Colpisci su f7 per attirare il Re nero, ma valuta bene se hai una continuazione vincente prima di cambiare le Donne.",
+                          sequence: "6...Ac5 7.Axf7+!",
+                          tag: "SCACCO SU f7",
+                          tagType: "amber",
+                          children: [
+                            {
+                              id: "w-sc-7axf7-7rxf7",
+                              situation: "7...Rxf7 (Il Re nero cattura l'Alfiere)",
+                              myMove: "8.Dd5+!",
+                              summary: "Dai scacco scoprendo/attaccando e tieni d'occhio la risposta del Re nero: evita di entrare in finali sfavorevoli senza vantaggio materiale.",
+                              sequence: "7...Rxf7 8.Dd5+!",
+                              tag: "SCACCO ATTIVO",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "w-sc-8dd5-8re8",
+                                  situation: "8...Re8 (Il Re nero torna in e8 — La tua partita)",
+                                  myMove: "9.Dxe5+!",
+                                  summary: "Recuperi il pedone in e5, ma attenzione a non farti semplificare in posizioni passive con il Re esposto.",
+                                  sequence: "8...Re8 9.Dxe5+!",
+                                  tag: "RECUPERO e5",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -8286,9 +8340,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v52_kp_1e4_d5_2df3_dxe4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v53_scotch_3cf6_5cxe5_fxe5_6ac4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v52_kp_1e4_d5_2df3_dxe4');
+        localStorage.setItem('chess_tree_version', 'v53_scotch_3cf6_5cxe5_fxe5_6ac4');
       }
       loadCustomMoves();
       resetToHome();
