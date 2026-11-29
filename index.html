@@ -2252,6 +2252,60 @@
                   tag: "RIFIUTATO #3",
                   tagType: "blue",
                   children: []
+                },
+                {
+                  id: "w-ck-panov-4dxc4",
+                  situation: "4...dxc4 (Il Nero accetta il pedone su c4 — La tua partita)",
+                  myMove: "5.Axc4!",
+                  summary: "Riprendi subito il pedone con l'Alfiere attivo e mantieni rapido lo sviluppo senza regalare tempi.",
+                  sequence: "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 dxc4 5.Axc4!",
+                  tag: "RECUPERO + ATTIVITÀ",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "w-ck-4dxc4-5cf6",
+                      situation: "5...Cf6 (Sviluppo del Cavallo nero)",
+                      myMove: "6.Cf3!",
+                      summary: "Sviluppi il Cavallo naturale e prepari l'arrocco corto in sicurezza.",
+                      sequence: "5...Cf6 6.Cf3!",
+                      tag: "SVILUPPO NATURALE",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "w-ck-5cf6-6ag4",
+                          situation: "6...Ag4 (Il Nero inchioda il Cavallo f3)",
+                          myMove: "7.Cc3!",
+                          summary: "Sviluppi l'altro Cavallo e completi l'armonia dei pezzi prima di decidere come gestire la tensione al centro.",
+                          sequence: "6...Ag4 7.Cc3!",
+                          tag: "SVILUPPO COMPLETO",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-ck-6ag4-7e6",
+                              situation: "7...e6 (Il Nero chiude la catena per sostenere il gioco — La tua partita)",
+                              myMove: "8.O-O!",
+                              summary: "Metti subito il Re al sicuro con l'arrocco corto prima che si aprano scacchi o linee centrali: evita di bloccarti a lungo senza un piano.",
+                              sequence: "7...e6 8.O-O!",
+                              tag: "RE AL SICURO",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "w-ck-7e6-8ae7",
+                                  situation: "8...Ae7 (Il Nero sviluppa l'Alfiere)",
+                                  myMove: "9.h3!",
+                                  summary: "Chiedi all'Alfiere in g4 cosa vuole fare e tieni l'iniziativa senza farti trascinare in calcoli infiniti.",
+                                  sequence: "8...Ae7 9.h3!",
+                                  tag: "DOMANDA ALL'ALFIERE",
+                                  tagType: "amber",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -7521,9 +7575,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v45_scandi_3de6_4ae2_cc6_5d4_dd7') {
+      if (localStorage.getItem('chess_tree_version') !== 'v46_ck_panov_4dxc4_5axc4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v45_scandi_3de6_4ae2_cc6_5d4_dd7');
+        localStorage.setItem('chess_tree_version', 'v46_ck_panov_4dxc4_5axc4');
       }
       loadCustomMoves();
       resetToHome();
