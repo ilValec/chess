@@ -3485,6 +3485,60 @@
           ]
         }
       ]
+    },
+    {
+      id: "w-1d4-d5-2cc3-c5",
+      situation: "1.d4 d5 2.Cc3 c5 (Il Nero spinge subito ...c5 contro 1.d4 2.Cc3 — La tua partita)",
+      myMove: "3.Ae3!",
+      summary: "Sviluppi l'Alfiere sostenendo il centro e tenendo pronta la ripresa in d4 senza lasciare il Cavallo indifeso.",
+      sequence: "1.d4 d5 2.Cc3 c5 3.Ae3!",
+      tag: "SVILUPPO + SOSTEGNO",
+      tagType: "emerald",
+      children: [
+        {
+          id: "w-1d4-c5-3ae3-3cxd4",
+          situation: "3...cxd4 (Il Nero cattura in d4)",
+          myMove: "4.Axd4!",
+          summary: "Riprendi in d4 con l'Alfiere attivo e mantieni rapido lo sviluppo.",
+          sequence: "3...cxd4 4.Axd4!",
+          tag: "RIPRESA ATTIVA",
+          tagType: "blue",
+          children: [
+            {
+              id: "w-1d4-c5-4axd4-4cc6",
+              situation: "4...Cc6 (Il Nero attacca l'Alfiere in d4)",
+              myMove: "5.Ac5!",
+              summary: "Tieni l'Alfiere attivo su una diagonale fastidiosa per il Nero senza perdere tempo a rintanarti.",
+              sequence: "4...Cc6 5.Ac5!",
+              tag: "ALFIERE FASTIDIOSO",
+              tagType: "amber",
+              children: [
+                {
+                  id: "w-1d4-c5-5ac5-5da5",
+                  situation: "5...Da5 (La Donna nera attacca c5)",
+                  myMove: "6.b4!",
+                  summary: "Difendi l'Alfiere guadagnando spazio sull'ala di Donna e attaccando la Donna nera.",
+                  sequence: "5...Da5 6.b4!",
+                  tag: "SPINTA + ATTACCO",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "w-1d4-c5-6b4-6dc7",
+                      situation: "6...Dc7 (Il Nero ritira la Donna in c7)",
+                      myMove: "7.Dxd5!",
+                      summary: "Catturi il pedone centrale con la Donna: occhio alle risposte del Nero (...Ae6 / ...Cf6) e completa in fretta sviluppo e arrocco.",
+                      sequence: "6...Dc7 7.Dxd5!",
+                      tag: "RECUPERO PEDONE",
+                      tagType: "emerald",
+                      children: []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
         ]
       },
@@ -7629,9 +7683,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v47_french_2dh4_3cc3_ab4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v48_qpo_chigorin_irish_1d4_d5_2cc3_c5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v47_french_2dh4_3cc3_ab4');
+        localStorage.setItem('chess_tree_version', 'v48_qpo_chigorin_irish_1d4_d5_2cc3_c5');
       }
       loadCustomMoves();
       resetToHome();
