@@ -3082,6 +3082,60 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "w-sc-1e4-d5-3cc3-3dd8",
+              situation: "3...Dd8 (Il Nero ritira subito la Donna in d8 invece di tenerla attiva — La tua partita)",
+              myMove: "4.d4!",
+              summary: "Mossa migliore: occupi il centro con due pedoni e prendi subito spazio e iniziativa sullo sviluppo.",
+              sequence: "1.e4 d5 2.exd5 Dxd5 3.Cc3 Dd8 4.d4!",
+              tag: "MOSSA MIGLIORE (CENTRO)",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-sc-3dd8-4d4-4e5",
+                  situation: "4...e5 (Il Nero contrattacca al centro — La tua partita)",
+                  myMove: "5.Cf3!",
+                  summary: "Sviluppi il Cavallo naturale mettendo pressione su e5 e tenendo solido il centro.",
+                  sequence: "4...e5 5.Cf3!",
+                  tag: "SVILUPPO + PRESSIONE",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-sc-5cf3-5ag4",
+                      situation: "5...Ag4 (Il Nero inchioda il Cavallo f3 — La tua partita)",
+                      myMove: "6.h3!",
+                      summary: "Chiedi subito all'Alfiere cosa vuole fare: se cambia in f3, riprendi con la Donna attiva e guadagni linee.",
+                      sequence: "5...Ag4 6.h3!",
+                      tag: "DOMANDA ALL'ALFIERE",
+                      tagType: "amber",
+                      children: [
+                        {
+                          id: "w-sc-6h3-6axf3",
+                          situation: "6...Axf3 (Il Nero cattura in f3)",
+                          myMove: "7.Dxf3!",
+                          summary: "Riprendi con la Donna in posizione attiva e tieni d'occhio d5 / il centro.",
+                          sequence: "6...Axf3 7.Dxf3!",
+                          tag: "DONNA ATTIVA",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-sc-7dxf3-7exd4",
+                              situation: "7...exd4 (Il Nero cattura in d4 — La tua partita)",
+                              myMove: "8.Cd5!",
+                              summary: "Piazzi il Cavallo al centro in d5 colpendo c7 e tenendo viva l'iniziativa prima di spingerti troppo.",
+                              sequence: "7...exd4 8.Cd5!",
+                              tag: "AVAMPOSTO d5",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -7273,9 +7327,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v40_scotch_3cf6_4dxe5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v41_scandi_3dd8_4d4_e5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v40_scotch_3cf6_4dxe5');
+        localStorage.setItem('chess_tree_version', 'v41_scandi_3dd8_4d4_e5');
       }
       loadCustomMoves();
       resetToHome();
