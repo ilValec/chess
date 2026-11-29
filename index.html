@@ -3641,6 +3641,49 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "b-sc-3cc3-5cf6-6ad2",
+                  situation: "5...Cf6 6.Ad2 (Il Bianco sviluppa l'Alfiere in d2 — La tua partita)",
+                  myMove: "6...Dc7!",
+                  summary: "Metti la Donna in c7 tenendo d'occhio e5 e c2, ma prepara l'uscita dell'Alfiere f8 e non scoprire l'ala di Donna alla leggera.",
+                  sequence: "3.Cc3 Da5 4.d4 c6 5.Cf3 Cf6 6.Ad2 Dc7!",
+                  tag: "DONNA IN c7",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "b-sc-6ad2-dc7-7ac4",
+                      situation: "7.Ac4 (Il Bianco punta su f7 e sul centro)",
+                      myMove: "7...e6!",
+                      summary: "Chiudi il centro in modo solido, ma ricorda: l'Alfiere f8 resta da attivare e occhio a dove metti il Re se il Bianco spinge sull'ala di Donna.",
+                      sequence: "7.Ac4 e6!",
+                      tag: "CENTRO SOLIDO",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-sc-7ac4-e6-8oo",
+                          situation: "8.O-O (Il Bianco arroccha corto — La tua partita)",
+                          myMove: "8...Cbd7!",
+                          summary: "Sviluppi il Cavallo in d7 collegando i pezzi e tenendo elastica la scelta tra spinta centrale e sicurezza del Re.",
+                          sequence: "8.O-O Cbd7!",
+                          tag: "SVILUPPO CAVALLO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-sc-8oo-cbd7-9de2",
+                              situation: "9.De2 (Il Bianco collega le Torri / prepara Td1 e Te1)",
+                              myMove: "9...Ad6!",
+                              summary: "Attivi l'Alfiere verso il lato di Re e eviti di indebolire a caso i pedoni dell'ala di Donna prima di arroccare.",
+                              sequence: "9.De2 Ad6!",
+                              tag: "ALFIERE ATTIVO",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -7176,9 +7219,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v38_two_knights_open_9cg4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v39_scandi_6ad2_dc7_7ac4_e6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v38_two_knights_open_9cg4');
+        localStorage.setItem('chess_tree_version', 'v39_scandi_6ad2_dc7_7ac4_e6');
       }
       loadCustomMoves();
       resetToHome();
