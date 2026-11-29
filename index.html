@@ -2535,6 +2535,49 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "w-si-1e4-c5-2cf3-cc6-3d4-d5",
+              situation: "3...d5 (Il Nero spinge subito al centro contro 3.d4 — La tua partita)",
+              myMove: "4.Cc3!",
+              summary: "Sviluppi il Cavallo naturale tenendo vivo il centro e preparando la ripresa in d4 o e4.",
+              sequence: "1.e4 c5 2.Cf3 Cc6 3.d4 d5 4.Cc3!",
+              tag: "SVILUPPO CENTRALE",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-si-3d5-4cc3-dxe4",
+                  situation: "4...dxe4 (Il Nero cattura il pedone e4)",
+                  myMove: "5.Cxe4!",
+                  summary: "Riprendi in e4 con il Cavallo centralizzato e pronto a colpire sul centro/ala di Re.",
+                  sequence: "4...dxe4 5.Cxe4!",
+                  tag: "CAVALLO CENTRALIZZATO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-si-5cxe4-f5",
+                      situation: "5...f5 (Il Nero attacca il Cavallo e spinge sull'ala di Re — La tua partita)",
+                      myMove: "6.Cxc5!",
+                      summary: "Catturi il pedone debole su c5 e guadagni materiale, ma occhio alla sicurezza del tuo Re e non andare a caccia di Torri lasciando buchi sull'ala di Re.",
+                      sequence: "5...f5 6.Cxc5!",
+                      tag: "CATTURA + OCCHIO AL RE",
+                      tagType: "amber",
+                      children: [
+                        {
+                          id: "w-si-6cxc5-cf6",
+                          situation: "6...Cf6 (Il Nero sviluppa il Cavallo per riprendere e attaccare)",
+                          myMove: "7.Ac4!",
+                          summary: "Sviluppi l'Alfiere puntando su f7 e prepari l'arrocco corto in fretta prima che la posizione si apra.",
+                          sequence: "6...Cf6 7.Ac4!",
+                          tag: "SVILUPPO + ARROCCO",
+                          tagType: "emerald",
+                          children: []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -7737,9 +7780,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v49_qpo_chigorin_3dxc5_cf6_4e3_h6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v50_sicilian_3d5_4cc3_dxe4_5cxe4_f5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v49_qpo_chigorin_3dxc5_cf6_4e3_h6');
+        localStorage.setItem('chess_tree_version', 'v50_sicilian_3d5_4cc3_dxe4_5cxe4_f5');
       }
       loadCustomMoves();
       resetToHome();
