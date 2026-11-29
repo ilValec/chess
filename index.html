@@ -3136,6 +3136,60 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "w-sc-1e4-d5-3cc3-3de6",
+              situation: "3...De6+ (Il Nero dà scacco con la Donna invece di giocarla su a5/f6/d8 — La tua partita)",
+              myMove: "4.Ae2!",
+              summary: "Pari lo scacco sviluppando l'Alfiere in modo naturale e tenendo pronto il centro.",
+              sequence: "1.e4 d5 2.exd5 Dxd5 3.Cc3 De6+ 4.Ae2!",
+              tag: "PARATA + SVILUPPO",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-sc-3de6-4ae2-4cc6",
+                  situation: "4...Cc6 (Sviluppo del Cavallo nero)",
+                  myMove: "5.d4!",
+                  summary: "Prendi il centro con due pedoni e guadagni spazio e iniziativa.",
+                  sequence: "4...Cc6 5.d4!",
+                  tag: "CENTRO FORTE",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-sc-5d4-5dd7",
+                      situation: "5...Dd7 (Il Nero ritira la Donna in d7 — La tua partita)",
+                      myMove: "6.Cf3!",
+                      summary: "Sviluppi il Cavallo naturale e continui a mettere pressione sul centro.",
+                      sequence: "5...Dd7 6.Cf3!",
+                      tag: "SVILUPPO NATURALE",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-sc-6cf3-6cf6",
+                          situation: "6...Cf6 (Sviluppo del Cavallo nero in f6)",
+                          myMove: "7.Af4!",
+                          summary: "Sviluppi l'Alfiere fuori dalla catena di pedoni controllando case centrali importanti.",
+                          sequence: "6...Cf6 7.Af4!",
+                          tag: "ALFIERE ATTIVO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "w-sc-7af4-7cd5",
+                              situation: "7...Cd5 (Il Cavallo nero salta al centro in d5)",
+                              myMove: "8.Cxd5!",
+                              summary: "Cambi il Cavallo attivo del Nero e tieni solida la struttura centrale.",
+                              sequence: "7...Cd5 8.Cxd5!",
+                              tag: "SEMPLIFICAZIONE",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -7467,9 +7521,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v44_scandi_5g3_af5_6ag2_e5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v45_scandi_3de6_4ae2_cc6_5d4_dd7') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v44_scandi_5g3_af5_6ag2_e5');
+        localStorage.setItem('chess_tree_version', 'v45_scandi_3de6_4ae2_cc6_5d4_dd7');
       }
       loadCustomMoves();
       resetToHome();
