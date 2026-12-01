@@ -5536,6 +5536,71 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "b-sc-2e5-3ab5-4cc3",
+                  situation: "4.Cc3 (Il Bianco sviluppa il Cavallo invece di 4.Cf3 — La tua partita)",
+                  myMove: "4...f6!",
+                  summary: "Attacchi subito il pedone avanzato e5 per aprire linee e controgioco centrale.",
+                  sequence: "2.e5 c5! 3.Ab5+ Cc6! 4.Cc3 f6!",
+                  tag: "ROTTURA 4...f6!",
+                  tagType: "rose",
+                  children: [
+                    {
+                      id: "b-sc-4cc3-f6-5exf6",
+                      situation: "5.exf6 (Il Bianco cattura in f6)",
+                      myMove: "5...Cxf6!",
+                      summary: "Riprendi con il Cavallo mantenendo i pezzi attivi e pronti a colpire il centro e l'ala di Re.",
+                      sequence: "5.exf6 Cxf6!",
+                      tag: "RIPRESA ATTIVA",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-sc-5cxf6-6df3",
+                          situation: "6.Df3 (La Donna bianca si muove presto — La tua partita)",
+                          myMove: "6...Ag4!",
+                          summary: "Sviluppi l'Alfiere fuori dalla catena attaccando/inchiodando e preparando la spinta centrale.",
+                          sequence: "6.Df3 Ag4!",
+                          tag: "ALFIERE ATTIVO",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-sc-6df3-ag4-7dg3",
+                              situation: "7.Dg3 (La Donna bianca sposta sulla diagonale verso g7)",
+                              myMove: "7...d4!",
+                              summary: "Spingi al centro guadagnando spazio e costringendo il Cavallo c3 a cercare case laterali.",
+                              sequence: "7.Dg3 d4!",
+                              tag: "CUNEO CENTRALE",
+                              tagType: "amber",
+                              children: [
+                                {
+                                  id: "b-sc-7dg3-d4-8ce4",
+                                  situation: "8.Ce4 (Il Cavallo bianco salta in e4 — La tua partita)",
+                                  myMove: "8...Af5!",
+                                  summary: "Attacchi subito il Cavallo in e4 e difendi g6 tenendo l'iniziativa.",
+                                  sequence: "8.Ce4 Af5!",
+                                  tag: "ATTACCO SU e4",
+                                  tagType: "rose",
+                                  children: [
+                                    {
+                                      id: "b-sc-8ce4-af5-9cxf6",
+                                      situation: "9.Cxf6+ (Il Bianco cattura in f6 con scacco)",
+                                      myMove: "9...exf6!",
+                                      summary: "Riprendi di pedone aprendo la colonna e per le Torri e tenendo d'occhio i pezzi bianchi esposti.",
+                                      sequence: "9.Cxf6+ exf6!",
+                                      tag: "COLONNA e PRONTA",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -8676,9 +8741,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v56_owen_1b6_and_english_4bh3') {
+      if (localStorage.getItem('chess_tree_version') !== 'v57_scandi_2e5_3ab5_4cc3_f6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v56_owen_1b6_and_english_4bh3');
+        localStorage.setItem('chess_tree_version', 'v57_scandi_2e5_3ab5_4cc3_f6');
       }
       loadCustomMoves();
       resetToHome();
