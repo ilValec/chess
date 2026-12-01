@@ -2253,6 +2253,48 @@
                                           children: []
                                         }
                                       ]
+                                    },
+                                    {
+                                      id: "w-panov-amico-9ab5-ad7",
+                                      situation: "9...Ad7 (Il tuo amico gioca Ad7 dopo 7.Ad2 Cc6 8.cxd5 Cxd5 9.Ab5 — Partita col tuo amico)",
+                                      myMove: "10.O-O!",
+                                      summary: "Metti subito il Re al sicuro con l'arrocco corto prima di aprire la tensione al centro!",
+                                      sequence: "7.Ad2 Cc6 8.cxd5 Cxd5 9.Ab5 Ad7 10.O-O!",
+                                      tag: "ARROCCO CORTO",
+                                      tagType: "emerald",
+                                      children: [
+                                        {
+                                          id: "w-panov-amico-10oo",
+                                          situation: "10...O-O (Arrocca corto anche il tuo amico)",
+                                          myMove: "11.Cxd5!",
+                                          summary: "MOSSA MIGLIORE (#1 MOTORE): catturi il Cavallo centrale d5 creando doppio attacco tattico su b4 e c6!",
+                                          sequence: "10...O-O 11.Cxd5!",
+                                          tag: "MOSSA #1 MOTORE",
+                                          tagType: "rose",
+                                          children: [
+                                            {
+                                              id: "w-panov-amico-11exd5",
+                                              situation: "11...exd5 (Riprende di pedone — Errore del tuo amico!)",
+                                              myMove: "12.Axc6! (MAI 12.Axb4? che lascia riprendere Cxb4!)",
+                                              summary: "Cambi PRIMA in c6! Ora l'Alfiere b4 resta scoperto: su 12...Axc6 giochi 13.Axb4! (pezzo netto in più); su 12...bxc6 giochi 13.Axb4! (pezzo netto in più) oppure 13.Axb7!",
+                                              sequence: "11...exd5 12.Axc6! Axc6 13.Axb4!",
+                                              tag: "VINCE PEZZO NETTO!",
+                                              tagType: "rose",
+                                              children: []
+                                            },
+                                            {
+                                              id: "w-panov-amico-11axd2",
+                                              situation: "11...Axd2 (Il tuo amico cambia l'Alfiere in d2 invece di riprendere subito in d5)",
+                                              myMove: "12.Dxd2!",
+                                              summary: "Riprendi con la Donna in d2 salvando l'Alfiere e mantenendo il Cavallo d5 vivo o pronto a ritirarsi in c3/e3 con pedone netto di vantaggio (e se fa 12...exd5 hai già messo al sicuro entrambi i pezzi con posizione dominante!).",
+                                              sequence: "11...Axd2 12.Dxd2!",
+                                              tag: "PEZZO IN PIÙ / VANTAGGIO",
+                                              tagType: "emerald",
+                                              children: []
+                                            }
+                                          ]
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -8849,9 +8891,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v58_scotch_3f5_4dxe5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v59_panov_amico_11cxd5_12axc6_and_11axd2') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v58_scotch_3f5_4dxe5');
+        localStorage.setItem('chess_tree_version', 'v59_panov_amico_11cxd5_12axc6_and_11axd2');
       }
       loadCustomMoves();
       resetToHome();
