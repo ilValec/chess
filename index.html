@@ -1535,6 +1535,114 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "w-sc-3f5",
+              situation: "3...f5?! (Controspinta rara e scorretta del Nero contro 3.d4 — La tua partita)",
+              myMove: "4.dxe5! (MAI 4.Ac4?! che lascia fare 4...fxe4 5.Cg5 d5!)",
+              summary: "Mangi subito in e5 aprendo il centro contro il Re nero esposto sulla diagonale h5-e8!",
+              sequence: "1.e4 e5 2.Cf3 Cc6 3.d4 f5?! 4.dxe5!",
+              tag: "PUNIZIONE 3...f5?!",
+              tagType: "rose",
+              children: [
+                {
+                  id: "w-sc-3f5-4fxe4",
+                  situation: "4...fxe4 (Il Nero riprende in e4 attaccando il Cavallo f3)",
+                  myMove: "5.Cg5!",
+                  summary: "Salti subito in g5 attaccando e4 e puntando su f7 con la diagonale h5-e8 spalancata!",
+                  sequence: "4...fxe4 5.Cg5!",
+                  tag: "ATTACCO f7 + e4",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "w-sc-3f5-5cxe5",
+                      situation: "5...Cxe5 (Il Nero difende e4 col Cavallo)",
+                      myMove: "6.Cxe4!",
+                      summary: "Recuperi il pedone centralizzando il Cavallo con sviluppo fluido e struttura nera piena di buchi.",
+                      sequence: "5...Cxe5 6.Cxe4!",
+                      tag: "RECUPERO PULITO",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "w-sc-3f5-6cf6",
+                          situation: "6...Cf6 (Sviluppo del Cavallo nero)",
+                          myMove: "7.Cbc3!",
+                          summary: "Sviluppi l'altro Cavallo mantenendo dominio centrale e tempi sullo sviluppo.",
+                          sequence: "6...Cf6 7.Cbc3!",
+                          tag: "SVILUPPO ATTIVO",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-sc-3f5-7ab4",
+                              situation: "7...Ab4 (Il Nero inchioda c3)",
+                              myMove: "8.Dd4!",
+                              summary: "Centralizzi la Donna attaccando il Cavallo e5 e difendendo c3!",
+                              sequence: "7...Ab4 8.Dd4!",
+                              tag: "DONNA DOMINANTE",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "w-sc-3f5-8cc6",
+                                  situation: "8...Cc6 (Attacca la Donna)",
+                                  myMove: "9.Cxf6+!",
+                                  summary: "Rovini l'arrocco nero (9...gxf6 10.Dh4!) con vantaggio schiacciante (+2.5)!",
+                                  sequence: "8...Cc6 9.Cxf6+!",
+                                  tag: "VANTAGGIO DECISIVO",
+                                  tagType: "rose",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      id: "w-sc-3f5-5d5",
+                      situation: "5...d5 (Il Nero prova a chiudere con ...d5)",
+                      myMove: "6.e6!",
+                      summary: "Spinti il pedone in e6 creando la minaccia letale 7.Cf7! (forchetta su Donna e Torre h8)!",
+                      sequence: "5...d5 6.e6!",
+                      tag: "MINACCIA 7.Cf7!",
+                      tagType: "rose",
+                      children: [
+                        {
+                          id: "w-sc-3f5-6ch6",
+                          situation: "6...Ch6 (Unica mossa per coprire f7)",
+                          myMove: "7.Cc3!",
+                          summary: "Attacchi subito il pedone isolato d5 con Cc3 e Dh5+ in arrivo!",
+                          sequence: "6...Ch6 7.Cc3!",
+                          tag: "PRESSIONE SU d5",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-sc-3f5-5d5-7ab4",
+                              situation: "7...Ab4 (Inchioda c3)",
+                              myMove: "8.Dh5+!",
+                              summary: "Dai scacco sfruttando la diagonale h5-e8 aperta da 3...f5?!",
+                              sequence: "7...Ab4 8.Dh5+!",
+                              tag: "SCACCO SULLA DIAGONALE",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "w-sc-3f5-8rf8",
+                                  situation: "8...Rf8 (Perde l'arrocco)",
+                                  myMove: "9.Ad2!",
+                                  summary: "Schiodi c3 e prepari O-O-O con il Re nero incastrato e posizione vinta!",
+                                  sequence: "8...Rf8 9.Ad2!",
+                                  tag: "RE NERO INCASTRATO",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -8741,9 +8849,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v57_scandi_2e5_3ab5_4cc3_f6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v58_scotch_3f5_4dxe5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v57_scandi_2e5_3ab5_4cc3_f6');
+        localStorage.setItem('chess_tree_version', 'v58_scotch_3f5_4dxe5');
       }
       loadCustomMoves();
       resetToHome();
