@@ -1199,6 +1199,60 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "w-sc-4ac4-cge7",
+                  situation: "4...Cge7 (Il Nero sviluppa il Cavallo in e7 invece di 4...Ac5 o 4...Cf6 — La tua partita)",
+                  myMove: "5.Cg5!",
+                  summary: "Attacchi subito la debolezza su f7 costringendo il Nero a chiudere la diagonale con ...d5!",
+                  sequence: "1.e4 e5 2.Cf3 Cc6 3.d4 exd4 4.Ac4! Cge7 5.Cg5!",
+                  tag: "ATTACCO IMMEDIATO f7",
+                  tagType: "rose",
+                  children: [
+                    {
+                      id: "w-sc-4cge7-5cg5-5d5",
+                      situation: "5...d5 (Unica mossa per bloccare f7)",
+                      myMove: "6.exd5!",
+                      summary: "Spacchi subito il centro aprendo la colonna e sul Re nero ancora in e8!",
+                      sequence: "5...d5 6.exd5!",
+                      tag: "APERTURA COLONNA e",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-sc-5d5-6exd5-6cxd5",
+                          situation: "6...Cxd5 (Il Nero riprende in d5 con il Cavallo)",
+                          myMove: "7.Df3!",
+                          summary: "DOPPIO ATTACCO LETALE: punti contemporaneamente al Cavallo d5 e al punto debole f7!",
+                          sequence: "6...Cxd5 7.Df3!",
+                          tag: "DOPPIO ATTACCO d5/f7",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "w-sc-6cxd5-7df3-7ae6",
+                              situation: "7...Ae6 (Il Nero difende sia d5 che f7 con l'Alfiere — La tua partita)",
+                              myMove: "8.O-O!",
+                              summary: "Metti subito il Re al sicuro e prepari 9.Te1! inchiodando l'Alfiere e6 al Re nero!",
+                              sequence: "7...Ae6 8.O-O!",
+                              tag: "ARROCCO + PREPARA Te1!",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "w-sc-7ae6-8oo-8ac5",
+                                  situation: "8...Ac5 (Il Nero sviluppa l'Alfiere per arroccare)",
+                                  myMove: "9.Te1!",
+                                  summary: "Inchiodi l'Alfiere e6 e prepari Ce4 / Ad3 (OCCHIO nel mediogioco: NON lasciare mai l'Alfiere d3 indifeso quando sposti l'Alfiere c1!).",
+                                  sequence: "8...Ac5 9.Te1!",
+                                  tag: "INCHIODATURA COLONNA e",
+                                  tagType: "rose",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -9042,9 +9096,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v61_scandi_5d4_c6_6ad2_dc7_8ce2') {
+      if (localStorage.getItem('chess_tree_version') !== 'v62_scotch_4ac4_cge7_5cg5_7df3') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v61_scandi_5d4_c6_6ad2_dc7_8ce2');
+        localStorage.setItem('chess_tree_version', 'v62_scotch_4ac4_cge7_5cg5_7df3');
       }
       loadCustomMoves();
       resetToHome();
