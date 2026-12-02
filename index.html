@@ -1643,6 +1643,60 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "w-2ko-3ad6-4ac4-cf6-5cc3",
+              situation: "3...Ad6 4.Ac4 Cf6 (Variante solida con 5.Cc3 — La tua partita)",
+              myMove: "5.Cc3!",
+              summary: "Sviluppi il Cavallo difendendo e4 e preparando l'arrocco corto e la spinta d5.",
+              sequence: "1.e4 e5 2.Cf3 Cc6 3.d4 Ad6 4.Ac4 Cf6 5.Cc3!",
+              tag: "SVILUPPO + DIFESA e4",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-2ko-5cc3-5oo",
+                  situation: "5...O-O (Il Nero arroccha corto)",
+                  myMove: "6.O-O!",
+                  summary: "Metti anche tu il Re al sicuro con sviluppo completo e centro elastico.",
+                  sequence: "5...O-O 6.O-O!",
+                  tag: "RE AL SICURO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-2ko-6oo-6te8",
+                      situation: "6...Te8 (Il Nero mette la Torre sulla colonna e)",
+                      myMove: "7.a3!",
+                      summary: "Controlli b4 impedendo salti fastidiosi di Cavallo o Alfiere e prepari d5.",
+                      sequence: "6...Te8 7.a3!",
+                      tag: "CONTROLLO b4",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-2ko-7a3-7a6",
+                          situation: "7...a6 (Il Nero prepara ...b5)",
+                          myMove: "8.d5!",
+                          summary: "Spinti al centro cacciando il Cavallo c6 e guadagnando spazio decisivo!",
+                          sequence: "7...a6 8.d5!",
+                          tag: "SPINTA d5!",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "w-2ko-8d5-8b5",
+                              situation: "8...b5 (Il Nero contrattacca sull'Alfiere c4 — La tua partita)",
+                              myMove: "9.dxc6!",
+                              summary: "Catturi il Cavallo c6 (9...bxc4 10.Cd5!) rovinando la struttura dell'ala di Donna nera e prendendo l'iniziativa!",
+                              sequence: "8...b5 9.dxc6!",
+                              tag: "VANTAGGIO STRUTTURA",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -6122,6 +6176,71 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "b-sc-2cc3-3cce2-c5",
+              situation: "3.Cce2 (Il Cavallo bianco si ritira — Alternativa con 3...c5 — La tua partita)",
+              myMove: "3...c5!",
+              summary: "Consolidi il cuneo in d4 con ...c5 guadagnando spazio sull'ala di Donna e al centro.",
+              sequence: "1.e4 d5! 2.Cc3 d4! 3.Cce2 c5!",
+              tag: "CUNEO CONSOLIDATO",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "b-sc-3cce2-c5-4d3",
+                  situation: "4.d3 (Il Bianco apre l'Alfiere c1)",
+                  myMove: "4...Cc6!",
+                  summary: "Sviluppi il Cavallo controllando e5.",
+                  sequence: "4.d3 Cc6!",
+                  tag: "SVILUPPO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "b-sc-4d3-cc6-5cf3",
+                      situation: "5.Cf3 (Sviluppo naturale)",
+                      myMove: "5...f5!",
+                      summary: "Attacchi subito il centro bianco (oppure 5...e5! per blindare il centro con calma).",
+                      sequence: "5.Cf3 f5!",
+                      tag: "ROTTURA 5...f5!",
+                      tagType: "amber",
+                      children: [
+                        {
+                          id: "b-sc-5cf3-f5-6af4",
+                          situation: "6.Af4 (Il Bianco difende e5)",
+                          myMove: "6...fxe4!",
+                          summary: "Apri la colonna f per la Torre!",
+                          sequence: "6.Af4 fxe4!",
+                          tag: "COLONNA f APERTA",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-sc-6af4-fxe4-7dxe4",
+                              situation: "7.dxe4 (Riprende di pedone)",
+                              myMove: "7...Cf6!",
+                              summary: "Attacchi subito il pedone e4 con sviluppo rapido!",
+                              sequence: "7.dxe4 Cf6!",
+                              tag: "ATTACCO e4",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "b-sc-7dxe4-cf6-8e5",
+                                  situation: "8.e5 (Il Bianco spinge e5)",
+                                  myMove: "8...Cd5!",
+                                  summary: "Centralizzi il Cavallo in d5 (OCCHIO dopo 9.c3 Cxf4 10.Cxf4 Ag4 11.Ac4 Axf3 12.Dxf3 Cxe5 13.Ce6: sposta la Donna in 13...Db6! o 13...Dd7! — MAI 13...Cxf3+?? che regala la Donna!).",
+                                  sequence: "8.e5 Cd5!",
+                                  tag: "AVAMPOSTO d5 (OCCHIO DONNA!)",
+                                  tagType: "rose",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -8891,9 +9010,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v59_panov_amico_11cxd5_12axc6_and_11axd2') {
+      if (localStorage.getItem('chess_tree_version') !== 'v60_two_knights_5cc3_and_scandi_closed_3c5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v59_panov_amico_11cxd5_12axc6_and_11axd2');
+        localStorage.setItem('chess_tree_version', 'v60_two_knights_5cc3_and_scandi_closed_3c5');
       }
       loadCustomMoves();
       resetToHome();
