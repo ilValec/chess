@@ -4518,6 +4518,38 @@
                               ]
                             }
                           ]
+                        },
+                        {
+                          id: "b-sc-5cf3-6ad2-dc7-7ac4",
+                          situation: "6.Ad2 Dc7 7.Ac4 (Il Bianco sviluppa l'Alfiere in c4 invece di 6.Ac4 — La tua partita)",
+                          myMove: "7...Af5!",
+                          summary: "Sviluppi l'Alfiere chiaro fuori dalla catena; occhio che 6...Dc7 è un po' passivo e arroccare lungo con il Bianco attivo può esporre il Re.",
+                          sequence: "4.d4 c6 5.Cf3 Cf6 6.Ad2 Dc7 7.Ac4 Af5!",
+                          tag: "ALFIERE FUORI (OCCHIO O-O-O)",
+                          tagType: "amber",
+                          children: [
+                            {
+                              id: "b-sc-7ac4-af5-8ce2",
+                              situation: "8.Ce2 (Il Bianco manovra il Cavallo verso g3/f4 invece di arroccare subito)",
+                              myMove: "8...e6!",
+                              summary: "Blindi il centro e liberi l'Alfiere scuro tenendo solida la struttura.",
+                              sequence: "8.Ce2 e6!",
+                              tag: "CENTRO SOLIDO",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "b-sc-8ce2-e6-9cg3",
+                                  situation: "9.Cg3 (Il Cavallo bianco salta in g3 — La tua partita)",
+                                  myMove: "9...Ag4! (oppure 9...Ag6!)",
+                                  summary: "Inchiodi f3 con 9...Ag4! per togliere un difensore e ridurre la pressione sull'ala di Re prima di decidere dove mettere il Re.",
+                                  sequence: "9.Cg3 Ag4!",
+                                  tag: "INCHIODATURA f3",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
@@ -9010,9 +9042,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v60_two_knights_5cc3_and_scandi_closed_3c5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v61_scandi_5d4_c6_6ad2_dc7_8ce2') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v60_two_knights_5cc3_and_scandi_closed_3c5');
+        localStorage.setItem('chess_tree_version', 'v61_scandi_5d4_c6_6ad2_dc7_8ce2');
       }
       loadCustomMoves();
       resetToHome();
