@@ -7300,6 +7300,60 @@
               tag: "RIFIUTATO #3",
               tagType: "emerald",
               children: []
+            },
+            {
+              id: "b-lon-2af4-c5-3cf3-cxd4",
+              situation: "3.Cf3 cxd4 4.Dxd4 (Il Bianco riprende subito in d4 con la Donna — La tua partita)",
+              myMove: "4...Cc6!",
+              summary: "Sviluppi il Cavallo attaccando la Donna bianca e guadagnando un tempo gratis.",
+              sequence: "2.Af4 c5! 3.Cf3 cxd4 4.Dxd4 Cc6!",
+              tag: "TEMPO SUL CAVALLO",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "b-lon-4dxd4-cc6-5dd1",
+                  situation: "5.Dd1 (La Donna bianca torna indietro in d1 perdendo un tempo — La tua partita)",
+                  myMove: "5...Cf6!",
+                  summary: "Sviluppi il Cavallo naturale controllando e4 e mantenendo il ritmo sullo sviluppo.",
+                  sequence: "4...Cc6! 5.Dd1 Cf6!",
+                  tag: "SVILUPPO CAVALLO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "b-lon-5dd1-cf6-6c3",
+                      situation: "6.c3 (Il Bianco sostiene d4 e prepara lo schema London)",
+                      myMove: "6...Af5!",
+                      summary: "Porti l'Alfiere chiaro fuori dalla catena pedonale prima di chiudere con ...e6!",
+                      sequence: "5...Cf6! 6.c3 Af5!",
+                      tag: "ALFIERE FUORI",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-lon-6c3-af5-7e3",
+                          situation: "7.e3 (Il Bianco blinda d4 e chiude l'Alfiere c1)",
+                          myMove: "7...e6!",
+                          summary: "Blindi il centro e liberi l'Alfiere f8 tenendo solida la struttura.",
+                          sequence: "6...Af5! 7.e3 e6!",
+                          tag: "CENTRO SOLIDO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-lon-7e3-e6-8cbd2",
+                              situation: "8.Cbd2 (Sviluppo naturale del Cavallo bianco — La tua partita)",
+                              myMove: "8...h6!",
+                              summary: "Controlli g5 e prepari ...Ad6 + spinta centrale ...e5 con pieno controgioco contro il sistema London.",
+                              sequence: "7...e6! 8.Cbd2 h6!",
+                              tag: "CONTROLLO g5 + ...e5",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -9128,9 +9182,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v64_scandi_7h3_13g4_fork') {
+      if (localStorage.getItem('chess_tree_version') !== 'v65_london_2af4_c5_3cf3_cxd4_4dxd4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v64_scandi_7h3_13g4_fork');
+        localStorage.setItem('chess_tree_version', 'v65_london_2af4_c5_3cf3_cxd4_4dxd4');
       }
       loadCustomMoves();
       resetToHome();
