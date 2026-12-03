@@ -5258,6 +5258,38 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              id: "b-sc-5ad2-6cf3-7h3",
+                              situation: "7.h3 (Il Bianco gioca h3 per controllare g4 invece di sviluppare subito l'Alfiere — La tua partita)",
+                              myMove: "7...Af5!",
+                              summary: "Sviluppi l'Alfiere campo chiaro fuori dalla catena pedonale controllando e4 e g6.",
+                              sequence: "5.Ad2 Dc7 6.Cf3 Cf6 7.h3 Af5!",
+                              tag: "ALFIERE FUORI",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "b-sc-7h3-af5-8ag5",
+                                  situation: "8.Ag5 (Il Bianco sviluppa l'Alfiere in g5)",
+                                  myMove: "8...Cbd7!",
+                                  summary: "Sviluppi il secondo Cavallo in d7 collegando i pezzi e preparando ...e6 e l'arrocco lungo.",
+                                  sequence: "7...Af5 8.Ag5 Cbd7!",
+                                  tag: "SVILUPPO CAVALLO",
+                                  tagType: "blue",
+                                  children: [
+                                    {
+                                      id: "b-sc-8ag5-cbd7-9ac4",
+                                      situation: "9.Ac4 (Il Bianco sviluppa l'Alfiere in c4 — La tua partita)",
+                                      myMove: "9...e6!",
+                                      summary: "Blindi il centro e liberi l'Alfiere scuro mantenendo solida la struttura e pronto per l'arrocco lungo.",
+                                      sequence: "8...Cbd7 9.Ac4 e6!",
+                                      tag: "CENTRO SOLIDO",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         }
@@ -9096,9 +9128,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v62_scotch_4ac4_cge7_5cg5_7df3') {
+      if (localStorage.getItem('chess_tree_version') !== 'v63_scandi_5ad2_dc7_7h3_af5_8ag5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v62_scotch_4ac4_cge7_5cg5_7df3');
+        localStorage.setItem('chess_tree_version', 'v63_scandi_5ad2_dc7_7h3_af5_8ag5');
       }
       loadCustomMoves();
       resetToHome();
