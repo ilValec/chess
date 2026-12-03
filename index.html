@@ -2504,6 +2504,49 @@
                       tag: "ATTACCO DOPPIO",
                       tagType: "rose",
                       children: []
+                    },
+                    {
+                      id: "w-pan-4cf6-5cf3-ag4",
+                      situation: "5.Cf3 Ag4 (Sviluppi Cf3 prima di Cc3 e il Nero inchioda subito — La tua partita)",
+                      myMove: "6.h3!",
+                      summary: "Interroghi subito l'Alfiere g4: se cambia in f3 conquisti la coppia degli Alfieri e attivi la Donna su d5 e b7!",
+                      sequence: "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Cf6 5.Cf3 Ag4 6.h3!",
+                      tag: "COPPIA ALFIERI + ATTACCO",
+                      tagType: "rose",
+                      children: [
+                        {
+                          id: "w-pan-5cf3-6h3-axf3",
+                          situation: "6...Axf3 (Il Nero cede la coppia degli Alfieri)",
+                          myMove: "7.Dxf3!",
+                          summary: "Riprendi con la Donna attiva puntando subito su d5 e sulla diagonale lunga h1-a8!",
+                          sequence: "6...Axf3 7.Dxf3!",
+                          tag: "DONNA ATTIVA",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-pan-7dxf3-7e6",
+                              situation: "7...e6 (Il Nero blinda d5 e apre l'Alfiere f8)",
+                              myMove: "8.Cc3!",
+                              summary: "Sviluppi il Cavallo aggiungendo pressione su d5 (attenzione: d5 ora è attaccato due volte, da c4 e da Cc3!).",
+                              sequence: "7...e6 8.Cc3!",
+                              tag: "PRESSIONE SU d5",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "w-pan-8cc3-8cc6",
+                                  situation: "8...Cc6 (Il Nero difende d5 col Cavallo — La tua partita)",
+                                  myMove: "9.Ag5!",
+                                  summary: "Inchiodi l'unico difensore del pedone d5 e prepari 10.cxd5! + 11.Cxd5! conquistando spazio e iniziativa decisiva!",
+                                  sequence: "8...Cc6 9.Ag5!",
+                                  tag: "INCHIODATURA DECISIVA",
+                                  tagType: "rose",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -9182,9 +9225,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v65_london_2af4_c5_3cf3_cxd4_4dxd4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v66_panov_4cf6_5cf3_ag4_6h3_7dxf3') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v65_london_2af4_c5_3cf3_cxd4_4dxd4');
+        localStorage.setItem('chess_tree_version', 'v66_panov_4cf6_5cf3_ag4_6h3_7dxf3');
       }
       loadCustomMoves();
       resetToHome();
