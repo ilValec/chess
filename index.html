@@ -6483,7 +6483,7 @@
           id: "b-sc-1e4-d5-2cc3-e5",
           situation: "2.Cc3 e5?! (Controspinta 2...e5?! contro 2.Cc3 — La tua partita)",
           myMove: "3...Cf6! (dopo 3.exd5)",
-          summary: "ATTENZIONE: 2...e5?! lascia d5 delicato. Sviluppa il Cavallo in f6 e tieni d'occhio la difesa del pedone d5 prima di lanciare attacchi su f2.",
+          summary: "ATTENZIONE: 2...e5?! lascia d5 delicato. Controlla sempre la casa esatta (d4 vs e5) prima di catturare o spingere, sviluppa il Cavallo in f6 e tieni al sicuro il pedone d5 prima di attaccare su f2.",
           sequence: "1.e4 d5! 2.Cc3 e5?! 3.exd5 Cf6!",
           tag: "ATTENZIONE PEDONE d5",
           tagType: "rose",
@@ -9268,9 +9268,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v67_scandi_2cc3_e5_3exd5_cf6_5cg4_6df6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v68_scandi_2cc3_d4_fix') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v67_scandi_2cc3_e5_3exd5_cf6_5cg4_6df6');
+        localStorage.setItem('chess_tree_version', 'v68_scandi_2cc3_d4_fix');
       }
       loadCustomMoves();
       resetToHome();
