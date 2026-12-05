@@ -6478,6 +6478,49 @@
               ]
             }
           ]
+        },
+        {
+          id: "b-sc-1e4-d5-2cc3-e5",
+          situation: "2.Cc3 e5?! (Controspinta 2...e5?! contro 2.Cc3 — La tua partita)",
+          myMove: "3...Cf6! (dopo 3.exd5)",
+          summary: "ATTENZIONE: 2...e5?! lascia d5 delicato. Sviluppa il Cavallo in f6 e tieni d'occhio la difesa del pedone d5 prima di lanciare attacchi su f2.",
+          sequence: "1.e4 d5! 2.Cc3 e5?! 3.exd5 Cf6!",
+          tag: "ATTENZIONE PEDONE d5",
+          tagType: "rose",
+          children: [
+            {
+              id: "b-sc-2cc3-e5-4ac4",
+              situation: "4.Ac4 (Il Bianco sviluppa l'Alfiere puntando su f7)",
+              myMove: "4...Ac5!",
+              summary: "Sviluppi l'Alfiere sulla diagonale attiva controllando le case centrali.",
+              sequence: "4.Ac4 Ac5!",
+              tag: "ALFIERE ATTIVO",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-sc-4ac4-ac5-5d3",
+                  situation: "5.d3 (Il Bianco sostiene e4 e chiude la diagonale)",
+                  myMove: "5...Cg4!",
+                  summary: "Attacchi f2, ma occhio: se non hai la presa forzata, il pedone d5 può restare indifeso!",
+                  sequence: "5.d3 Cg4!",
+                  tag: "OCCHIO A d5!",
+                  tagType: "amber",
+                  children: [
+                    {
+                      id: "b-sc-5d3-cg4-6ch3",
+                      situation: "6.Ch3 (Il Bianco difende f2 col Cavallo — La tua partita)",
+                      myMove: "6...Df6!",
+                      summary: "Metti pressione su f2, ma controlla sempre che d5 non cada gratis e prepara lo sviluppo/arrocco e la spinta ...f5 se l'avversario si espone sull'ala di Re.",
+                      sequence: "6.Ch3 Df6!",
+                      tag: "PRESSIONE f2 + ...f5",
+                      tagType: "emerald",
+                      children: []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -9225,9 +9268,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v66_panov_4cf6_5cf3_ag4_6h3_7dxf3') {
+      if (localStorage.getItem('chess_tree_version') !== 'v67_scandi_2cc3_e5_3exd5_cf6_5cg4_6df6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v66_panov_4cf6_5cf3_ag4_6h3_7dxf3');
+        localStorage.setItem('chess_tree_version', 'v67_scandi_2cc3_e5_3exd5_cf6_5cg4_6df6');
       }
       loadCustomMoves();
       resetToHome();
