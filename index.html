@@ -5484,11 +5484,11 @@
                                   children: [
                                     {
                                       id: "b-sc-8af4-c6-9a3",
-                                      situation: "9.a3 (Il Bianco spinge a3 sull'ala di Donna — La tua partita)",
-                                      myMove: "9...O-O-O! (oppure 9...Ae7!)",
-                                      summary: "Metti il Re al sicuro con 9...O-O-O! (o sviluppa 9...Ae7!), tenendo sempre la Donna fuori dalla presa dell'Alfiere bianco.",
-                                      sequence: "8.Af4 c6! 9.a3 O-O-O!",
-                                      tag: "RE AL SICURO",
+                                      situation: "9.a3 (Il Bianco spinge a3 sull'ala di Donna preparando b4 — La tua partita)",
+                                      myMove: "9...Ae7!",
+                                      summary: "Sviluppi l'Alfiere e mantieni flessibile dove mettere il Re (O-O o O-O-O) senza infilarlo subito sotto la spinta a3/b4 del Bianco; occhio a non lasciare mai la Donna in c7 sotto l'Alfiere chiaro bianco (12.Axc7).",
+                                      sequence: "8.Af4 c6! 9.a3 Ae7!",
+                                      tag: "SVILUPPO + FLESSIBILITÀ",
                                       tagType: "emerald",
                                       children: []
                                     }
@@ -9689,9 +9689,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v76_scandi_5ac4_af5_6d3_8af4_c6_no_dc7_hang') {
+      if (localStorage.getItem('chess_tree_version') !== 'v77_scandi_9a3_ae7_clear') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v76_scandi_5ac4_af5_6d3_8af4_c6_no_dc7_hang');
+        localStorage.setItem('chess_tree_version', 'v77_scandi_9a3_ae7_clear');
       }
       loadCustomMoves();
       resetToHome();
