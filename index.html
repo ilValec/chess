@@ -6325,6 +6325,71 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "b-sc-2e5-c5-3cf3",
+              situation: "3.Cf3 (Il Bianco sviluppa il Cavallo invece di 3.Ab5+ o 3.Cc3 — La tua partita)",
+              myMove: "3...Cc6!",
+              summary: "Sviluppi il Cavallo naturale aumentando la pressione sul centro e preparando l'espansione sull'ala di Donna.",
+              sequence: "1.e4 d5! 2.e5 c5! 3.Cf3 Cc6!",
+              tag: "SVILUPPO CENTRALE",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-sc-3cf3-cc6-4c3",
+                  situation: "4.c3 (Il Bianco sostiene d4 e prepara il lato di Donna — La tua partita)",
+                  myMove: "4...c4!",
+                  summary: "Chiudi e fissi l'ala di Donna guadagnando spazio e limitando lo sviluppo naturale dei pezzi bianchi.",
+                  sequence: "3...Cc6! 4.c3 c4!",
+                  tag: "CUNEO ALA DI DONNA",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-sc-4c3-c4-5h3",
+                      situation: "5.h3 (Mossa laterale del Bianco sull'ala di Re — La tua partita)",
+                      myMove: "5...g6!",
+                      summary: "Prepari il fianchetto dell'Alfiere in g7 per colpire la catena centrale e controllare le case chiare.",
+                      sequence: "4...c4! 5.h3 g6!",
+                      tag: "PREPARAZIONE ...Ag7",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-sc-5h3-g6-6b3",
+                          situation: "6.b3 (Il Bianco cerca di rompere la catena sull'ala di Donna — La tua partita)",
+                          myMove: "6...b5!",
+                          summary: "Sostieni il pedone c4 e consolidi la struttura sull'ala di Donna prima di attivare l'Alfiere in g7.",
+                          sequence: "5...g6! 6.b3 b5!",
+                          tag: "CATENA SOLIDA",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-sc-6b3-b5-7bxc4",
+                              situation: "7.bxc4 (Il Bianco cattura in c4 — La tua partita)",
+                              myMove: "7...bxc4!",
+                              summary: "Riprendi mantenendo il pedone avanzato in c4 e la struttura compatta sull'ala di Donna.",
+                              sequence: "6.b3 b5! 7.bxc4 bxc4!",
+                              tag: "RIPRESA COMPATTA",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "b-sc-7bxc4-bxc4-8d4",
+                                  situation: "8.d4 (Il Bianco spinge al centro — La tua partita)",
+                                  myMove: "8...Ag7!",
+                                  summary: "Completi il fianchetto sull'ala di Re e prepari ...Af5 / ...e6 con sviluppo armonico.",
+                                  sequence: "7.bxc4 bxc4! 8.d4 Ag7!",
+                                  tag: "ALFIERE IN g7",
+                                  tagType: "blue",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -9462,9 +9527,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v72_scandi_5df3_cf6_6ad2_ag4_7df4_db6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v73_scandi_2e5_c5_3cf3_cc6_4c3_c4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v72_scandi_5df3_cf6_6ad2_ag4_7df4_db6');
+        localStorage.setItem('chess_tree_version', 'v73_scandi_2e5_c5_3cf3_cc6_4c3_c4');
       }
       loadCustomMoves();
       resetToHome();
