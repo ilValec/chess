@@ -4692,6 +4692,60 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      id: "b-sc-4d4-c6-5df3",
+                      situation: "5.Df3 (Il Bianco tira fuori subito la Donna in f3 invece di 5.Cf3 — La tua partita)",
+                      myMove: "5...Cf6!",
+                      summary: "Sviluppi il Cavallo naturale controllando e4 e d5 senza perdere tempi.",
+                      sequence: "3.Cc3 Da5! 4.d4 c6! 5.Df3 Cf6!",
+                      tag: "SVILUPPO CAVALLO",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-sc-5df3-cf6-6ad2",
+                          situation: "6.Ad2 (Il Bianco prepara attacchi di scoperta sull'ala di Donna)",
+                          myMove: "6...Ag4!",
+                          summary: "Attacchi subito la Donna bianca in f3 guadagnando un tempo gratis!",
+                          sequence: "5...Cf6! 6.Ad2 Ag4!",
+                          tag: "TEMPO SULLA DONNA",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "b-sc-6ad2-ag4-7df4",
+                              situation: "7.Df4 (La Donna bianca si sposta in f4 attaccando l'Alfiere g4)",
+                              myMove: "7...Db6! (MAI tornare passivo in 7...Dd8 perdendo tempi!)",
+                              summary: "Sposti subito la Donna in b6 mettendo pressione su b2 e d4 invece di ritirarla in d8 (oppure 7...Ah5! / 7...Cbd7!).",
+                              sequence: "6...Ag4! 7.Df4 Db6!",
+                              tag: "DONNA ATTIVA b6",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "b-sc-7df4-db6-8f3",
+                                  situation: "8.f3 (Il Bianco caccia l'Alfiere g4 — La tua partita)",
+                                  myMove: "8...Ah5!",
+                                  summary: "Ritiri l'Alfiere sulla diagonale h7-b1 mantenendo pressione su c2 e preparando ...e6 / ...Cbd7.",
+                                  sequence: "7...Db6! 8.f3 Ah5!",
+                                  tag: "ALFIERE SU DIAGONALE",
+                                  tagType: "blue",
+                                  children: [
+                                    {
+                                      id: "b-sc-8f3-ah5-9ooo",
+                                      situation: "9.O-O-O (Il Bianco arroccha lungo — La tua partita)",
+                                      myMove: "9...Cbd7! (oppure 9...e6!)",
+                                      summary: "Completi lo sviluppo dell'ala di Donna e prepari ...e6 / ...O-O-O tenendo d'occhio salti di Cavallo in e6.",
+                                      sequence: "8...Ah5! 9.O-O-O Cbd7!",
+                                      tag: "SVILUPPO COMPLETO",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -9408,9 +9462,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v71_scotch_4ac4_cf6_5e5_cg4_6de2_de7') {
+      if (localStorage.getItem('chess_tree_version') !== 'v72_scandi_5df3_cf6_6ad2_ag4_7df4_db6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v71_scotch_4ac4_cf6_5e5_cg4_6de2_de7');
+        localStorage.setItem('chess_tree_version', 'v72_scandi_5df3_cf6_6ad2_ag4_7df4_db6');
       }
       loadCustomMoves();
       resetToHome();
