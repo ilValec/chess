@@ -5740,6 +5740,60 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "b-sc-2exd5-2e6-warning",
+              situation: "2...e6?! (Se per sbaglio fai 2...e6 invece di 2...Dxd5! — La tua partita)",
+              myMove: "3...exd5! (dopo 3.Cc3 — MAI spingere 5...d4? sotto inchiodatura!)",
+              summary: "ATTENZIONE: nella Scandinava riprendi sempre 2...Dxd5!. Se giochi 2...e6?!, riprendi 3...exd5! ma NON spingere mai ...d4 quando il Cavallo c6 è inchiodato da Ab5, altrimenti perdi il pedone gratis!",
+              sequence: "1.e4 d5! 2.exd5 e6?! 3.Cc3 exd5!",
+              tag: "NO 5...d4? INCHIODATO!",
+              tagType: "rose",
+              children: [
+                {
+                  id: "b-sc-2e6-3cc3-exd5-4cf3",
+                  situation: "4.Cf3 (Il Bianco sviluppa e mette pressione su d5)",
+                  myMove: "4...Cf6!",
+                  summary: "Difendi subito il pedone d5 con il Cavallo f6 prima di sviluppare il lato di Donna.",
+                  sequence: "4.Cf3 Cf6!",
+                  tag: "DIFESA d5",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-sc-2e6-4cf3-cf6-5ab5",
+                      situation: "5.Ab5 (Il Bianco inchioda il Cavallo c6 — Come nella tua partita)",
+                      myMove: "5...Ad7! (MAI 5...d4? che regala il pedone!)",
+                      summary: "Schiodi subito il Cavallo c6 con 5...Ad7! (oppure 5...c6!) blindando d5 senza perdere materiale.",
+                      sequence: "5.Ab5 Ad7!",
+                      tag: "SCHIODATURA 5...Ad7!",
+                      tagType: "rose",
+                      children: [
+                        {
+                          id: "b-sc-2e6-5ab5-ad7-6oo",
+                          situation: "6.O-O (Il Bianco arroccha corto)",
+                          myMove: "6...Ae7!",
+                          summary: "Prepari l'arrocco corto e tieni d5 difeso da Cf6 e Ad7.",
+                          sequence: "6.O-O Ae7!",
+                          tag: "VERSO L'ARROCCO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-sc-2e6-6oo-ae7-7d4",
+                              situation: "7.d4 (Il Bianco prende spazio al centro)",
+                              myMove: "7...O-O!",
+                              summary: "Metti il Re al sicuro con parità materiale completa e zero pedoni regalati!",
+                              sequence: "7.d4 O-O!",
+                              tag: "PARITÀ SOLIDA",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -9268,9 +9322,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v68_scandi_2cc3_d4_fix') {
+      if (localStorage.getItem('chess_tree_version') !== 'v69_scandi_2exd5_e6_5ab5_no_d4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v68_scandi_2cc3_d4_fix');
+        localStorage.setItem('chess_tree_version', 'v69_scandi_2exd5_e6_5ab5_no_d4');
       }
       loadCustomMoves();
       resetToHome();
