@@ -889,6 +889,49 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      id: "w-sc-4ac4-cf6-5e5",
+                      situation: "4...Cf6 5.e5 (Spingi subito e5 contro il Cavallo f6 — La tua partita)",
+                      myMove: "5...Cg4 (dopo la mossa del Nero)",
+                      summary: "Il Cavallo nero salta in g4 attaccando e5: difendi con ordine senza lasciare pezzi o case deboli.",
+                      sequence: "4.Ac4 Cf6 5.e5 Cg4!",
+                      tag: "SPINTA 5.e5",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "w-sc-5e5-cg4-6de2",
+                          situation: "6.De2 (Difendi e5 e prepari l'arrocco/sviluppo — La tua partita)",
+                          myMove: "6...De7 (risposta nera)",
+                          summary: "Il Nero mette pressione su e5 con la Donna: tieni il centro solido e valuta bene i cambi.",
+                          sequence: "5.e5 Cg4 6.De2 De7!",
+                          tag: "DIFESA e5",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-sc-6de2-de7-7af4",
+                              situation: "7.Af4 (Sviluppi l'Alfiere chiaro difendendo ulteriormente e5 — La tua partita)",
+                              myMove: "7...d6 (risposta nera)",
+                              summary: "Il Nero sfida il centro con ...d6; dopo eventuali cambi di Donne/Alfieri, non aprire a caso i pedoni davanti al Re.",
+                              sequence: "6.De2 De7 7.Af4 d6!",
+                              tag: "SVILUPPO + CENTRO",
+                              tagType: "amber",
+                              children: [
+                                {
+                                  id: "w-sc-7af4-d6-8exd6",
+                                  situation: "8.exd6 (Catturi in d6 — La tua partita)",
+                                  myMove: "8...Dxe2+ (cambio Donne)",
+                                  summary: "Dopo il cambio delle Donne riprendi con il Re (9.Rxe2!) e tieni la struttura compatta evitando spinte avventate davanti al Re nel mediogioco/finale.",
+                                  sequence: "7.Af4 d6 8.exd6 Dxe2+!",
+                                  tag: "CAMBIO DONNE",
+                                  tagType: "blue",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -9365,9 +9408,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v70_albin_5af4_f6_6e3_g5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v71_scotch_4ac4_cf6_5e5_cg4_6de2_de7') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v70_albin_5af4_f6_6e3_g5');
+        localStorage.setItem('chess_tree_version', 'v71_scotch_4ac4_cf6_5e5_cg4_6de2_de7');
       }
       loadCustomMoves();
       resetToHome();
