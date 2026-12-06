@@ -7861,6 +7861,60 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "b-lon-2af4-c5-3c3-cc6",
+              situation: "3.c3 Cc6 4.e3 (Il Bianco imposta il London solido con c3 + e3 — La tua partita)",
+              myMove: "4...Db6! (oppure 4...Cf6!)",
+              summary: "Metti pressione su b2 e d4, ma NON lasciare mai la Donna su case dove può subire salti di Cavallo come Cd6+ o restare in presa!",
+              sequence: "2.Af4 c5! 3.c3 Cc6! 4.e3 Db6!",
+              tag: "PRESSIONE b2/d4",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-lon-4e3-db6-5db3",
+                  situation: "5.Db3 (Il Bianco offre il cambio delle Donne per alleggerire)",
+                  myMove: "5...cxd4!",
+                  summary: "Apri la tensione centrale prima di decidere se cambiare o ritirare la Donna (senza bruciare 35+ secondi sull'orologio).",
+                  sequence: "4...Db6! 5.Db3 cxd4!",
+                  tag: "ROTTURA CENTRALE",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-lon-5db3-cxd4-6exd4",
+                      situation: "6.exd4 (Il Bianco riprende aprendo la colonna e)",
+                      myMove: "6...Af5!",
+                      summary: "Porti subito l'Alfiere chiaro fuori dalla catena pedonale prima di chiudere con ...e6.",
+                      sequence: "5...cxd4! 6.exd4 Af5!",
+                      tag: "ALFIERE FUORI",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-lon-6exd4-af5-7cf3",
+                          situation: "7.Cf3 (Sviluppo naturale del Cavallo bianco)",
+                          myMove: "7...Cf6!",
+                          summary: "Sviluppi il Cavallo in f6 controllando e4 e d5.",
+                          sequence: "6...Af5! 7.Cf3 Cf6!",
+                          tag: "SVILUPPO CAVALLO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-lon-7cf3-cf6-8cbd2",
+                              situation: "8.Cbd2 (Il Bianco completa lo sviluppo dei Cavalli — La tua partita)",
+                              myMove: "8...h6! (oppure 8...e6!)",
+                              summary: "Controlli g5 e prepari lo sviluppo/arrocco tenendo d'occhio il salto Cd6+ prima di portare la Donna in b4/b5.",
+                              sequence: "7...Cf6! 8.Cbd2 h6!",
+                              tag: "OCCHIO Cd6+!",
+                              tagType: "rose",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -9689,9 +9743,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v77_scandi_9a3_ae7_clear') {
+      if (localStorage.getItem('chess_tree_version') !== 'v78_london_2af4_c5_3c3_cc6_4e3_db6') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v77_scandi_9a3_ae7_clear');
+        localStorage.setItem('chess_tree_version', 'v78_london_2af4_c5_3c3_cc6_4e3_db6');
       }
       loadCustomMoves();
       resetToHome();
