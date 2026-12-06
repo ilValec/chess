@@ -4235,6 +4235,71 @@
           ]
         }
       ]
+    },
+    {
+      id: "w-1e6-2d4-c5",
+      situation: "1...e6 2.d4 c5 (Transposizione verso strutture Siciliane con pedone e6 — La tua partita)",
+      myMove: "3.Cf3!",
+      summary: "Sviluppi il Cavallo naturale verso il centro e prepari la ripresa in d4 senza fretta.",
+      sequence: "1.e4 e6 2.d4 c5 3.Cf3!",
+      tag: "SVILUPPO NATURALE",
+      tagType: "blue",
+      children: [
+        {
+          id: "w-1e6-c5-3cf3-cxd4",
+          situation: "3...cxd4 (Il Nero cambia il pedone c su d4)",
+          myMove: "4.Cxd4!",
+          summary: "Centralizzi il Cavallo con ottima attività e struttura pulita.",
+          sequence: "3...cxd4 4.Cxd4!",
+          tag: "CAVALLO CENTRALE",
+          tagType: "emerald",
+          children: [
+            {
+              id: "w-1e6-4cxd4-cf6",
+              situation: "4...Cf6 (Il Nero attacca e4)",
+              myMove: "5.Cc3!",
+              summary: "Difendi e4 e completi lo sviluppo armonico dei Cavalli.",
+              sequence: "4...Cf6 5.Cc3!",
+              tag: "DIFESA e4",
+              tagType: "blue",
+              children: [
+                {
+                  id: "w-1e6-5cc3-a6",
+                  situation: "5...a6 (Il Nero prepara ...b5 e il controgioco sull'ala di Donna — La tua partita)",
+                  myMove: "6.Ag5! (oppure 6.Ae2! o 6.g3!)",
+                  summary: "Sviluppi l'Alfiere tenendo sotto controllo il centro e preparando l'arrocco prima di lanciare attacchi di pedoni.",
+                  sequence: "5...a6 6.Ag5!",
+                  tag: "SVILUPPO + ARROCCO",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "w-1e6-6ag5-ae7",
+                      situation: "6...Ae7 (Il Nero prepara l'arrocco corto e difende/sviluppa)",
+                      myMove: "7.e5! (oppure 7.Df3! per mantenere pressione centrale senza aprire a caso)",
+                      summary: "Se spingi 7.e5!, tieni d'occhio le risposte del Cavallo nero e metti al sicuro il Re prima che il Nero sfondi con ...b5 / ...b4.",
+                      sequence: "6...Ae7 7.e5!",
+                      tag: "OCCHIO ALA DI DONNA",
+                      tagType: "amber",
+                      children: [
+                        {
+                          id: "w-1e6-7e5-cd5",
+                          situation: "7...Cd5 (Il Cavallo nero salta in d5 — La tua partita)",
+                          myMove: "8.Axe7!",
+                          summary: "Cambi l'Alfiere in e7 (8...Dxe7) e completi sviluppo/arrocco senza bruciare troppo tempo sul clock o lasciare case deboli intorno al Re.",
+                          sequence: "7...Cd5 8.Axe7!",
+                          tag: "CAMBIO ALFIERI",
+                          tagType: "blue",
+                          children: []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
         ]
       },
@@ -9570,9 +9635,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v74_owen_3e6_4ab4_5ad3_axc3_6bxc3') {
+      if (localStorage.getItem('chess_tree_version') !== 'v75_sicilian_1e6_2d4_c5_5cc3_a6_7e5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v74_owen_3e6_4ab4_5ad3_axc3_6bxc3');
+        localStorage.setItem('chess_tree_version', 'v75_sicilian_1e6_2d4_c5_5cc3_a6_7e5');
       }
       loadCustomMoves();
       resetToHome();
