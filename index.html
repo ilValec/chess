@@ -4184,6 +4184,49 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      id: "w-owen-3e6-5ad3-axc3",
+                      situation: "5...Axc3+ (Il Nero cambia l'Alfiere chiaro per il Cavallo c3 — La tua partita)",
+                      myMove: "6.bxc3!",
+                      summary: "Riprendi verso il centro rinforzando d4 e mantenendo la coppia degli Alfieri.",
+                      sequence: "4...Ab4 5.Ad3 Axc3+ 6.bxc3!",
+                      tag: "RIPRESA CENTRALE",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-owen-6bxc3-ce7",
+                          situation: "6...Ce7 (Il Nero sviluppa il Cavallo in e7 preparando ...d6 / ...O-O)",
+                          myMove: "7.c4!",
+                          summary: "Consolida il centro e prepara a3 + O-O tenendo d4 solido.",
+                          sequence: "6.bxc3! Ce7 7.c4!",
+                          tag: "CENTRO SOLIDO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "w-owen-7c4-oo",
+                              situation: "7...O-O (Il Nero arroccha corto)",
+                              myMove: "8.O-O! (oppure 8.d5! se tieni il Re pronto ad arroccare)",
+                              summary: "Metti subito il Re al sicuro con l'arrocco corto prima di aprire il centro (ATTENZIONE: non lasciare mai la Torre a1 e il Re esposti quando si aprono le colonne!).",
+                              sequence: "7.c4! O-O 8.O-O!",
+                              tag: "RE AL SICURO (NO ...Dxa1+)",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "w-owen-8oo-exd5",
+                                  situation: "8...exd5 (Il Nero apre il centro — oppure 8...d6)",
+                                  myMove: "9.cxd5!",
+                                  summary: "Riprendi con il pedone c tenendo la struttura compatta e i pezzi pronti ad attivarsi senza regalare materiale al centro.",
+                                  sequence: "8.O-O! exd5 9.cxd5!",
+                                  tag: "STRUTTURA COMPATTA",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -9527,9 +9570,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v73_scandi_2e5_c5_3cf3_cc6_4c3_c4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v74_owen_3e6_4ab4_5ad3_axc3_6bxc3') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v73_scandi_2e5_c5_3cf3_cc6_4c3_c4');
+        localStorage.setItem('chess_tree_version', 'v74_owen_3e6_4ab4_5ad3_axc3_6bxc3');
       }
       loadCustomMoves();
       resetToHome();
