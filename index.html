@@ -6879,6 +6879,49 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "b-alb-4cf3-5af4",
+                  situation: "5.Af4 (Il Bianco difende e5 sviluppando l'Alfiere invece di 5.g3 — La tua partita)",
+                  myMove: "5...f6! (oppure 5...Ab4+!)",
+                  summary: "Attacchi subito il pedone e5 per aprire la colonna f e cacciare l'Alfiere bianco con ...g5!",
+                  sequence: "3.dxe5 d4! 4.Cf3 Cc6! 5.Af4 f6!",
+                  tag: "ATTACCO SU e5",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-alb-5af4-f6-6e3",
+                      situation: "6.e3 (Il Bianco sfida il cuneo centrale d4)",
+                      myMove: "6...g5!",
+                      summary: "Guadagni spazio sull'ala di Re cacciando l'Alfiere f4 prima di risolvere il centro!",
+                      sequence: "5...f6! 6.e3 g5!",
+                      tag: "CACCIA ALFIERE f4",
+                      tagType: "rose",
+                      children: [
+                        {
+                          id: "b-alb-6e3-g5-7ag3",
+                          situation: "7.Ag3 (L'Alfiere bianco si ritira in g3 — La tua partita)",
+                          myMove: "7...g4! (MAI 7...Ag4? -> 8...Cxd4?? che perde un pezzo!)",
+                          summary: "Cacci subito il Cavallo difensore f3 con 7...g4! (oppure 7...fxe5 8.Cxe5 Ab4+!); NON giocare 8...Cxd4?? perché la Donna d1 difende d4!",
+                          sequence: "7.Ag3 g4!",
+                          tag: "CACCIA CAVALLO f3 (NO ...Cxd4??)",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "b-alb-7ag3-g4-8ch4",
+                              situation: "8.Ch4 (Il Cavallo bianco scappa sul bordo)",
+                              myMove: "8...fxe5!",
+                              summary: "Recuperi il pedone centrale con struttura dominante e sviluppo rapido (9...Ae7, 10...Cf6).",
+                              sequence: "8.Ch4 fxe5!",
+                              tag: "RECUPERO + DOMINIO",
+                              tagType: "emerald",
+                              children: []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -9322,9 +9365,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v69_scandi_2exd5_e6_5ab5_no_d4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v70_albin_5af4_f6_6e3_g5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v69_scandi_2exd5_e6_5ab5_no_d4');
+        localStorage.setItem('chess_tree_version', 'v70_albin_5af4_f6_6e3_g5');
       }
       loadCustomMoves();
       resetToHome();
