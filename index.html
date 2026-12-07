@@ -9413,6 +9413,93 @@
           ]
         }
       ]
+    },
+    {
+      id: "b-reti-1cf3-d5-2c4",
+      situation: "1.Cf3 d5 2.c4 (Il Bianco gioca Réti/Inglese con c4 — La tua partita)",
+      myMove: "2...Cf6!",
+      summary: "Sviluppi il Cavallo naturale tenendo il centro solido e pronto a sfidare d4/c4.",
+      sequence: "1.Cf3 d5 2.c4 Cf6!",
+      tag: "SVILUPPO CAVALLO",
+      tagType: "blue",
+      children: [
+        {
+          id: "b-reti-2c4-cf6-3d4",
+          situation: "3.d4 (Il Bianco imposta un centro tipo d4+c4)",
+          myMove: "3...c5!",
+          summary: "Metti subito pressione sul centro d4 del Bianco guadagnando spazio e iniziativa.",
+          sequence: "2...Cf6! 3.d4 c5!",
+          tag: "PRESSIONE SU d4",
+          tagType: "emerald",
+          children: [
+            {
+              id: "b-reti-3d4-c5-4cc3",
+              situation: "4.Cc3 (Il Bianco sostiene d4 e sviluppa il Cavallo)",
+              myMove: "4...Cc6!",
+              summary: "Sviluppi il secondo Cavallo aumentando il controllo su d4 ed e5.",
+              sequence: "3...c5! 4.Cc3 Cc6!",
+              tag: "SVILUPPO CENTRALE",
+              tagType: "blue",
+              children: [
+                {
+                  id: "b-reti-4cc3-cc6-5e3",
+                  situation: "5.e3 (Il Bianco chiude e sostiene il centro)",
+                  myMove: "5...Ag4!",
+                  summary: "Sviluppi l'Alfiere chiaro fuori dalla catena pedonale prima di decidere la struttura centrale.",
+                  sequence: "4...Cc6! 5.e3 Ag4!",
+                  tag: "ALFIERE FUORI",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "b-reti-5e3-ag4-6h3",
+                      situation: "6.h3 (Il Bianco chiede conto all'Alfiere g4)",
+                      myMove: "6...Ah5!",
+                      summary: "Mantieni la pressione sull'ala di Re senza regalare subito la coppia degli Alfieri.",
+                      sequence: "5...Ag4! 6.h3 Ah5!",
+                      tag: "TENSIIONE MANTENUTA",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-reti-6h3-ah5-7g4",
+                          situation: "7.g4 (Il Bianco spinge g4 cacciando l'Alfiere — La tua partita)",
+                          myMove: "7...Ag6!",
+                          summary: "Ritiri l'Alfiere in g6 tenendo d'occhio il centro; occhio alle riprese sull'ala di Donna e a non aprire il Re senza sicurezza.",
+                          sequence: "6...Ah5! 7.g4 Ag6!",
+                          tag: "ALFIERE IN g6",
+                          tagType: "amber",
+                          children: [
+                            {
+                              id: "b-reti-7g4-ag6-8ce5",
+                              situation: "8.Ce5 (Il Bianco salta in e5 attaccando g6)",
+                              myMove: "8...Cxe5!",
+                              summary: "Cambi il Cavallo centrale per alleggerire la pressione e centralizzare subito l'altro Cavallo.",
+                              sequence: "7.g4 Ag6! 8.Ce5 Cxe5!",
+                              tag: "CAMBIO CENTRALE",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "b-reti-8ce5-cxe5-9dxe5",
+                                  situation: "9.dxe5 (Il Bianco riprende aprendo la colonna d — La tua partita)",
+                                  myMove: "9...Ce4!",
+                                  summary: "Centralizzi il Cavallo in e4 puntando su c3/f2; tieni i pedoni sull'ala di Donna al sicuro e non esporre il Re nel finale.",
+                                  sequence: "8...Cxe5! 9.dxe5 Ce4!",
+                                  tag: "CAVALLO IN e4",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
         ]
       }
@@ -9861,9 +9948,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v81_scandi_5ad2_dc7_6cf3_7g3_af5_8ag2_e6_9oo') {
+      if (localStorage.getItem('chess_tree_version') !== 'v82_reti_1cf3_d5_2c4_cf6_3d4_c5_8ce5_9ce4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v81_scandi_5ad2_dc7_6cf3_7g3_af5_8ag2_e6_9oo');
+        localStorage.setItem('chess_tree_version', 'v82_reti_1cf3_d5_2c4_cf6_3d4_c5_8ce5_9ce4');
       }
       loadCustomMoves();
       resetToHome();
