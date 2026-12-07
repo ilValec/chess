@@ -4300,6 +4300,60 @@
           ]
         }
       ]
+    },
+    {
+      id: "w-sic-1e4-c5-2cf3-cc6-3d4-cxd4-4cxd4-g6",
+      situation: "1...c5 2.Cf3 Cc6 3.d4 cxd4 4.Cxd4 g6 (Siciliana con fianchetto ...g6 — La tua partita)",
+      myMove: "5.Cc3!",
+      summary: "Sviluppi il Cavallo difendendo d4/e4 e tenendo il centro elastico contro il fianchetto nero.",
+      sequence: "1.e4 c5 2.Cf3 Cc6 3.d4 cxd4 4.Cxd4 g6 5.Cc3!",
+      tag: "SVILUPPO CENTRALE",
+      tagType: "blue",
+      children: [
+        {
+          id: "w-sic-5cc3-ag7",
+          situation: "5...Ag7 (Il Nero completa il fianchetto sulla diagonale lunga)",
+          myMove: "6.Cxc6!",
+          summary: "Cambi il Cavallo centrale per danneggiare la struttura pedonale nera sull'ala di Donna.",
+          sequence: "5...Ag7 6.Cxc6!",
+          tag: "STRUTTURA NERA ROTTA",
+          tagType: "emerald",
+          children: [
+            {
+              id: "w-sic-6cxc6-bxc6",
+              situation: "6...bxc6 (Il Nero riprende verso il centro aprendo la colonna b)",
+              myMove: "7.Df3!",
+              summary: "Attivi la Donna sulla diagonale f3-c6 e prepari l'arrocco lungo (O-O-O) con spinta sull'ala di Re.",
+              sequence: "6...bxc6 7.Df3!",
+              tag: "DONNA ATTIVA",
+              tagType: "rose",
+              children: [
+                {
+                  id: "w-sic-7df3-d6",
+                  situation: "7...d6 (Il Nero copre e5 e prepara lo sviluppo)",
+                  myMove: "8.Ac4!",
+                  summary: "Sviluppi l'Alfiere puntando su f7 e controllando d5.",
+                  sequence: "7...d6 8.Ac4!",
+                  tag: "ALFIERE SULLA DIAGONALE",
+                  tagType: "emerald",
+                  children: [
+                    {
+                      id: "w-sic-8ac4-cf6",
+                      situation: "8...Cf6 (Il Nero sviluppa il Cavallo)",
+                      myMove: "9.Af4!",
+                      summary: "Sviluppi l'Alfiere chiaro completando l'impianto aggressivo e tenendo d'occhio i pezzi sull'ala di Re (occhio a non lasciare la Torre h1 esposta).",
+                      sequence: "8...Cf6 9.Af4!",
+                      tag: "SVILUPPO AGGRESSIVO",
+                      tagType: "blue",
+                      children: []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
         ]
       },
@@ -9775,9 +9829,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v79_scandi_5ad2_dc7_6cf3_7de2_e6_8ooo_a5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v80_sicilian_4cxd4_g6_5cc3_ag7_6cxc6_7df3_8ac4_9af4') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v79_scandi_5ad2_dc7_6cf3_7de2_e6_8ooo_a5');
+        localStorage.setItem('chess_tree_version', 'v80_sicilian_4cxd4_g6_5cc3_ag7_6cxc6_7df3_8ac4_9af4');
       }
       loadCustomMoves();
       resetToHome();
