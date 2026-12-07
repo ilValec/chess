@@ -5592,6 +5592,38 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              id: "b-sc-5ad2-6cf3-7de2",
+                              situation: "7.De2 (Il Bianco centralizza la Donna sostenendo e4 e preparando O-O-O — La tua partita)",
+                              myMove: "7...e6!",
+                              summary: "Blindi il centro e liberi l'Alfiere scuro mantenendo solida la struttura.",
+                              sequence: "5.Ad2 Dc7 6.Cf3 Cf6 7.De2 e6!",
+                              tag: "CENTRO SOLIDO",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "b-sc-7de2-e6-8ooo",
+                                  situation: "8.O-O-O (Il Bianco arroccha lungo)",
+                                  myMove: "8...a5!",
+                                  summary: "Guadagni spazio sull'ala di Donna preparando ...Cbd7 e controgioco (occhio dopo al cambio Donne in e5 e alla difesa della 7ª traversa/colonna d).",
+                                  sequence: "7...e6! 8.O-O-O a5!",
+                                  tag: "SPINTA ALA DI DONNA",
+                                  tagType: "emerald",
+                                  children: [
+                                    {
+                                      id: "b-sc-8ooo-a5-9de5",
+                                      situation: "9.De5 (Il Bianco sfida le Donne al centro — La tua partita)",
+                                      myMove: "9...Dxe5+!",
+                                      summary: "Cambi le Donne (9...Dxe5+ 10.Cxe5 Cbd7 11.Cxd7 Axd7) e tieni i pezzi attivi e ben coordinati senza lasciare cadere d5 o la 7ª traversa.",
+                                      sequence: "8...a5! 9.De5 Dxe5+!",
+                                      tag: "CAMBIO DONNE",
+                                      tagType: "blue",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         }
@@ -9743,9 +9775,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v78_london_2af4_c5_3c3_cc6_4e3_db6') {
+      if (localStorage.getItem('chess_tree_version') !== 'v79_scandi_5ad2_dc7_6cf3_7de2_e6_8ooo_a5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v78_london_2af4_c5_3c3_cc6_4e3_db6');
+        localStorage.setItem('chess_tree_version', 'v79_scandi_5ad2_dc7_6cf3_7de2_e6_8ooo_a5');
       }
       loadCustomMoves();
       resetToHome();
