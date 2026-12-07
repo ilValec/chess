@@ -5678,6 +5678,38 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              id: "b-sc-5ad2-6cf3-7g3",
+                              situation: "7.g3 (Il Bianco imposta il fianchetto in g2 invece di 7.Ac4 o 7.h3 — La tua partita)",
+                              myMove: "7...Af5!",
+                              summary: "Sviluppi l'Alfiere campo chiaro fuori dalla catena pedonale controllando e4 e g6.",
+                              sequence: "5.Ad2 Dc7 6.Cf3 Cf6 7.g3 Af5!",
+                              tag: "ALFIERE FUORI",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "b-sc-7g3-af5-8ag2",
+                                  situation: "8.Ag2 (Il Bianco completa il fianchetto sulla diagonale lunga — La tua partita)",
+                                  myMove: "8...e6!",
+                                  summary: "Blindi il centro e liberi l'Alfiere scuro mantenendo solida la struttura.",
+                                  sequence: "7...Af5! 8.Ag2 e6!",
+                                  tag: "CENTRO SOLIDO",
+                                  tagType: "blue",
+                                  children: [
+                                    {
+                                      id: "b-sc-8ag2-e6-9oo",
+                                      situation: "9.O-O (Il Bianco arroccha corto — La tua partita)",
+                                      myMove: "9...Cbd7!",
+                                      summary: "Sviluppi il Cavallo in d7 collegando i pezzi e tenendo ordinata l'ala di Donna (occhio a non lasciare la Torre a8 o l'ala di Donna esposta quando il Bianco spinge c4/b4).",
+                                      sequence: "8...e6! 9.O-O Cbd7!",
+                                      tag: "SVILUPPO ORDINATO",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         }
@@ -9829,9 +9861,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v80_sicilian_4cxd4_g6_5cc3_ag7_6cxc6_7df3_8ac4_9af4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v81_scandi_5ad2_dc7_6cf3_7g3_af5_8ag2_e6_9oo') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v80_sicilian_4cxd4_g6_5cc3_ag7_6cxc6_7df3_8ac4_9af4');
+        localStorage.setItem('chess_tree_version', 'v81_scandi_5ad2_dc7_6cf3_7g3_af5_8ag2_e6_9oo');
       }
       loadCustomMoves();
       resetToHome();
