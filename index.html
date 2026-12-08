@@ -1335,11 +1335,11 @@
                               children: [
                                 {
                                   id: "w-sc-8exd5-dxd5",
-                                  situation: "8...Dxd5 (La Donna nera riprende in d5 — La tua partita)",
-                                  myMove: "9.Dxc7!",
-                                  summary: "Catturi il pedone c7 mettendo pressione sulla struttura nera; occhio sempre alle prese gratis dell'avversario e a non bruciare troppo tempo sul clock.",
-                                  sequence: "8.exd5! Dxd5 9.Dxc7!",
-                                  tag: "PEDONE c7 + ATTENZIONE",
+                                  situation: "8...Dxd5 (La Donna nera riprende in d5 — EVITA 9.Dxc7?? segnato come blunder dalla revisione!)",
+                                  myMove: "9.Cc3!",
+                                  summary: "Sviluppi il Cavallo controllando d5 ed e4 e tenendo i pezzi attivi; NON giocare 9.Dxc7?? che espone la Donna e ti fa perdere tempi/iniziativa (se il Nero gioca 9...Dxg5??, cattura con 10.Axg5!).",
+                                  sequence: "8.exd5! Dxd5 9.Cc3!",
+                                  tag: "SVILUPPO (NO 9.Dxc7??)",
                                   tagType: "emerald",
                                   children: []
                                 }
@@ -10477,9 +10477,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v86_scotch_4ac4_ca5_5dxd4_cxc4_6dxc4_cf6_7cg5_d5_9dxc7') {
+      if (localStorage.getItem('chess_tree_version') !== 'v87_scotch_9cc3_no_dxc7_blunder') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v86_scotch_4ac4_ca5_5dxd4_cxc4_6dxc4_cf6_7cg5_d5_9dxc7');
+        localStorage.setItem('chess_tree_version', 'v87_scotch_9cc3_no_dxc7_blunder');
       }
       loadCustomMoves();
       resetToHome();
