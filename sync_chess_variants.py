@@ -580,6 +580,12 @@ def main() -> int:
                 f"localStorage.setItem('chess_tree_version', '{new_ver}')",
                 new_html,
             )
+            now_str = datetime.now().strftime("%d/%m/%Y %H:%M")
+            new_html = re.sub(
+                r'<span id="last-updated-text">[^<]*</span>',
+                f'<span id="last-updated-text">{now_str}</span>',
+                new_html,
+            )
             try:
                 from build_transpositions import update_transpositions_in_html
                 new_html, t_count = update_transpositions_in_html(new_html, default_data)

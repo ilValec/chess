@@ -117,6 +117,12 @@ def main() -> None:
         f"localStorage.setItem('chess_tree_version', '{new_ver}')",
         new_html,
     )
+    now_str = datetime.now().strftime("%d/%m/%Y %H:%M")
+    new_html = re.sub(
+        r'<span id="last-updated-text">[^<]*</span>',
+        f'<span id="last-updated-text">{now_str}</span>',
+        new_html,
+    )
     INDEX_PATH.write_text(new_html, encoding="utf-8")
     print(f"Updated TRANSPOSITION_MAP with {count} linked nodes. Cache: {new_ver}")
 
