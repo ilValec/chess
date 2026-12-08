@@ -1986,6 +1986,135 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "w-phil-4h6",
+                  situation: "4...h6 (Il Nero controlla g5 — La tua partita)",
+                  myMove: "5.c3!",
+                  summary: "Sostieni il centro e prepari la spinta d4/cxd4 tenendo i pezzi attivi contro eventuali imprecisioni nere.",
+                  sequence: "1.e4 e5 2.Cf3 d6 3.d4 exd4 4.Ac4 h6 5.c3!",
+                  tag: "CONTROLLO g5 NERO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-phil-4h6-5ae6",
+                      situation: "5...Ae6 (Il Nero sfida l'Alfiere chiaro)",
+                      myMove: "6.Ab3!",
+                      summary: "Non c'è nessuna regola che ti vieti di tenere la coppia degli Alfieri, ma se lo scambio risolve pressione o apre linee utili conviene accettarlo; qui prepari la ripresa dopo 6...dxc3.",
+                      sequence: "5.c3 Ae6 6.Ab3!",
+                      tag: "SFIDA ALFIERE",
+                      tagType: "amber",
+                      children: [
+                        {
+                          id: "w-phil-4h6-6ab3-dxc3",
+                          situation: "6...dxc3 (Il Nero cattura in c3)",
+                          myMove: "7.Cxc3!",
+                          summary: "Riprendi in c3 con il Cavallo attivo sostenendo e4/d5.",
+                          sequence: "6.Ab3 dxc3 7.Cxc3!",
+                          tag: "CAVALLO ATTIVO",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "w-phil-4h6-7cxc3-cf6",
+                              situation: "7...Cf6 (Il Nero sviluppa il Cavallo)",
+                              myMove: "8.e5!",
+                              summary: "Spingi e5 attaccando il Cavallo f6; valuta sempre le risposte tattiche concrete prima di arroccare o spingere oltre.",
+                              sequence: "7.Cxc3 Cf6 8.e5!",
+                              tag: "SPINTA 8.e5",
+                              tagType: "rose",
+                              children: [
+                                {
+                                  id: "w-phil-4h6-8e5-cg4",
+                                  situation: "8...Cg4 (Il Cavallo nero salta in g4)",
+                                  myMove: "9.O-O!",
+                                  summary: "Metti il Re al sicuro con 9.O-O; mantieni calma e precisione tattica nei buchi centrali/sull'ala di Re senza farti trascinare nel caos gratuito.",
+                                  sequence: "8.e5 Cg4 9.O-O!",
+                                  tag: "RE AL SICURO",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      id: "w-phil-4h6-5dxc3",
+                      situation: "5...dxc3 (Il Nero mangia subito il pedone c3 — La tua partita)",
+                      myMove: "6.Cxc3!",
+                      summary: "Riprendi in c3 con il Cavallo attivo tenendo vivo il centro e la pressione.",
+                      sequence: "4.Ac4 h6 5.c3 dxc3 6.Cxc3!",
+                      tag: "RIPRESA ATTIVA",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-phil-4h6-6cxc3-cf6",
+                          situation: "6...Cf6 (Il Nero sviluppa il Cavallo)",
+                          myMove: "7.e5!",
+                          summary: "Spingi e5 attaccando il Cavallo f6 e aprendo linee dinamiche al centro.",
+                          sequence: "6.Cxc3! Cf6 7.e5!",
+                          tag: "SPINTA CENTRALE",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "w-phil-4h6-7e5-dxe5",
+                              situation: "7...dxe5 (Il Nero cattura in e5 aprendo la colonna d)",
+                              myMove: "8.Dxd8+!",
+                              summary: "Cambi le Donne costringendo il Re nero a muoversi in d8 e togliendogli l'arrocco.",
+                              sequence: "7.e5! dxe5 8.Dxd8+!",
+                              tag: "CAMBIO DONNE + NO ARROCCO",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "w-phil-4h6-8dxd8-rxd8",
+                                  situation: "8...Rxd8 (Il Re nero riprende in d8 — La tua partita)",
+                                  myMove: "9.Cxe5!",
+                                  summary: "Recuperi il pedone e5 con il Cavallo attivo centralizzato; occhio al clock (non spendere 50s in apertura) e sfrutta l'iniziativa sul Re nero.",
+                                  sequence: "8.Dxd8+! Rxd8 9.Cxe5!",
+                                  tag: "CAVALLO CENTRALIZZATO",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          id: "w-phil-4h6-6cxc3-ag4",
+                          situation: "6...Ag4 (Il Nero inchioda il Cavallo f3 invece di 6...Cf6 — La tua partita)",
+                          myMove: "7.h3!",
+                          summary: "Interroghi subito l'Alfiere g4: se cambia in f3 conquisti la coppia degli Alfieri e attivi la Donna.",
+                          sequence: "5.c3 dxc3 6.Cxc3! Ag4 7.h3!",
+                          tag: "INTERROGA ALFIERE g4",
+                          tagType: "emerald",
+                          children: [
+                            {
+                              id: "w-phil-4h6-7h3-axf3",
+                              situation: "7...Axf3 (Il Nero cede la coppia degli Alfieri)",
+                              myMove: "8.Dxf3!",
+                              summary: "Riprendi con la Donna attiva tenendo d'occhio f7 e le case chiare intorno al Re nero.",
+                              sequence: "7.h3! Axf3 8.Dxf3!",
+                              tag: "DONNA ATTIVA + COPPIA ALFIERI",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "w-phil-4h6-8dxf3-f6",
+                                  situation: "8...f6 (Spinta debole del Nero che apre la diagonale verso il Re — La tua partita)",
+                                  myMove: "9.Ad5!",
+                                  summary: "Centralizzi l'Alfiere puntando sul Re nero e preparando Dh5+ / Af4+; quando hai l'attacco lanciato, controlla sempre gli scacchi e i matti rapidi senza stressarti se non vedi subito il matto in 1.",
+                                  sequence: "8.Dxf3! f6 9.Ad5!",
+                                  tag: "ATTACCO SUL RE",
+                                  tagType: "rose",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -10088,9 +10217,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v85_philidor_6cxc3_ag4_7h3_axf3_8dxf3_f6_9ad5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v86_philidor_3exd4_4h6_in_tree') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v85_philidor_6cxc3_ag4_7h3_axf3_8dxf3_f6_9ad5');
+        localStorage.setItem('chess_tree_version', 'v86_philidor_3exd4_4h6_in_tree');
       }
       loadCustomMoves();
       resetToHome();
