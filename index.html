@@ -1296,6 +1296,60 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "w-sc-4ac4-ca5",
+                  situation: "4...Ca5 (Il Nero attacca l'Alfiere chiaro con il Cavallo — La tua partita)",
+                  myMove: "5.Dxd4!",
+                  summary: "Riprendi subito il pedone d4 centralizzando la Donna e tenendo attivo il gioco.",
+                  sequence: "3.d4 exd4 4.Ac4 Ca5 5.Dxd4!",
+                  tag: "RIPRESA + DONNA ATTIVA",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-sc-5dxd4-cxc4",
+                      situation: "5...Cxc4 (Il Nero cattura l'Alfiere c4)",
+                      myMove: "6.Dxc4!",
+                      summary: "Riprendi in c4 tenendo la Donna attiva e pronta a colpire i punti deboli neri.",
+                      sequence: "5.Dxd4! Cxc4 6.Dxc4!",
+                      tag: "DONNA IN c4",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-sc-6dxc4-cf6",
+                          situation: "6...Cf6 (Il Nero sviluppa il Cavallo)",
+                          myMove: "7.Cg5!",
+                          summary: "Metti pressione su f7 con il Cavallo mantenendo iniziativa tattica.",
+                          sequence: "6.Dxc4! Cf6 7.Cg5!",
+                          tag: "PRESSIONE SU f7",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "w-sc-7cg5-d5",
+                              situation: "7...d5 (Il Nero spinge d5 per aprire il centro e liberare l'Alfiere c8)",
+                              myMove: "8.exd5!",
+                              summary: "Apri il centro catturando in d5 e tieni d'occhio le case tattiche.",
+                              sequence: "7.Cg5! d5 8.exd5!",
+                              tag: "APERTURA CENTRO",
+                              tagType: "blue",
+                              children: [
+                                {
+                                  id: "w-sc-8exd5-dxd5",
+                                  situation: "8...Dxd5 (La Donna nera riprende in d5 — La tua partita)",
+                                  myMove: "9.Dxc7!",
+                                  summary: "Catturi il pedone c7 mettendo pressione sulla struttura nera; occhio sempre alle prese gratis dell'avversario e a non bruciare troppo tempo sul clock.",
+                                  sequence: "8.exd5! Dxd5 9.Dxc7!",
+                                  tag: "PEDONE c7 + ATTENZIONE",
+                                  tagType: "emerald",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -10423,9 +10477,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v87_all_branches_linked_from_move1') {
+      if (localStorage.getItem('chess_tree_version') !== 'v86_scotch_4ac4_ca5_5dxd4_cxc4_6dxc4_cf6_7cg5_d5_9dxc7') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v87_all_branches_linked_from_move1');
+        localStorage.setItem('chess_tree_version', 'v86_scotch_4ac4_ca5_5dxd4_cxc4_6dxc4_cf6_7cg5_d5_9dxc7');
       }
       loadCustomMoves();
       resetToHome();
