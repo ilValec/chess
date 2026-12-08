@@ -4725,46 +4725,13 @@
                             children: [
                               {
                                 id: "b-sc-5tb1-da5-6tb5",
-                                situation: "6.Tb5 (Il Bianco insiste con la Torre in b5 — La tua partita)",
-                                myMove: "6...Dd8! (oppure 6...Da6! con idea di sviluppare subito i pezzi leggeri)",
-                                summary: "Non restare intrappolato in giochetti di Donna mentre il Bianco attiva i pezzi: sviluppa l'ala di Re (...Cf6, ...e6/...e5, ...Ae7) e metti al sicuro il Re.",
-                                sequence: "5...Da5! 6.Tb5 Dd8!",
-                                tag: "SVILUPPO + SICUREZZA RE",
-                                tagType: "rose",
-                                children: [
-                                  {
-                                    id: "b-sc-6tb5-dd8-7cd5",
-                                    situation: "7.Cd5 (Il Bianco centralizza il Cavallo in d5 — La tua partita)",
-                                    myMove: "7...c6!",
-                                    summary: "Scacci il Cavallo centrale e prepari la liberazione dei pezzi neri.",
-                                    sequence: "6.Tb5 Dd8! 7.Cd5 c6!",
-                                    tag: "CACCIA CAVALLO d5",
-                                    tagType: "emerald",
-                                    children: [
-                                      {
-                                        id: "b-sc-7cd5-c6-8cc3",
-                                        situation: "8.Cc3 (Il Cavallo bianco torna indietro — La tua partita)",
-                                        myMove: "8...Cf6!",
-                                        summary: "Sviluppi il Cavallo sull'ala di Re e prepari ...e6 / ...Ae7 per arroccare ed evitare attacchi su f7.",
-                                        sequence: "7.Cd5 c6! 8.Cc3 Cf6!",
-                                        tag: "SVILUPPO ALA DI RE",
-                                        tagType: "blue",
-                                        children: [
-                                          {
-                                            id: "b-sc-8cc3-cf6-9ce4",
-                                            situation: "9.Ce4 (Il Bianco salta in e4 — La tua partita)",
-                                            myMove: "9...Cxe4!",
-                                            summary: "Cambi il Cavallo attivo e continui con sviluppo rapido e arrocco: MAI lasciare f7 debole e il Re fermo al centro sotto batteria.",
-                                            sequence: "8.Cc3 Cf6! 9.Ce4 Cxe4!",
-                                            tag: "SCAMBIO + DIFESA f7",
-                                            tagType: "emerald",
-                                            children: []
-                                          }
-                                        ]
-                                      }
-                                    ]
-                                  }
-                                ]
+                                situation: "6.Tb5 (Il Bianco attacca la Donna nera in a5 con la Torre — La tua partita)",
+                                myMove: "6...Da6! (mossa legale: Donna in a6)",
+                                summary: "Ritiri legalmente la Donna in a6 e prepari lo sviluppo dei pezzi leggeri (...Cf6, ...e6, ...Ae7) e la sicurezza del Re.",
+                                sequence: "5...Da5! 6.Tb5 Da6!",
+                                tag: "MOSSA LEGALE a6",
+                                tagType: "emerald",
+                                children: []
                               }
                             ]
                           },
@@ -10053,9 +10020,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v92_all_duplicate_moves_merged') {
+      if (localStorage.getItem('chess_tree_version') !== 'v92_scandi_4b4_legal_fix') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v92_all_duplicate_moves_merged');
+        localStorage.setItem('chess_tree_version', 'v92_scandi_4b4_legal_fix');
       }
       loadCustomMoves();
       resetToHome();
