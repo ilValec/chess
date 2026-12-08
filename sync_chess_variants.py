@@ -580,6 +580,12 @@ def main() -> int:
                 f"localStorage.setItem('chess_tree_version', '{new_ver}')",
                 new_html,
             )
+            try:
+                from build_transpositions import update_transpositions_in_html
+                new_html, t_count = update_transpositions_in_html(new_html, default_data)
+                print(f"Mappa trasposizioni aggiornata ({t_count} nodi collegati).")
+            except Exception as t_err:
+                print(f"Avviso: aggiornamento trasposizioni saltato: {t_err}")
             INDEX_HTML_PATH.write_text(new_html, encoding="utf-8")
             print(f"\nAggiornato index.html ({total_added_nodes} nuovi nodi aggiunti, cache={new_ver}):")
             for info in added_lines:

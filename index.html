@@ -88118,6 +88118,7 @@
         ]
       }
     };
+    const TRANSPOSITION_MAP = {"w-ext-12-rxe7-13-o-o":["w-ext-12-rxe7-13-o-o-2"],"w-ext-12-rxe7-13-o-o-2":["w-ext-12-rxe7-13-o-o"],"w-ext-11-cc6-12-dd3":["w-ext-9-gxf6-10-dd3"],"w-ext-11-cc5-12-cd2":["w-ext-11-cf6-12-f3"],"w-ext-11-cf6-12-f3":["w-ext-11-cc5-12-cd2"],"w-s5-5cf6":["w-pan-5cc6"],"w-m8-8cxe5":["w-m8-8cxe5-2"],"w-m8-8cxe5-2":["w-m8-8cxe5"],"w-pan-e6-6cf6":["w-pan-6ab4"],"w-pan-e6-7exd5":["w-pan-7exd5"],"w-ext-9-h6-10-af4":["w-ext-9-h6-10-af4-2"],"w-ext-9-h6-10-af4-2":["w-ext-9-h6-10-af4"],"w-ext-10-o-o-11-cxd5":["w-panov-amico-10oo"],"w-ext-12-exd5-13-tac1-2":["w-ext-12-exd5-13-tac1"],"w-ext-12-exd5-13-tac1":["w-ext-12-exd5-13-tac1-2"],"w-ext-12-exd5-13-ae2":["w-ext-12-exd5-13-ae2-2"],"w-ext-12-exd5-13-ae2-2":["w-ext-12-exd5-13-ae2"],"w-auto-2-e6-3-d4":["w-fr-2d5"],"w-fr-2d5":["w-auto-2-e6-3-d4"],"w-auto-5-c6-6-cf3":["w-s5-5cf6-3"],"w-s5-5cf6-3":["w-auto-5-c6-6-cf3"],"w-scw-6af5":["w-auto-6-c6-7-ac4"],"w-auto-6-c6-7-ac4":["w-scw-6af5"],"w-scw-7cf6":["w-scw-5e5-7cf6","w-scw-5cf6-7e5"],"w-scw-5e5-7cf6":["w-scw-7cf6"],"w-scw-5cf6-7e5":["w-scw-7cf6"],"w-ext-12-cxa6-13-h4":["w-ext-12-c5-13-c3-2"],"w-ext-12-c5-13-c3-2":["w-ext-12-cxa6-13-h4"],"b-sc-5cf3":["b-sc-4cf3-cf6-5d4"],"b-sc-4cf3-cf6-5d4":["b-sc-5cf3"],"b-sc-6ac4":["b-auto-6-cf3-6-af5-2"],"b-auto-6-cf3-6-af5-2":["b-sc-6ac4","b-m6-6d4"],"b-m6-6d4":["b-sc-6ac4","b-auto-6-cf3-6-af5-2"],"b-m8-g4":["b-sc-7ce5-e6-8g4","b-sc-7ac4-e6-8g4"],"b-sc-7ce5-e6-8g4":["b-m8-g4"],"b-sc-7ac4-e6-8g4":["b-m8-g4"],"b-sc-5ad2-6cf3":["b-auto-6-ad2-6-dc7-3"],"b-auto-6-ad2-6-dc7-3":["b-sc-5ad2-6cf3"],"b-auto-6-ad2-6-dc7-2":["b-sc-5ad2-6cf3","b-auto-6-ad2-6-dc7-3"],"b-auto-10-ad3-10-ab7":["b-ext-10-ad3-10-ab7"],"b-ext-10-ad3-10-ab7":["b-auto-10-ad3-10-ab7"],"b-auto-6-ad3-6-ag4":["b-sc-5d4-c6-6ad3"],"b-sc-5d4-c6-6ad3":["b-auto-6-ad3-6-ag4"],"b-sc-5ad2-7ac4":["b-auto-7-ac4-7-af5-2"],"b-auto-7-ac4-7-af5-2":["b-sc-5ad2-7ac4"],"b-auto-7-h3-7-af5":["b-auto-7-h3-7-af5-2"],"b-auto-7-h3-7-af5-2":["b-auto-7-h3-7-af5"],"b-auto-9-ad2-9-dc7":["b-auto-9-o-o-9-cbd7-3"],"b-auto-9-o-o-9-cbd7-3":["b-auto-9-ad2-9-dc7"],"b-ext-11-ch3-11-da5":["b-ext-11-a4-11-da5"],"b-ext-11-a4-11-da5":["b-ext-11-ch3-11-da5"],"b-sc-5ac4-8g4-ag6-9h4":["b-sc-8g4-ag6-9h4"],"b-sc-8g4-ag6-9h4":["b-sc-5ac4-8g4-ag6-9h4"],"b-ext-10-cxg6-10-hxg6":["b-ext-10-cxg6-10-hxg6-2"],"b-ext-10-cxg6-10-hxg6-2":["b-ext-10-cxg6-10-hxg6"],"b-sc-3d4-7ad2":["b-auto-7-cf3-7-af5"],"b-sc-3d4-7cf3":["b-auto-7-cf3-7-af5"],"b-auto-7-cf3-7-af5":["b-sc-3d4-7ad2","b-sc-3d4-7cf3"],"b-auto-6-ad2-6-dc7":["b-sc-3d4-4c4-6cc3"],"b-sc-2e5-5c3":["b-sc-2e5-3c3-5cf3"],"b-sc-2e5-9cbd2":["b-sc-2e5-3c3-9cbd2"],"b-sc-2e5-3c3-9cbd2":["b-sc-2e5-9cbd2"],"b-sc-2e5-4cf3-b":["b-sc-2e5-4ab5"],"b-sc-2e5-6h3":["b-sc-2e5-3cf3-6h3"],"b-sc-2e5-3cf3-6h3":["b-sc-2e5-6h3"],"b-m11-dxd5-3":["b-m11-dxd5"],"b-m11-dxd5":["b-m11-dxd5-3","b-m11-dxd5-2"],"b-m11-dxd5-2":["b-m11-dxd5"],"b-auto-5-cxd4-5-cf6":["b-s5-5e3","b-s5-5e3-2"],"b-s5-5e3":["b-auto-5-cxd4-5-cf6"],"b-s5-5e3-2":["b-auto-5-cxd4-5-cf6"],"b-zuk-3af4":["b-lon-3cf3"],"b-ret-3af4":["b-lon-3cf3"],"b-s4-4cxd4":["b-s4-4cxd4-2","b-s4-4cxd4-3"],"b-s4-4cxd4-2":["b-s4-4cxd4"],"b-s4-4cxd4-3":["b-s4-4cxd4"],"b-zuk-3c3":["b-ret-3c3"],"b-ext-11-axc5-11-cxc5":["b-ext-11-axc5-11-cxc5-3"],"b-ext-11-axc5-11-cxc5-3":["b-ext-11-axc5-11-cxc5"],"b-s9-9oo-2":["b-s9-9oo-4"],"b-s9-9oo-4":["b-s9-9oo-2"],"b-col-3cf3":["b-ret-3e3"],"b-ret-3e3":["b-col-3cf3"],"b-m9-d3-2":["b-m9-oo-6"],"b-m9-oo-6":["b-m9-d3-2"],"b-m3-e3":["b-m3-cc3"],"b-m3-cc3":["b-m3-e3"],"b-ext-11-cc3-11-o-o-3":["b-ext-11-cxd5-11-cxd5"],"b-ext-11-cxd5-11-cxd5":["b-ext-11-cc3-11-o-o-3"],"b-ext-9-de2-9-c5":["b-m10-de2-5"],"b-m10-de2-5":["b-ext-9-de2-9-c5"]};
     // Deep clone helper
     function getCleanTreeData() {
       return JSON.parse(JSON.stringify(DEFAULT_DATA));
@@ -88167,6 +88168,35 @@
         }
       }
       return null;
+    }
+
+    function extractOppMoveToken(situationText) {
+      const cleaned = (situationText || '').replace(/\([^)]*\)/g, ' ');
+      const m = cleaned.match(/(?:^|\s)(?:\d+\.+)?(O-O-O|O-O|[CATDR]?[a-h]?[1-8]?x?[a-h][1-8](?:=[CATDR])?[+#]?)/);
+      return m ? m[1].replace(/[+#!?]+$/, '') : '';
+    }
+
+    function getCombinedChoices(node) {
+      const choices = [];
+      const seenMoves = new Set();
+      (node.children || []).forEach(child => {
+        const tok = extractOppMoveToken(child.situation);
+        if (tok) seenMoves.add(tok);
+        choices.push({ child, isTransposition: false });
+      });
+      const transIds = (typeof TRANSPOSITION_MAP !== 'undefined' && node.id && TRANSPOSITION_MAP[node.id]) || [];
+      const rootForColor = currentColor ? TREE_DATA[currentColor] : null;
+      transIds.forEach(tid => {
+        const target = rootForColor ? findNodeById(rootForColor, tid) : (findNodeById(TREE_DATA.white, tid) || findNodeById(TREE_DATA.black, tid));
+        if (!target || !target.children) return;
+        target.children.forEach(tChild => {
+          const tok = extractOppMoveToken(tChild.situation);
+          if (tok && seenMoves.has(tok)) return;
+          if (tok) seenMoves.add(tok);
+          choices.push({ child: tChild, isTransposition: true });
+        });
+      });
+      return choices;
     }
 
     /* ========================================================
@@ -88250,21 +88280,29 @@
       const terminalBanner = document.getElementById('terminal-banner');
       forksContainer.innerHTML = '';
 
-      if (currentNode.children && currentNode.children.length > 0) {
+      const combinedChoices = getCombinedChoices(currentNode);
+      if (combinedChoices.length > 0) {
         forksSection.classList.remove('hidden');
         terminalBanner.classList.add('hidden');
 
-        currentNode.children.forEach(child => {
+        combinedChoices.forEach(({ child, isTransposition }) => {
           const btn = document.createElement('button');
           btn.className = "group text-left p-4 rounded-2xl bg-slate-900 hover:bg-slate-800 border-2 border-slate-800 hover:border-emerald-500/60 transition-all duration-150 shadow-md active:scale-[0.99] flex flex-col justify-between gap-2";
           btn.onclick = () => navigateToNode(child);
 
+          const transBadge = isTransposition
+            ? `<span class="text-[10px] font-bold text-amber-300 bg-amber-500/10 border border-amber-500/30 px-1.5 py-0.5 rounded">🔄 Trasposizione</span>`
+            : '';
+
           btn.innerHTML = `
             <div class="flex items-center justify-between gap-2">
-              <span class="text-xs font-mono font-bold text-slate-300 bg-slate-950 px-2 py-0.5 rounded border border-slate-800">
-                ${child.sequence || child.situation.split(':')[0]}
-              </span>
-              <span class="text-[10px] uppercase font-bold text-emerald-400 opacity-80 group-hover:opacity-100">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="text-xs font-mono font-bold text-slate-300 bg-slate-950 px-2 py-0.5 rounded border border-slate-800">
+                  ${child.sequence || child.situation.split(':')[0]}
+                </span>
+                ${transBadge}
+              </div>
+              <span class="text-[10px] uppercase font-bold text-emerald-400 opacity-80 group-hover:opacity-100 shrink-0">
                 ISOLA →
               </span>
             </div>
@@ -88561,9 +88599,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v96_clean_names_20261208_1620') {
+      if (localStorage.getItem('chess_tree_version') !== 'v97_transpositions_20261208_1630') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v96_clean_names_20261208_1620');
+        localStorage.setItem('chess_tree_version', 'v97_transpositions_20261208_1630');
       }
       loadCustomMoves();
       resetToHome();
