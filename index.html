@@ -4417,6 +4417,49 @@
               ]
             }
           ]
+        },
+        {
+          id: "w-phi-5c3-dxc3",
+          situation: "5...dxc3 (Il Nero mangia subito il pedone c3 invece di giocare 5...Ae6 — La tua partita)",
+          myMove: "6.Cxc3!",
+          summary: "Riprendi in c3 con il Cavallo attivo tenendo vivo il centro e la pressione.",
+          sequence: "4.Ac4 h6 5.c3 dxc3 6.Cxc3!",
+          tag: "RIPRESA ATTIVA",
+          tagType: "emerald",
+          children: [
+            {
+              id: "w-phi-6cxc3-cf6",
+              situation: "6...Cf6 (Il Nero sviluppa il Cavallo)",
+              myMove: "7.e5!",
+              summary: "Spingi e5 attaccando il Cavallo f6 e aprendo linee dinamiche al centro.",
+              sequence: "6.Cxc3! Cf6 7.e5!",
+              tag: "SPINTA CENTRALE",
+              tagType: "rose",
+              children: [
+                {
+                  id: "w-phi-7e5-dxe5",
+                  situation: "7...dxe5 (Il Nero cattura in e5 aprendo la colonna d)",
+                  myMove: "8.Dxd8+!",
+                  summary: "Cambi le Donne costringendo il Re nero a muoversi in d8 e togliendogli l'arrocco.",
+                  sequence: "7.e5! dxe5 8.Dxd8+!",
+                  tag: "CAMBIO DONNE + NO ARROCCO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-phi-8dxd8-rxd8",
+                      situation: "8...Rxd8 (Il Re nero riprende in d8 — La tua partita)",
+                      myMove: "9.Cxe5!",
+                      summary: "Recuperi il pedone e5 con il Cavallo attivo centralizzato; occhio al clock (non spendere 50s in apertura) e sfrutta l'iniziativa sul Re nero.",
+                      sequence: "8.Dxd8+! Rxd8 9.Cxe5!",
+                      tag: "CAVALLO CENTRALIZZATO",
+                      tagType: "emerald",
+                      children: []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
@@ -10013,9 +10056,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v83_philidor_3d4_exd4_4ac4_h6_5c3_ae6_9oo') {
+      if (localStorage.getItem('chess_tree_version') !== 'v84_philidor_5c3_dxc3_6cxc3_cf6_7e5_dxe5_8dxd8_9cxe5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v83_philidor_3d4_exd4_4ac4_h6_5c3_ae6_9oo');
+        localStorage.setItem('chess_tree_version', 'v84_philidor_5c3_dxc3_6cxc3_cf6_7e5_dxe5_8dxd8_9cxe5');
       }
       loadCustomMoves();
       resetToHome();
