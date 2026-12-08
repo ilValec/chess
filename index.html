@@ -4458,6 +4458,38 @@
                   ]
                 }
               ]
+            },
+            {
+              id: "w-phi-6cxc3-ag4",
+              situation: "6...Ag4 (Il Nero inchioda il Cavallo f3 invece di sviluppare 6...Cf6 — La tua partita)",
+              myMove: "7.h3!",
+              summary: "Interroghi subito l'Alfiere g4: se cambia in f3 conquisti la coppia degli Alfieri e attivi la Donna.",
+              sequence: "5.c3 dxc3 6.Cxc3! Ag4 7.h3!",
+              tag: "INTERROGA ALFIERE g4",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-phi-7h3-axf3",
+                  situation: "7...Axf3 (Il Nero cede la coppia degli Alfieri)",
+                  myMove: "8.Dxf3!",
+                  summary: "Riprendi con la Donna attiva tenendo d'occhio f7 e le case chiare intorno al Re nero.",
+                  sequence: "7.h3! Axf3 8.Dxf3!",
+                  tag: "DONNA ATTIVA + COPPIA ALFIERI",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-phi-8dxf3-f6",
+                      situation: "8...f6 (Spinta debole del Nero che apre la diagonale verso il Re — La tua partita)",
+                      myMove: "9.Ad5!",
+                      summary: "Centralizzi l'Alfiere puntando sul Re nero e preparando Dh5+ / Af4+; quando hai l'attacco lanciato, controlla sempre gli scacchi e i matti rapidi senza stressarti se non vedi subito il matto in 1.",
+                      sequence: "8.Dxf3! f6 9.Ad5!",
+                      tag: "ATTACCO SUL RE",
+                      tagType: "rose",
+                      children: []
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -10056,9 +10088,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v84_philidor_5c3_dxc3_6cxc3_cf6_7e5_dxe5_8dxd8_9cxe5') {
+      if (localStorage.getItem('chess_tree_version') !== 'v85_philidor_6cxc3_ag4_7h3_axf3_8dxf3_f6_9ad5') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v84_philidor_5c3_dxc3_6cxc3_cf6_7e5_dxe5_8dxd8_9cxe5');
+        localStorage.setItem('chess_tree_version', 'v85_philidor_6cxc3_ag4_7h3_axf3_8dxf3_f6_9ad5');
       }
       loadCustomMoves();
       resetToHome();
