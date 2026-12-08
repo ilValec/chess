@@ -14,6 +14,7 @@ import os
 from pathlib import Path
 import re
 import shutil
+import subprocess
 import sys
 from typing import Any, Optional
 
@@ -44,6 +45,43 @@ PIECE_IT_MAP = {
     "Q": "D",
     "K": "R",
 }
+
+PIECE_NAMES_IT = {
+    chess.PAWN: "Pedone",
+    chess.KNIGHT: "Cavallo",
+    chess.BISHOP: "Alfiere",
+    chess.ROOK: "Torre",
+    chess.QUEEN: "Donna",
+    chess.KING: "Re",
+}
+
+
+def describe_move_it(board_before: chess.Board, move: chess.Move) -> str:
+    """Genera un commento breve e preciso in italiano per la mossa."""
+    san = board_before.san(move)
+    if san.startswith("O-O-O"):
+        return "Arrocco lungo"
+    if san.startswith("O-O"):
+        return "Arrocco corto"
+    board_after = board_before.copy()
+    board_after.push(move)
+    is_check = board_after.is_check()
+    is_capture = board_before.is_capture(move)
+    dest = chess.square_name(move.to_square)
+    piece = board_before.piece_at(move.from_square)
+    ptype = piece.piece_type if piece else chess.PAWN
+    if is_check and is_capture:
+        return f"Cattura in {dest} con scacco"
+    if is_check:
+        return f"Scacco in {dest}"
+    if is_capture:
+        return f"Cattura in {dest}"
+    if ptype == chess.PAWN:
+        return f"Spinta in {dest}"
+    pname = PIECE_NAMES_IT.get(ptype, "Pezzo")
+    if ptype in (chess.KNIGHT, chess.BISHOP):
+        return f"Sviluppo {pname} in {dest}"
+    return f"{pname} in {dest}"
 
 
 def san_en_to_it(san: str) -> str:
@@ -343,18 +381,20 @@ def analyze_game_steps(
                     san_it = best_san_it
                     corrected = True
 
+            move_desc = describe_move_it(board, move)
             board.push(move)
             prefix = f"{fullmove}." if turn == chess.WHITE else f"{fullmove}..."
-            italian_plies.append((fullmove, turn, f"{prefix}{san_it}", extra))
+            italian_plies.append((fullmove, turn, f"{prefix}{san_it}", extra, move_desc))
             ply_idx += 1
         elif corrected and engine is not None:
             res = engine.play(board, chess.engine.Limit(time=0.08))
             if res.move is None:
                 break
             san_it = san_en_to_it(board.san(res.move))
+            move_desc = describe_move_it(board, res.move)
             board.push(res.move)
             prefix = f"{fullmove}." if turn == chess.WHITE else f"{fullmove}..."
-            italian_plies.append((fullmove, turn, f"{prefix}{san_it}", "Prosegue linea migliore Stockfish."))
+            italian_plies.append((fullmove, turn, f"{prefix}{san_it}", "Prosegue linea migliore Stockfish.", move_desc))
             ply_idx += 1
         else:
             break
@@ -368,27 +408,30 @@ def analyze_game_steps(
             i = 1
             while i + 1 < len(italian_plies):
                 opp_tok = italian_plies[i][2]
+                opp_desc = italian_plies[i][4]
                 my_tok = italian_plies[i + 1][2]
                 extra = italian_plies[i + 1][3]
-                steps.append({"opp": opp_tok, "my": my_tok, "extra": extra})
+                steps.append({"opp": opp_tok, "opp_desc": opp_desc, "my": my_tok, "extra": extra})
                 i += 2
         else:
             # Apertura diversa da 1.e4: crea passo iniziale 1.X 1...Y 2.Z!
             if len(italian_plies) >= 3:
                 opp_tok = f"{italian_plies[0][2]} {italian_plies[1][2]}"
+                opp_desc = italian_plies[1][4]
                 my_tok = italian_plies[2][2]
-                steps.append({"opp": opp_tok, "my": my_tok, "extra": italian_plies[2][3]})
+                steps.append({"opp": opp_tok, "opp_desc": opp_desc, "my": my_tok, "extra": italian_plies[2][3]})
                 i = 3
                 while i + 1 < len(italian_plies):
-                    steps.append({"opp": italian_plies[i][2], "my": italian_plies[i + 1][2], "extra": italian_plies[i + 1][3]})
+                    steps.append({"opp": italian_plies[i][2], "opp_desc": italian_plies[i][4], "my": italian_plies[i + 1][2], "extra": italian_plies[i + 1][3]})
                     i += 2
     else:
         i = 0
         while i + 1 < len(italian_plies):
             opp_tok = italian_plies[i][2]
+            opp_desc = italian_plies[i][4]
             my_tok = italian_plies[i + 1][2]
             extra = italian_plies[i + 1][3]
-            steps.append({"opp": opp_tok, "my": my_tok, "extra": extra})
+            steps.append({"opp": opp_tok, "opp_desc": opp_desc, "my": my_tok, "extra": extra})
             i += 2
 
     return color_str, steps, correction_note
@@ -433,9 +476,10 @@ def insert_steps_into_tree(
         prefix = "w-auto" if color_str == "white" else "b-auto"
         node_id = unique_id(f"{prefix}-{opp_key}-{my_key}", used_ids)
         summary = extra if extra else f"Linea importata da Chess.com ({game_url.split('/')[-1]})."
+        opp_desc = step.get("opp_desc") or "Sviluppo"
         new_node = {
             "id": node_id,
-            "situation": f"{opp_tok} (Partita Chess.com)",
+            "situation": f"{opp_tok} ({opp_desc})",
             "myMove": f"{my_tok}!",
             "summary": summary,
             "sequence": f"{opp_tok} {my_tok}!",
@@ -464,6 +508,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Sincronizza partite Chess.com con index.html")
     parser.add_argument("--username", default=CHESSCOM_USERNAME or os.environ.get("CHESSCOM_USERNAME", ""))
     parser.add_argument("--days", type=int, default=DAYS_BACK)
+    parser.add_argument("--no-push", action="store_true", help="Non eseguire git commit/push automatico")
     args = parser.parse_args()
 
     username = args.username.strip()
@@ -539,6 +584,28 @@ def main() -> int:
             print(f"\nAggiornato index.html ({total_added_nodes} nuovi nodi aggiunti, cache={new_ver}):")
             for info in added_lines:
                 print(" -", info)
+
+            if not args.no_push:
+                print("\nPubblicazione automatica su GitHub (origin/main)...")
+                try:
+                    subprocess.run(
+                        ["git", "add", "index.html", "processed_games.json"],
+                        cwd=BASE_DIR,
+                        check=True,
+                    )
+                    subprocess.run(
+                        ["git", "commit", "-m", f"Auto-sync Chess.com ({total_added_nodes} nuovi nodi, {new_ver})"],
+                        cwd=BASE_DIR,
+                        check=True,
+                    )
+                    subprocess.run(
+                        ["git", "push", "origin", "main"],
+                        cwd=BASE_DIR,
+                        check=True,
+                    )
+                    print("Push su GitHub completato! Il sito online si aggiornera' a breve.")
+                except subprocess.CalledProcessError as git_err:
+                    print(f"ATTENZIONE: Push automatico non riuscito: {git_err}")
         else:
             print("\nNessuna nuova variante da aggiungere: tutte le partite recenti erano gia' coperte o gia' processate.")
 
