@@ -4354,6 +4354,71 @@
           ]
         }
       ]
+    },
+    {
+      id: "w-phi-1e4-e5-2cf3-d6-3d4-exd4-4ac4",
+      situation: "1...e5 2.Cf3 d6 3.d4 exd4 4.Ac4 (Sviluppi l'Alfiere chiaro puntando su f7 — La tua partita)",
+      myMove: "4...h6 (risposta nera — oppure 4...Cc6 / 4...Cf6)",
+      summary: "Il Nero gioca 4...h6 per controllare g5; tieni i pezzi attivi e pronti a sfruttare eventuali imprecisioni nere.",
+      sequence: "1.e4 e5 2.Cf3 d6 3.d4 exd4 4.Ac4 h6!",
+      tag: "CONTROLLO g5 NERO",
+      tagType: "blue",
+      children: [
+        {
+          id: "w-phi-4ac4-h6-5c3",
+          situation: "5.c3 (Sostieni il centro e prepari la spinta d4/cxd4 — La tua partita)",
+          myMove: "5...Ae6 (risposta nera)",
+          summary: "Il Nero sfida l'Alfiere chiaro con 5...Ae6 offrendo il cambio o la pressione sulla diagonale.",
+          sequence: "4.Ac4 h6 5.c3 Ae6!",
+          tag: "SFIDA ALFIERE",
+          tagType: "amber",
+          children: [
+            {
+              id: "w-phi-5c3-ae6-6ab3",
+              situation: "6.Ab3 (Anche se vuoi tenere la coppia degli Alfieri, qui conviene valutare il cambio/ritiro con ordine — La tua partita)",
+              myMove: "6...dxc3 (oppure 6...Axb3! se il cambio ti conviene tatticamente/strutturalmente)",
+              summary: "Non c'è nessuna regola che ti vieti di tenere la coppia degli Alfieri, ma se lo scambio risolve pressione o apre linee utili conviene accettarlo; qui il Nero riprende 6...dxc3.",
+              sequence: "5.c3 Ae6 6.Ab3 dxc3!",
+              tag: "SCAMBIO SE UTILE",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-phi-6ab3-dxc3-7cxc3",
+                  situation: "7.Cxc3 (Riprendi in c3 con il Cavallo attivo — La tua partita)",
+                  myMove: "7...Cf6 (risposta nera)",
+                  summary: "Il Cavallo in c3 è ben centralizzato e sostiene e4/d5; sviluppa con ordine.",
+                  sequence: "6.Ab3 dxc3 7.Cxc3 Cf6!",
+                  tag: "CAVALLO ATTIVO",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-phi-7cxc3-cf6-8e5",
+                      situation: "8.e5 (Spingi e5 attaccando il Cavallo f6 — La tua partita)",
+                      myMove: "8...Cg4 (risposta nera)",
+                      summary: "Metti pressione al Cavallo nero; valuta sempre le risposte tattiche concrete prima di arroccare o spingere oltre.",
+                      sequence: "7.Cxc3 Cf6 8.e5 Cg4!",
+                      tag: "SPINTA 8.e5",
+                      tagType: "rose",
+                      children: [
+                        {
+                          id: "w-phi-8e5-cg4-9oo",
+                          situation: "9.O-O (Arrocchi corto per mettere al sicuro il Re — La tua partita)",
+                          myMove: "9...Ae7 (risposta nera)",
+                          summary: "Metti il Re al sicuro con 9.O-O; mantieni calma e precisione tattica nei buchi centrali/sull'ala di Re senza farti trascinare nel caos gratuito.",
+                          sequence: "8.e5 Cg4 9.O-O Ae7!",
+                          tag: "RE AL SICURO",
+                          tagType: "emerald",
+                          children: []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
         ]
       },
@@ -9948,9 +10013,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v82_reti_1cf3_d5_2c4_cf6_3d4_c5_8ce5_9ce4') {
+      if (localStorage.getItem('chess_tree_version') !== 'v83_philidor_3d4_exd4_4ac4_h6_5c3_ae6_9oo') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v82_reti_1cf3_d5_2c4_cf6_3d4_c5_8ce5_9ce4');
+        localStorage.setItem('chess_tree_version', 'v83_philidor_3d4_exd4_4ac4_h6_5c3_ae6_9oo');
       }
       loadCustomMoves();
       resetToHome();
