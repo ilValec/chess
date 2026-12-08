@@ -5077,11 +5077,65 @@
                   id: "b-sc-4b4",
                   situation: "4.b4 (Gambetto Leonhardt — Pedone gratis)",
                   myMove: "4...Dxb4!",
-                  summary: "Mangi il pedone indifeso!",
+                  summary: "Mangi il pedone indifeso! Poi sviluppa l'ala di Re senza farti intrappolare con la Donna.",
                   sequence: "4.b4 Dxb4!",
                   tag: "PEDONE GRATIS",
                   tagType: "rose",
                   children: [
+                    {
+                      id: "b-sc-4b4-dxb4-5tb1",
+                      situation: "5.Tb1 (Il Bianco attacca la Donna e prepara Tb5 — La tua partita)",
+                      myMove: "5...Da5!",
+                      summary: "Ritiri la Donna tenendo il controllo e preparando lo sviluppo rapido dell'ala di Re.",
+                      sequence: "4...Dxb4! 5.Tb1 Da5!",
+                      tag: "DONNA IN a5",
+                      tagType: "blue",
+                      children: [
+                        {
+                          id: "b-sc-5tb1-da5-6tb5",
+                          situation: "6.Tb5 (Il Bianco insiste con la Torre in b5 — La tua partita)",
+                          myMove: "6...Dd8! (oppure 6...Da6! con idea di sviluppare subito i pezzi leggeri)",
+                          summary: "Non restare intrappolato in giochetti di Donna mentre il Bianco attiva i pezzi: sviluppa l'ala di Re (...Cf6, ...e6/...e5, ...Ae7) e metti al sicuro il Re.",
+                          sequence: "5...Da5! 6.Tb5 Dd8!",
+                          tag: "SVILUPPO + SICUREZZA RE",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "b-sc-6tb5-dd8-7cd5",
+                              situation: "7.Cd5 (Il Bianco centralizza il Cavallo in d5 — La tua partita)",
+                              myMove: "7...c6!",
+                              summary: "Scacci il Cavallo centrale e prepari la liberazione dei pezzi neri.",
+                              sequence: "6.Tb5 Dd8! 7.Cd5 c6!",
+                              tag: "CACCIA CAVALLO d5",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "b-sc-7cd5-c6-8cc3",
+                                  situation: "8.Cc3 (Il Cavallo bianco torna indietro — La tua partita)",
+                                  myMove: "8...Cf6!",
+                                  summary: "Sviluppi il Cavallo sull'ala di Re e prepari ...e6 / ...Ae7 per arroccare ed evitare attacchi su f7.",
+                                  sequence: "7.Cd5 c6! 8.Cc3 Cf6!",
+                                  tag: "SVILUPPO ALA DI RE",
+                                  tagType: "blue",
+                                  children: [
+                                    {
+                                      id: "b-sc-8cc3-cf6-9ce4",
+                                      situation: "9.Ce4 (Il Bianco salta in e4 — La tua partita)",
+                                      myMove: "9...Cxe4!",
+                                      summary: "Cambi il Cavallo attivo e continui con sviluppo rapido e arrocco: MAI lasciare f7 debole e il Re fermo al centro sotto batteria.",
+                                      sequence: "8.Cc3 Cf6! 9.Ce4 Cxe4!",
+                                      tag: "SCAMBIO + DIFESA f7",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
                     {
                       id: "b-sc-4b4-5cb5",
                       situation: "5.Cb5 (Minaccia c7)",
@@ -6146,71 +6200,6 @@
                                       summary: "Sviluppi il Cavallo in d7 collegando i pezzi e tenendo ordinata l'ala di Donna (occhio a non lasciare la Torre a8 o l'ala di Donna esposta quando il Bianco spinge c4/b4).",
                                       sequence: "8...e6! 9.O-O Cbd7!",
                                       tag: "SVILUPPO ORDINATO",
-                                      tagType: "emerald",
-                                      children: []
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  id: "b-sc-3cc3-4b4",
-                  situation: "4.b4 (Leonhardt Gambit: il Bianco spinge b4 sull'ala di Donna — La tua partita)",
-                  myMove: "4...Dxb4!",
-                  summary: "Accetti il pedone offerto; poi evita di gironzolare all'infinito con la Donna mentre il Bianco attacca e sviluppa i pezzi sull'ala di Re.",
-                  sequence: "3.Cc3 Da5! 4.b4 Dxb4!",
-                  tag: "PEDONE ACCETTATO",
-                  tagType: "emerald",
-                  children: [
-                    {
-                      id: "b-sc-4b4-dxb4-5tb1",
-                      situation: "5.Tb1 (Il Bianco attacca la Donna e prepara Tb5)",
-                      myMove: "5...Da5!",
-                      summary: "Ritiri la Donna tenendo il controllo e preparando lo sviluppo rapido dell'ala di Re.",
-                      sequence: "4...Dxb4! 5.Tb1 Da5!",
-                      tag: "DONNA IN a5",
-                      tagType: "blue",
-                      children: [
-                        {
-                          id: "b-sc-5tb1-da5-6tb5",
-                          situation: "6.Tb5 (Il Bianco insiste con la Torre in b5 — La tua partita)",
-                          myMove: "6...Dd8! (oppure 6...Da6! con idea di sviluppare subito i pezzi leggeri)",
-                          summary: "Non restare intrappolato in giochetti di Donna mentre il Bianco attiva i pezzi: sviluppa l'ala di Re (...Cf6, ...e6/...e5, ...Ae7) e metti al sicuro il Re.",
-                          sequence: "5...Da5! 6.Tb5 Dd8!",
-                          tag: "SVILUPPO + SICUREZZA RE",
-                          tagType: "rose",
-                          children: [
-                            {
-                              id: "b-sc-6tb5-dd8-7cd5",
-                              situation: "7.Cd5 (Il Bianco centralizza il Cavallo in d5 — La tua partita)",
-                              myMove: "7...c6!",
-                              summary: "Scacci il Cavallo centrale e prepari la liberazione dei pezzi neri.",
-                              sequence: "6.Tb5 Dd8! 7.Cd5 c6!",
-                              tag: "CACCIA CAVALLO d5",
-                              tagType: "emerald",
-                              children: [
-                                {
-                                  id: "b-sc-7cd5-c6-8cc3",
-                                  situation: "8.Cc3 (Il Cavallo bianco torna indietro — La tua partita)",
-                                  myMove: "8...Cf6!",
-                                  summary: "Sviluppi il Cavallo sull'ala di Re e prepari ...e6 / ...Ae7 per arroccare ed evitare attacchi su f7.",
-                                  sequence: "7.Cd5 c6! 8.Cc3 Cf6!",
-                                  tag: "SVILUPPO ALA DI RE",
-                                  tagType: "blue",
-                                  children: [
-                                    {
-                                      id: "b-sc-8cc3-cf6-9ce4",
-                                      situation: "9.Ce4 (Il Bianco salta in e4 — La tua partita)",
-                                      myMove: "9...Cxe4!",
-                                      summary: "Cambi il Cavallo attivo e continui con sviluppo rapido e arrocco: MAI lasciare f7 debole e il Re fermo al centro sotto batteria.",
-                                      sequence: "8.Cc3 Cf6! 9.Ce4 Cxe4!",
-                                      tag: "SCAMBIO + DIFESA f7",
                                       tagType: "emerald",
                                       children: []
                                     }
@@ -10542,9 +10531,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v90_scandi_3cc3_da5_4b4_leonhardt') {
+      if (localStorage.getItem('chess_tree_version') !== 'v91_scandi_4b4_merged') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v90_scandi_3cc3_da5_4b4_leonhardt');
+        localStorage.setItem('chess_tree_version', 'v91_scandi_4b4_merged');
       }
       loadCustomMoves();
       resetToHome();
