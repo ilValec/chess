@@ -3120,6 +3120,60 @@
                       ]
                     }
                   ]
+                },
+                {
+                  id: "w-sic-cc6-4g6",
+                  situation: "4...g6 (Siciliana con fianchetto ...g6 — La tua partita)",
+                  myMove: "5.Cc3!",
+                  summary: "Sviluppi il Cavallo difendendo d4/e4 e tenendo il centro elastico contro il fianchetto nero.",
+                  sequence: "1.e4 c5 2.Cf3 Cc6 3.d4 cxd4 4.Cxd4 g6 5.Cc3!",
+                  tag: "SVILUPPO CENTRALE",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-sic-cc6-5cc3-ag7",
+                      situation: "5...Ag7 (Il Nero completa il fianchetto sulla diagonale lunga)",
+                      myMove: "6.Cxc6!",
+                      summary: "Cambi il Cavallo centrale per danneggiare la struttura pedonale nera sull'ala di Donna.",
+                      sequence: "5...Ag7 6.Cxc6!",
+                      tag: "STRUTTURA NERA ROTTA",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-sic-cc6-6cxc6-bxc6",
+                          situation: "6...bxc6 (Il Nero riprende verso il centro aprendo la colonna b)",
+                          myMove: "7.Df3!",
+                          summary: "Attivi la Donna sulla diagonale f3-c6 e prepari l'arrocco lungo (O-O-O) con spinta sull'ala di Re.",
+                          sequence: "6...bxc6 7.Df3!",
+                          tag: "DONNA ATTIVA",
+                          tagType: "rose",
+                          children: [
+                            {
+                              id: "w-sic-cc6-7df3-d6",
+                              situation: "7...d6 (Il Nero copre e5 e prepara lo sviluppo)",
+                              myMove: "8.Ac4!",
+                              summary: "Sviluppi l'Alfiere puntando su f7 e controllando d5.",
+                              sequence: "7...d6 8.Ac4!",
+                              tag: "ALFIERE SULLA DIAGONALE",
+                              tagType: "emerald",
+                              children: [
+                                {
+                                  id: "w-sic-cc6-8ac4-cf6",
+                                  situation: "8...Cf6 (Il Nero sviluppa il Cavallo)",
+                                  myMove: "9.Af4!",
+                                  summary: "Sviluppi l'Alfiere chiaro completando l'impianto aggressivo e tenendo d'occhio i pezzi sull'ala di Re (occhio a non lasciare la Torre h1 esposta).",
+                                  sequence: "8...Cf6 9.Af4!",
+                                  tag: "SVILUPPO AGGRESSIVO",
+                                  tagType: "blue",
+                                  children: []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -3460,6 +3514,71 @@
                           tag: "ATTACCO ALLA DONNA",
                           tagType: "emerald",
                           children: []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: "w-fr-2c5",
+          situation: "2...c5 (Transposizione verso strutture Siciliane con pedone e6 — La tua partita)",
+          myMove: "3.Cf3!",
+          summary: "Sviluppi il Cavallo naturale verso il centro e prepari la ripresa in d4 senza fretta.",
+          sequence: "1.e4 e6 2.d4 c5 3.Cf3!",
+          tag: "SVILUPPO NATURALE",
+          tagType: "blue",
+          children: [
+            {
+              id: "w-fr-2c5-3cf3-cxd4",
+              situation: "3...cxd4 (Il Nero cambia il pedone c su d4)",
+              myMove: "4.Cxd4!",
+              summary: "Centralizzi il Cavallo con ottima attività e struttura pulita.",
+              sequence: "3...cxd4 4.Cxd4!",
+              tag: "CAVALLO CENTRALE",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "w-fr-2c5-4cxd4-cf6",
+                  situation: "4...Cf6 (Il Nero attacca e4)",
+                  myMove: "5.Cc3!",
+                  summary: "Difendi e4 e completi lo sviluppo armonico dei Cavalli.",
+                  sequence: "4...Cf6 5.Cc3!",
+                  tag: "DIFESA e4",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "w-fr-2c5-5cc3-a6",
+                      situation: "5...a6 (Il Nero prepara ...b5 e il controgioco sull'ala di Donna — La tua partita)",
+                      myMove: "6.Ag5! (oppure 6.Ae2! o 6.g3!)",
+                      summary: "Sviluppi l'Alfiere tenendo sotto controllo il centro e preparando l'arrocco prima di lanciare attacchi di pedoni.",
+                      sequence: "5...a6 6.Ag5!",
+                      tag: "SVILUPPO + ARROCCO",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "w-fr-2c5-6ag5-ae7",
+                          situation: "6...Ae7 (Il Nero prepara l'arrocco corto e difende/sviluppa)",
+                          myMove: "7.e5! (oppure 7.Df3! per mantenere pressione centrale senza aprire a caso)",
+                          summary: "Se spingi 7.e5!, tieni d'occhio le risposte del Cavallo nero e metti al sicuro il Re prima che il Nero sfondi con ...b5 / ...b4.",
+                          sequence: "6...Ae7 7.e5!",
+                          tag: "OCCHIO ALA DI DONNA",
+                          tagType: "amber",
+                          children: [
+                            {
+                              id: "w-fr-2c5-7e5-cd5",
+                              situation: "7...Cd5 (Il Cavallo nero salta in d5 — La tua partita)",
+                              myMove: "8.Axe7!",
+                              summary: "Cambi l'Alfiere in e7 (8...Dxe7) e completi sviluppo/arrocco senza bruciare troppo tempo sul clock o lasciare case deboli intorno al Re.",
+                              sequence: "7...Cd5 8.Axe7!",
+                              tag: "CAMBIO ALFIERI",
+                              tagType: "blue",
+                              children: []
+                            }
+                          ]
                         }
                       ]
                     }
@@ -9227,6 +9346,93 @@
               children: []
             }
           ]
+        },
+        {
+          id: "b-ret-2c4",
+          situation: "2.c4 (Il Bianco gioca Réti/Inglese con c4 — La tua partita)",
+          myMove: "2...Cf6!",
+          summary: "Sviluppi il Cavallo naturale tenendo il centro solido e pronto a sfidare d4/c4.",
+          sequence: "1.Cf3 d5 2.c4 Cf6!",
+          tag: "SVILUPPO CAVALLO",
+          tagType: "blue",
+          children: [
+            {
+              id: "b-ret-2c4-cf6-3d4",
+              situation: "3.d4 (Il Bianco imposta un centro tipo d4+c4)",
+              myMove: "3...c5!",
+              summary: "Metti subito pressione sul centro d4 del Bianco guadagnando spazio e iniziativa.",
+              sequence: "2...Cf6! 3.d4 c5!",
+              tag: "PRESSIONE SU d4",
+              tagType: "emerald",
+              children: [
+                {
+                  id: "b-ret-3d4-c5-4cc3",
+                  situation: "4.Cc3 (Il Bianco sostiene d4 e sviluppa il Cavallo)",
+                  myMove: "4...Cc6!",
+                  summary: "Sviluppi il secondo Cavallo aumentando il controllo su d4 ed e5.",
+                  sequence: "3...c5! 4.Cc3 Cc6!",
+                  tag: "SVILUPPO CENTRALE",
+                  tagType: "blue",
+                  children: [
+                    {
+                      id: "b-ret-4cc3-cc6-5e3",
+                      situation: "5.e3 (Il Bianco chiude e sostiene il centro)",
+                      myMove: "5...Ag4!",
+                      summary: "Sviluppi l'Alfiere chiaro fuori dalla catena pedonale prima di decidere la struttura centrale.",
+                      sequence: "4...Cc6! 5.e3 Ag4!",
+                      tag: "ALFIERE FUORI",
+                      tagType: "emerald",
+                      children: [
+                        {
+                          id: "b-ret-5e3-ag4-6h3",
+                          situation: "6.h3 (Il Bianco chiede conto all'Alfiere g4)",
+                          myMove: "6...Ah5!",
+                          summary: "Mantieni la pressione sull'ala di Re senza regalare subito la coppia degli Alfieri.",
+                          sequence: "5...Ag4! 6.h3 Ah5!",
+                          tag: "TENSIONE MANTENUTA",
+                          tagType: "blue",
+                          children: [
+                            {
+                              id: "b-ret-6h3-ah5-7g4",
+                              situation: "7.g4 (Il Bianco spinge g4 cacciando l'Alfiere — La tua partita)",
+                              myMove: "7...Ag6!",
+                              summary: "Ritiri l'Alfiere in g6 tenendo d'occhio il centro; occhio alle riprese sull'ala di Donna e a non aprire il Re senza sicurezza.",
+                              sequence: "6...Ah5! 7.g4 Ag6!",
+                              tag: "ALFIERE IN g6",
+                              tagType: "amber",
+                              children: [
+                                {
+                                  id: "b-ret-7g4-ag6-8ce5",
+                                  situation: "8.Ce5 (Il Bianco salta in e5 attaccando g6)",
+                                  myMove: "8...Cxe5!",
+                                  summary: "Cambi il Cavallo centrale per alleggerire la pressione e centralizzare subito l'altro Cavallo.",
+                                  sequence: "7.g4 Ag6! 8.Ce5 Cxe5!",
+                                  tag: "CAMBIO CENTRALE",
+                                  tagType: "blue",
+                                  children: [
+                                    {
+                                      id: "b-ret-8ce5-cxe5-9dxe5",
+                                      situation: "9.dxe5 (Il Bianco riprende aprendo la colonna d — La tua partita)",
+                                      myMove: "9...Ce4!",
+                                      summary: "Centralizzi il Cavallo in e4 puntando su c3/f2; tieni i pedoni sull'ala di Donna al sicuro e non esporre il Re nel finale.",
+                                      sequence: "8...Cxe5! 9.dxe5 Ce4!",
+                                      tag: "CAVALLO IN e4",
+                                      tagType: "emerald",
+                                      children: []
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -10217,9 +10423,9 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v86_philidor_3exd4_4h6_in_tree') {
+      if (localStorage.getItem('chess_tree_version') !== 'v87_all_branches_linked_from_move1') {
         localStorage.clear();
-        localStorage.setItem('chess_tree_version', 'v86_philidor_3exd4_4h6_in_tree');
+        localStorage.setItem('chess_tree_version', 'v87_all_branches_linked_from_move1');
       }
       loadCustomMoves();
       resetToHome();
