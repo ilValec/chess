@@ -102,8 +102,8 @@ def find_stockfish_binary() -> Optional[str]:
     if STOCKFISH_PATH and Path(STOCKFISH_PATH).is_file():
         return STOCKFISH_PATH
 
-    for candidate in ("stockfish", "stockfish.exe"):
-        found = shutil.which(candidate)
+    for candidate in ("stockfish", "stockfish.exe", "/usr/games/stockfish", "/usr/bin/stockfish", "/usr/local/bin/stockfish"):
+        found = shutil.which(candidate) if not candidate.startswith("/") else (candidate if Path(candidate).is_file() else None)
         if found:
             return found
 
@@ -609,6 +609,11 @@ def main() -> int:
                         ["git", "commit", "-m", f"Auto-sync Chess.com ({total_added_nodes} nuovi nodi, {new_ver})"],
                         cwd=BASE_DIR,
                         check=True,
+                    )
+                    subprocess.run(
+                        ["git", "pull", "--rebase", "--autostash", "origin", "main"],
+                        cwd=BASE_DIR,
+                        check=False,
                     )
                     subprocess.run(
                         ["git", "push", "origin", "main"],

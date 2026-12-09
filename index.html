@@ -40,6 +40,14 @@
           <span>+</span> <span class="hidden sm:inline">Nuova Mossa</span>
         </button>
         <button 
+          id="btn-sync"
+          onclick="openSyncModal()" 
+          class="px-2.5 py-1.5 rounded-lg bg-blue-500/15 hover:bg-blue-500/25 text-blue-300 border border-blue-500/35 text-xs font-bold transition-all flex items-center gap-1"
+          title="Sincronizza le partite recenti da Chess.com"
+        >
+          <span>🔄</span> <span class="hidden sm:inline">Sincronizza</span>
+        </button>
+        <button 
           onclick="openBackupModal()" 
           class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-bold transition-all flex items-center gap-1"
           title="Backup, Esporta o Ripristina"
@@ -81,8 +89,16 @@
         <p class="text-slate-400 text-sm max-w-md mx-auto">
           Clicca il colore. Ogni scelta isola la variante escludendo le mosse inutili.
         </p>
-        <div id="last-updated-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-slate-900 border border-slate-800 text-slate-400 text-[11px] font-mono">
-          <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">09/12/2026 22:33</span>
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+          <div id="last-updated-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-900 border border-slate-800 text-slate-400 text-[11px] font-mono">
+            <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">09/12/2026 22:33</span>
+          </div>
+          <button
+            onclick="openSyncModal()"
+            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/15 hover:bg-blue-500/25 border border-blue-500/40 text-blue-300 text-[11px] font-bold transition-all active:scale-95"
+          >
+            <span>🔄</span> Sincronizza fino all'ultima partita
+          </button>
         </div>
       </div>
 
@@ -315,6 +331,65 @@
           </button>
         </div>
       </form>
+    </div>
+  </div>
+
+  <!-- MODAL: CLOUD SYNC (CHESS.COM -> GITHUB ACTIONS) -->
+  <div id="modal-sync" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-slate-900 border-2 border-slate-700 rounded-3xl p-6 max-w-md w-full shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-black text-white flex items-center gap-2">
+          <span>🔄</span> Sincronizza Partite Chess.com
+        </h3>
+        <button onclick="closeSyncModal()" class="text-slate-400 hover:text-white text-lg">✕</button>
+      </div>
+
+      <p class="text-xs text-slate-300 leading-relaxed">
+        Avvia <span class="font-mono text-emerald-400">sync_chess_variants.py</span> su GitHub Actions con Stockfish per importare le partite fino alla più recente e pubblicare l'aggiornamento su tutti i dispositivi.
+      </p>
+
+      <div id="sync-status-box" class="hidden p-3 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-200 leading-relaxed"></div>
+
+      <div class="space-y-2">
+        <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400">
+          GitHub Token (salvato solo in questo browser)
+        </label>
+        <input
+          type="password"
+          id="sync-gh-token"
+          placeholder="github_pat_... (permesso Actions: Read & Write)"
+          class="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        >
+        <p class="text-[11px] text-slate-500 leading-snug">
+          Serve una sola volta per dispositivo (GitHub → Settings → Developer settings → Fine-grained tokens → repo <span class="font-mono text-slate-400">ilValec/chess</span> → <span class="font-mono text-slate-400">Actions: Read and write</span>).
+        </p>
+      </div>
+
+      <div class="space-y-2 pt-1">
+        <button
+          id="btn-run-sync-now"
+          onclick="saveTokenAndSync()"
+          class="w-full py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-extrabold flex items-center justify-center gap-2 transition-all shadow-lg"
+        >
+          <span>⚡</span> Sincronizza ora fino all'ultima partita
+        </button>
+
+        <a
+          href="https://github.com/ilValec/chess/actions/workflows/sync.yml"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full py-2 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold border border-slate-700 flex items-center justify-center gap-2 transition-all"
+        >
+          <span>🌐</span> Apri su GitHub Actions (senza token)
+        </a>
+
+        <button
+          onclick="clearSyncToken()"
+          class="w-full py-1.5 px-3 rounded-xl bg-slate-950 hover:bg-slate-800 text-slate-400 text-[11px] font-semibold border border-slate-800 transition-all"
+        >
+          🗑️ Rimuovi token salvato
+        </button>
+      </div>
     </div>
   </div>
 
@@ -89710,10 +89785,131 @@
       }, 2200);
     }
 
+    /* ========================================================
+       CLOUD SYNC VIA GITHUB ACTIONS
+       ======================================================== */
+    const GH_OWNER = 'ilValec';
+    const GH_REPO = 'chess';
+    const GH_WORKFLOW = 'sync.yml';
+
+    function setSyncStatus(html, tone = 'info') {
+      const box = document.getElementById('sync-status-box');
+      if (!box) return;
+      box.classList.remove('hidden', 'border-slate-800', 'border-emerald-500/40', 'border-rose-500/40', 'border-blue-500/40');
+      if (tone === 'ok') box.classList.add('border-emerald-500/40');
+      else if (tone === 'err') box.classList.add('border-rose-500/40');
+      else box.classList.add('border-blue-500/40');
+      box.innerHTML = html;
+    }
+
+    function openSyncModal() {
+      const input = document.getElementById('sync-gh-token');
+      const saved = localStorage.getItem('chessflow_gh_token') || '';
+      if (input) input.value = saved;
+      document.getElementById('modal-sync').classList.remove('hidden');
+    }
+
+    function closeSyncModal() {
+      document.getElementById('modal-sync').classList.add('hidden');
+    }
+
+    function clearSyncToken() {
+      localStorage.removeItem('chessflow_gh_token');
+      const input = document.getElementById('sync-gh-token');
+      if (input) input.value = '';
+      setSyncStatus('Token rimosso da questo browser.', 'info');
+    }
+
+    async function saveTokenAndSync() {
+      const input = document.getElementById('sync-gh-token');
+      const token = (input ? input.value : '').trim();
+      if (!token) {
+        setSyncStatus('Inserisci un GitHub Token valido oppure usa il pulsante <b>Apri su GitHub Actions</b>.', 'err');
+        return;
+      }
+      localStorage.setItem('chessflow_gh_token', token);
+      await triggerGithubSync(token);
+    }
+
+    async function triggerGithubSync(token) {
+      const btn = document.getElementById('btn-run-sync-now');
+      if (btn) {
+        btn.disabled = true;
+        btn.classList.add('opacity-60', 'cursor-wait');
+      }
+      setSyncStatus('⏳ Invio richiesta a GitHub Actions...', 'info');
+
+      try {
+        const dispatchUrl = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`;
+        const res = await fetch(dispatchUrl, {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': `Bearer ${token}`,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ ref: 'main' })
+        });
+
+        if (!res.ok) {
+          const errText = await res.text();
+          throw new Error(`HTTP ${res.status}: ${errText || 'Verifica che il token abbia Actions: Read & Write'}`);
+        }
+
+        setSyncStatus('🚀 Sync avviato su GitHub! Analisi partite recenti con Stockfish in corso (circa 20–45 sec)...', 'info');
+
+        const runsUrl = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/runs?per_page=1`;
+        let attempts = 0;
+        const maxAttempts = 45;
+
+        const poll = async () => {
+          attempts++;
+          const r = await fetch(runsUrl, {
+            headers: {
+              'Accept': 'application/vnd.github+json',
+              'Authorization': `Bearer ${token}`
+            }
+          });
+          if (r.ok) {
+            const data = await r.json();
+            const run = data.workflow_runs && data.workflow_runs[0];
+            if (run && run.status === 'completed') {
+              if (run.conclusion === 'success') {
+                setSyncStatus(
+                  `✅ Sincronizzazione completata! GitHub Pages pubblicherà eventuali novità entro ~1 minuto.<br><button onclick="location.reload()" class="mt-2 px-3 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold">🔄 Ricarica pagina</button>`,
+                  'ok'
+                );
+              } else {
+                setSyncStatus(`⚠️ Workflow terminato con stato: <b>${run.conclusion}</b>. <a href="${run.html_url}" target="_blank" class="underline text-blue-300">Vedi log</a>`, 'err');
+              }
+              if (btn) { btn.disabled = false; btn.classList.remove('opacity-60', 'cursor-wait'); }
+              return;
+            }
+          }
+          if (attempts < maxAttempts) {
+            setTimeout(poll, 4000);
+          } else {
+            setSyncStatus('⏳ Il sync è ancora in esecuzione su GitHub Actions. Controlla tra poco e ricarica la pagina.', 'info');
+            if (btn) { btn.disabled = false; btn.classList.remove('opacity-60', 'cursor-wait'); }
+          }
+        };
+
+        setTimeout(poll, 5000);
+      } catch (err) {
+        setSyncStatus(`❌ Errore: ${err.message}`, 'err');
+        if (btn) {
+          btn.disabled = false;
+          btn.classList.remove('opacity-60', 'cursor-wait');
+        }
+      }
+    }
+
     // Initialize application on load
     window.onload = function() {
       if (localStorage.getItem('chess_tree_version') !== 'v93_auto_sync_20261209_2233') {
+        const savedGhToken = localStorage.getItem('chessflow_gh_token');
         localStorage.clear();
+        if (savedGhToken) localStorage.setItem('chessflow_gh_token', savedGhToken);
         localStorage.setItem('chess_tree_version', 'v93_auto_sync_20261209_2233');
       }
       loadCustomMoves();

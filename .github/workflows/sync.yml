@@ -1,0 +1,33 @@
+name: Sync Chess.com Variants
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Stockfish and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y stockfish
+          pip install python-chess requests
+
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run sync_chess_variants.py
+        run: python -u sync_chess_variants.py
