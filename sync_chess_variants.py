@@ -520,6 +520,15 @@ def main() -> int:
         print(f"ERRORE: File non trovato: {INDEX_HTML_PATH}")
         return 1
 
+    if not args.no_push:
+        pull_res = subprocess.run(
+            ["git", "pull", "--rebase", "--autostash", "origin", "main"],
+            cwd=BASE_DIR,
+            check=False,
+        )
+        if pull_res.returncode != 0:
+            subprocess.run(["git", "rebase", "--abort"], cwd=BASE_DIR, check=False)
+
     html_text = INDEX_HTML_PATH.read_text(encoding="utf-8")
     span_start, span_end = extract_default_data_span(html_text)
     default_data = js_object_to_json(html_text[span_start:span_end])
@@ -610,11 +619,14 @@ def main() -> int:
                         cwd=BASE_DIR,
                         check=True,
                     )
-                    subprocess.run(
+                    pull_res = subprocess.run(
                         ["git", "pull", "--rebase", "--autostash", "origin", "main"],
                         cwd=BASE_DIR,
                         check=False,
                     )
+                    if pull_res.returncode != 0:
+                        subprocess.run(["git", "rebase", "--abort"], cwd=BASE_DIR, check=False)
+                        raise subprocess.CalledProcessError(pull_res.returncode, "git pull --rebase")
                     subprocess.run(
                         ["git", "push", "origin", "main"],
                         cwd=BASE_DIR,
