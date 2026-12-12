@@ -91,7 +91,7 @@
         </p>
         <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
           <div id="last-updated-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-900 border border-slate-800 text-slate-400 text-[11px] font-mono">
-            <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">12/12/2026 14:33</span>
+            <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">12/12/2026 15:33</span>
           </div>
           <button
             onclick="openSyncModal()"
@@ -70132,6 +70132,104 @@
                             ]
                           }
                         ]
+                      },
+                      {
+                        id: "b-auto-4-cf3-4-ag4",
+                        situation: "4.Cf3 (Sviluppo Cavallo in f3)",
+                        myMove: "4...Ag4!",
+                        summary: "Linea importata da Chess.com (189425591110).",
+                        sequence: "4.Cf3 4...Ag4!",
+                        tag: "DA PARTITA CHESS.COM",
+                        tagType: "blue",
+                        children: [
+                          {
+                            id: "b-auto-5-h3-5-axf3",
+                            situation: "5.h3 (Spinta in h3)",
+                            myMove: "5...Axf3!",
+                            summary: "Correzione motore (evita 5...Ah5, -112 cp): gioca 5...Axf3!",
+                            sequence: "5.h3 5...Axf3!",
+                            tag: "CORREZIONE MOTORE",
+                            tagType: "rose",
+                            children: [
+                              {
+                                id: "b-auto-6-dxf3-6-cxe5",
+                                situation: "6.Dxf3 (Cattura in f3)",
+                                myMove: "6...Cxe5!",
+                                summary: "Prosegue linea migliore Stockfish.",
+                                sequence: "6.Dxf3 6...Cxe5!",
+                                tag: "DA PARTITA CHESS.COM",
+                                tagType: "blue",
+                                children: [
+                                  {
+                                    id: "b-auto-7-ab5-7-cc6",
+                                    situation: "7.Ab5+ (Scacco in b5)",
+                                    myMove: "7...Cc6!",
+                                    summary: "Prosegue linea migliore Stockfish.",
+                                    sequence: "7.Ab5+ 7...Cc6!",
+                                    tag: "DA PARTITA CHESS.COM",
+                                    tagType: "blue",
+                                    children: [
+                                      {
+                                        id: "b-auto-8-c4-8-e6",
+                                        situation: "8.c4 (Spinta in c4)",
+                                        myMove: "8...e6!",
+                                        summary: "Prosegue linea migliore Stockfish.",
+                                        sequence: "8.c4 8...e6!",
+                                        tag: "DA PARTITA CHESS.COM",
+                                        tagType: "blue",
+                                        children: [
+                                          {
+                                            id: "b-auto-9-cc3-9-cf6-2",
+                                            situation: "9.Cc3 (Sviluppo Cavallo in c3)",
+                                            myMove: "9...Cf6!",
+                                            summary: "Prosegue linea migliore Stockfish.",
+                                            sequence: "9.Cc3 9...Cf6!",
+                                            tag: "DA PARTITA CHESS.COM",
+                                            tagType: "blue",
+                                            children: [
+                                              {
+                                                id: "b-auto-10-cxd5-10-cxd5",
+                                                situation: "10.cxd5 (Cattura in d5)",
+                                                myMove: "10...Cxd5!",
+                                                summary: "Prosegue linea migliore Stockfish.",
+                                                sequence: "10.cxd5 10...Cxd5!",
+                                                tag: "DA PARTITA CHESS.COM",
+                                                tagType: "blue",
+                                                children: [
+                                                  {
+                                                    id: "b-auto-11-axc6-11-bxc6",
+                                                    situation: "11.Axc6+ (Cattura in c6 con scacco)",
+                                                    myMove: "11...bxc6!",
+                                                    summary: "Prosegue linea migliore Stockfish.",
+                                                    sequence: "11.Axc6+ 11...bxc6!",
+                                                    tag: "DA PARTITA CHESS.COM",
+                                                    tagType: "blue",
+                                                    children: [
+                                                      {
+                                                        id: "b-auto-12-o-o-12-ae7",
+                                                        situation: "12.O-O (Arrocco corto)",
+                                                        myMove: "12...Ae7!",
+                                                        summary: "Prosegue linea migliore Stockfish.",
+                                                        sequence: "12.O-O 12...Ae7!",
+                                                        tag: "DA PARTITA CHESS.COM",
+                                                        tagType: "blue",
+                                                        children: []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ]
                   },
@@ -91221,11 +91319,11 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v93_auto_sync_20261212_1433') {
+      if (localStorage.getItem('chess_tree_version') !== 'v93_auto_sync_20261212_1533') {
         const savedGhToken = localStorage.getItem('chessflow_gh_token');
         localStorage.clear();
         if (savedGhToken) localStorage.setItem('chessflow_gh_token', savedGhToken);
-        localStorage.setItem('chess_tree_version', 'v93_auto_sync_20261212_1433');
+        localStorage.setItem('chess_tree_version', 'v93_auto_sync_20261212_1533');
       }
       loadCustomMoves();
       resetToHome();
