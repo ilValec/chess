@@ -91,7 +91,7 @@
         </p>
         <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
           <div id="last-updated-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-900 border border-slate-800 text-slate-400 text-[11px] font-mono">
-            <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">24/12/2026 19:33</span>
+            <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">24/12/2026 20:33</span>
           </div>
           <button
             onclick="openSyncModal()"
@@ -29525,6 +29525,115 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    id: "b-auto-3-b3-3-cc6",
+                    situation: "3.b3 (Spinta in b3)",
+                    myMove: "3...Cc6!",
+                    summary: "Linea importata da Chess.com (190686551496).",
+                    sequence: "3.b3 3...Cc6!",
+                    tag: "DA PARTITA CHESS.COM",
+                    tagType: "blue",
+                    children: [
+                      {
+                        id: "b-auto-4-ab5-4-dc7",
+                        situation: "4.Ab5 (Sviluppo Alfiere in b5)",
+                        myMove: "4...Dc7!",
+                        summary: "Correzione motore (evita 4...a6, -95 cp): gioca 4...Dc7!",
+                        sequence: "4.Ab5 4...Dc7!",
+                        tag: "CORREZIONE MOTORE",
+                        tagType: "rose",
+                        children: [
+                          {
+                            id: "b-auto-5-axc6-5-dxc6",
+                            situation: "5.Axc6+ (Cattura in c6 con scacco)",
+                            myMove: "5...Dxc6!",
+                            summary: "Prosegue linea migliore Stockfish.",
+                            sequence: "5.Axc6+ 5...Dxc6!",
+                            tag: "DA PARTITA CHESS.COM",
+                            tagType: "blue",
+                            children: [
+                              {
+                                id: "b-auto-6-d4-6-cxd4",
+                                situation: "6.d4 (Spinta in d4)",
+                                myMove: "6...cxd4!",
+                                summary: "Prosegue linea migliore Stockfish.",
+                                sequence: "6.d4 6...cxd4!",
+                                tag: "DA PARTITA CHESS.COM",
+                                tagType: "blue",
+                                children: [
+                                  {
+                                    id: "b-auto-7-ce2-7-ag4",
+                                    situation: "7.Ce2 (Sviluppo Cavallo in e2)",
+                                    myMove: "7...Ag4!",
+                                    summary: "Prosegue linea migliore Stockfish.",
+                                    sequence: "7.Ce2 7...Ag4!",
+                                    tag: "DA PARTITA CHESS.COM",
+                                    tagType: "blue",
+                                    children: [
+                                      {
+                                        id: "b-auto-8-f3-8-ad7",
+                                        situation: "8.f3 (Spinta in f3)",
+                                        myMove: "8...Ad7!",
+                                        summary: "Prosegue linea migliore Stockfish.",
+                                        sequence: "8.f3 8...Ad7!",
+                                        tag: "DA PARTITA CHESS.COM",
+                                        tagType: "blue",
+                                        children: [
+                                          {
+                                            id: "b-auto-9-cxd4-9-dc7",
+                                            situation: "9.Cxd4 (Cattura in d4)",
+                                            myMove: "9...Dc7!",
+                                            summary: "Prosegue linea migliore Stockfish.",
+                                            sequence: "9.Cxd4 9...Dc7!",
+                                            tag: "DA PARTITA CHESS.COM",
+                                            tagType: "blue",
+                                            children: [
+                                              {
+                                                id: "b-auto-10-f4-10-e6",
+                                                situation: "10.f4 (Spinta in f4)",
+                                                myMove: "10...e6!",
+                                                summary: "Prosegue linea migliore Stockfish.",
+                                                sequence: "10.f4 10...e6!",
+                                                tag: "DA PARTITA CHESS.COM",
+                                                tagType: "blue",
+                                                children: [
+                                                  {
+                                                    id: "b-auto-11-ab2-11-ac5",
+                                                    situation: "11.Ab2 (Sviluppo Alfiere in b2)",
+                                                    myMove: "11...Ac5!",
+                                                    summary: "Prosegue linea migliore Stockfish.",
+                                                    sequence: "11.Ab2 11...Ac5!",
+                                                    tag: "DA PARTITA CHESS.COM",
+                                                    tagType: "blue",
+                                                    children: [
+                                                      {
+                                                        id: "b-auto-12-dd3-12-ce7",
+                                                        situation: "12.Dd3 (Donna in d3)",
+                                                        myMove: "12...Ce7!",
+                                                        summary: "Prosegue linea migliore Stockfish.",
+                                                        sequence: "12.Dd3 12...Ce7!",
+                                                        tag: "DA PARTITA CHESS.COM",
+                                                        tagType: "blue",
+                                                        children: []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               },
@@ -44488,11 +44597,11 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v93_auto_sync_20261224_1933') {
+      if (localStorage.getItem('chess_tree_version') !== 'v93_auto_sync_20261224_2033') {
         const savedGhToken = localStorage.getItem('chessflow_gh_token');
         localStorage.clear();
         if (savedGhToken) localStorage.setItem('chessflow_gh_token', savedGhToken);
-        localStorage.setItem('chess_tree_version', 'v93_auto_sync_20261224_1933');
+        localStorage.setItem('chess_tree_version', 'v93_auto_sync_20261224_2033');
       }
       loadCustomMoves();
       resetToHome();
