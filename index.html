@@ -91,7 +91,7 @@
         </p>
         <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
           <div id="last-updated-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-900 border border-slate-800 text-slate-400 text-[11px] font-mono">
-            <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">24/12/2026 14:33</span>
+            <span>🕒</span> Ultimo aggiornamento: <span id="last-updated-text">24/12/2026 19:33</span>
           </div>
           <button
             onclick="openSyncModal()"
@@ -7799,6 +7799,60 @@
                                                     myMove: "12.Ae3!",
                                                     summary: "Prosegue linea migliore Stockfish.",
                                                     sequence: "11...f6 12.Ae3!",
+                                                    tag: "DA PARTITA CHESS.COM",
+                                                    tagType: "blue",
+                                                    children: []
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    id: "w-auto-7-ac5-8-dc8",
+                                    situation: "7...Ac5 (Sviluppo Alfiere in c5)",
+                                    myMove: "8.Dc8+!",
+                                    summary: "Linea importata da Chess.com (190686220326).",
+                                    sequence: "7...Ac5 8.Dc8+!",
+                                    tag: "DA PARTITA CHESS.COM",
+                                    tagType: "blue",
+                                    children: [
+                                      {
+                                        id: "w-auto-8-re7-9-o-o",
+                                        situation: "8...Re7 (Re in e7)",
+                                        myMove: "9.O-O!",
+                                        summary: "Correzione motore (evita 9.Dxc7+, -468 cp): gioca 9.O-O!",
+                                        sequence: "8...Re7 9.O-O!",
+                                        tag: "CORREZIONE MOTORE",
+                                        tagType: "rose",
+                                        children: [
+                                          {
+                                            id: "w-auto-9-ch6-10-dxh8",
+                                            situation: "9...Ch6 (Sviluppo Cavallo in h6)",
+                                            myMove: "10.Dxh8!",
+                                            summary: "Prosegue linea migliore Stockfish.",
+                                            sequence: "9...Ch6 10.Dxh8!",
+                                            tag: "DA PARTITA CHESS.COM",
+                                            tagType: "blue",
+                                            children: [
+                                              {
+                                                id: "w-auto-10-cg4-11-cc3",
+                                                situation: "10...Cg4 (Sviluppo Cavallo in g4)",
+                                                myMove: "11.Cc3!",
+                                                summary: "Prosegue linea migliore Stockfish.",
+                                                sequence: "10...Cg4 11.Cc3!",
+                                                tag: "DA PARTITA CHESS.COM",
+                                                tagType: "blue",
+                                                children: [
+                                                  {
+                                                    id: "w-auto-11-dh4-12-ag5",
+                                                    situation: "11...Dh4 (Donna in h4)",
+                                                    myMove: "12.Ag5+!",
+                                                    summary: "Prosegue linea migliore Stockfish.",
+                                                    sequence: "11...Dh4 12.Ag5+!",
                                                     tag: "DA PARTITA CHESS.COM",
                                                     tagType: "blue",
                                                     children: []
@@ -44434,11 +44488,11 @@
 
     // Initialize application on load
     window.onload = function() {
-      if (localStorage.getItem('chess_tree_version') !== 'v93_auto_sync_20261224_1433') {
+      if (localStorage.getItem('chess_tree_version') !== 'v93_auto_sync_20261224_1933') {
         const savedGhToken = localStorage.getItem('chessflow_gh_token');
         localStorage.clear();
         if (savedGhToken) localStorage.setItem('chessflow_gh_token', savedGhToken);
-        localStorage.setItem('chess_tree_version', 'v93_auto_sync_20261224_1433');
+        localStorage.setItem('chess_tree_version', 'v93_auto_sync_20261224_1933');
       }
       loadCustomMoves();
       resetToHome();
